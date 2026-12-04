@@ -804,6 +804,42 @@
   "rendered_utc": "2026-12-04T13:12Z"
  },
  {
+  "piece": "hair",
+  "pass": 69,
+  "file": "status/img/hair_69.jpg",
+  "rendered_utc": "2026-12-04T13:31Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 70,
+  "file": "status/img/hair_70.jpg",
+  "rendered_utc": "2026-12-04T13:39Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 71,
+  "file": "status/img/hair_71.jpg",
+  "rendered_utc": "2026-12-04T13:48Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 72,
+  "file": "status/img/hair_72.jpg",
+  "rendered_utc": "2026-12-04T13:56Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 73,
+  "file": "status/img/hair_73.jpg",
+  "rendered_utc": "2026-12-04T14:05Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 74,
+  "file": "status/img/hair_74.jpg",
+  "rendered_utc": "2026-12-04T14:14Z"
+ },
+ {
   "piece": "hair_close",
   "pass": 10,
   "file": "status/img/hair_close_10.jpg",
@@ -1060,6 +1096,42 @@
   "pass": 68,
   "file": "status/img/hair_close_68.jpg",
   "rendered_utc": "2026-12-04T13:12Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 69,
+  "file": "status/img/hair_close_69.jpg",
+  "rendered_utc": "2026-12-04T13:31Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 70,
+  "file": "status/img/hair_close_70.jpg",
+  "rendered_utc": "2026-12-04T13:39Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 71,
+  "file": "status/img/hair_close_71.jpg",
+  "rendered_utc": "2026-12-04T13:48Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 72,
+  "file": "status/img/hair_close_72.jpg",
+  "rendered_utc": "2026-12-04T13:56Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 73,
+  "file": "status/img/hair_close_73.jpg",
+  "rendered_utc": "2026-12-04T14:05Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 74,
+  "file": "status/img/hair_close_74.jpg",
+  "rendered_utc": "2026-12-04T14:14Z"
  },
  {
   "piece": "hair_unreal",
@@ -1768,6 +1840,12 @@
   "pass": 35,
   "file": "status/img/eyes_gate_sheet_35.jpg",
   "rendered_utc": "2026-12-04T13:05Z"
+ },
+ {
+  "piece": "eyes_gate_sheet",
+  "pass": 36,
+  "file": "status/img/eyes_gate_sheet_36.jpg",
+  "rendered_utc": "2026-12-04T13:21Z"
  },
  {
   "piece": "eyes_vs_reference",

@@ -95,3 +95,13 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 - Gate limits changed to David's request: eye-white lightness range 62-90 -> 52-66; pupil must be darker than iris by 5 (was 3).
 - Checks: cornea, lid shadow, tear line pass. Iris fails (pupil darker by 3.2, needs 5: a sky reflection crosses the pupil). Eye white fails (chroma 14.7, limit 14). Lashes fail (17% loose pieces, limit 12%).
 - Still wrong: iris fibres are soft, not as crisp as the reference; open level only, not saved into fit54t or Blender.
+
+## Hair pass 74 (not passed; cards on hold; Blender only)
+- David: front more like his swept-back image; side-front looked bare, wants stubble below it; side fade too sharp, wants it more gradual.
+- Changed: side-front below the hair and in front of the ear carries 1 to 2.6 mm stubble; the hard vertical edge beside the forehead is a soft diagonal that starts as stubble; side fade spread over a taller band; front strands sweep up and back in longer locks with less tip lift. No sideburn below the ear top.
+- Still wrong: front still peaks at the centre and reads as short spikes; side-front stubble lighter and sparser than his photos; back mid-grade slightly mottled. Judged by eye, no scripted hair check rerun. Not yet in Unreal.
+
+## Eye pass 36 (not passed)
+- Iris replaced by one authored from David's iris reference (very dark warm brown, radial fibres, collarette, darker limbus).
+- Checks: cornea, lid shadow, tear line pass. Iris fails (lightness 6.4, min 7; pupil darker by 4.3, needs 5). Eye white fails (chroma 14.7, limit 14). Lashes fail (17% loose pieces, limit 12%).
+- Next: inner and outer eye corners to David's reference photo (upper lid overlapping the lower at the outer corner, no open pink wedge; small rounded inner notch partly covered by the lid fold).
