@@ -66,3 +66,8 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 - Changed: back grade from stubble to full length spread over about 1.7x the height; thinning of 4-15 mm hair now only at the back, so the pale streak behind the right temple is mostly closed; scalp under the upper fade darker on both sides; sideburn skin slightly darkened.
 - Still wrong: back has a mottled middle zone; sideburn reads grey rather than dark; top front unchanged (neater and lower than the right-side photo). Unreal still holds groom 50.
 - Next: top front shape, then re-import to Unreal.
+
+## Hair pass 58 (not passed; cards on hold)
+- Changed: top front: more strands lift at the tip (42% from 30%), lift up to 10 mm (from 7), wider length spread, for the uneven spikes of the right-side photo.
+- Still wrong: from the front the top is now taller and more peaked than the front photo; back mid-grade mottled; sideburn grey. Unreal still holds groom 50.
+- Next: re-import to Unreal, rerun the scripted surface gate.
