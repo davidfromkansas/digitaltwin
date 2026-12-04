@@ -189,3 +189,10 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 **Visual verdict:** not passed. Both eyes carry a small catchlight and read as wet; lower-lid line and corner gloss gone; lashes a dark line with a few stray strokes at the temple end.
 **Open:** eye white slightly dark and uneven on the nasal side; stray lash strokes at the temple end; lash gate numbers unstable; soft fold above the inner corner; contact shadows and the tear-duct blend piece not done; blink not viewed in Unreal; fade not in Unreal.
 **Next:** eye white evenness, lash gate stability, blink in Unreal, then the fade in Unreal.
+
+## Eye corners pass 30 (2026-12-04)
+**Changed** (fit54u copy; fit54t untouched): eye white now uses an authored plain off-white base (l3_eyes/david_sclera.png) in place of the stock sclera picture, whose painted edge showed as a ragged pale patch at the temple end of the narrow opening (switching veins, corner tint, irritation and gradient off one at a time did not remove it). Lash gate: loose-fragment share is now loose area over all lash area; before it was divided only by lashes not touching the iris circle, which is almost none on this narrow eye (that gave 0.81).
+**Measured (eye gate 43, one eye):** cornea PASS; iris PASS (L 12.3, pupil darker by 10.3); lid shadow PASS; sclera FAIL (L 50.5, min 52; 4.0 above skin, min 6; unevenness 12.0, max 9; chroma 8.3 passes) - the mask includes the band shaded by the upper lid; tear line FAIL (continuity 0.58, min 0.6; it has read 0.58-0.75 over five runs with no tear change); lashes FAIL (coverage along lid 0.59, min 0.7; loose fragments 0.21, max 0.12).
+**Visual verdict:** not passed. Whites read clean and even; catchlight in both eyes.
+**Open:** lash line thin where it crosses the dark iris and stray strokes at the temple end; sclera and tear-line checks sit at their limits on the narrow opening; soft fold above inner corner; contact shadows, tear-duct blend piece; blink in Unreal; fade in Unreal.
+**Next:** blink viewed in Unreal, lash strays, then the fade in Unreal.
