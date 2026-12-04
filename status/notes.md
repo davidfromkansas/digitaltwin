@@ -218,3 +218,10 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 **Visual verdict:** not passed. Both sides grade from skin through stubble to full hair without a hard line or pale band; back grades evenly.
 **Open:** top front still stands in short spikes with a centre peak (his photo is flatter and swept back); hairline at the temples is a sharp dark edge against the forehead; one stray strand at the top of each ear; fade starts slightly higher on his left than his right; cards on hold.
 **Next:** clear Unreal cache (disk 2.4 GB), then top front and temple edge.
+
+## Hair top front in Unreal, sheet 83 (2026-12-04)
+**Changed:** front locks lean back and across instead of standing up (groom.py FRONT_UP 0.3, FRONT_BACK 0.9, FRONT_HF -0.15, tip lift 4 mm); the dark mark at the top of each ear was a black arc painted in the skin colour map, not a strand, and is painted out (skin_groom.png; previous kept as skin_groom_81.png); hairline thinning band varies in width along the edge. Unreal cache cleared with the editor closed (2.4 -> 9.0 GB free). Four sides: _ue_sheet83.jpg.
+**Measured:** none; no scripted hair check rerun.
+**Visual verdict:** not passed. Top front is lower and sweeps back and to his left with no centre peak; ear marks gone; side and back fade unchanged.
+**Open:** front hairline still a clean dark arc against the forehead; top still reads as fine separate spikes at the tips, narrower than his photo from the front; fade slightly higher on his left; cards on hold.
+**Next:** lash line fill and lash follow in blink by another route; hairline edge.
