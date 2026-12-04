@@ -307,3 +307,9 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured:** no scripted hair check rerun.
 **Visual verdict:** not passed. _hair87_cmp.jpg (Unreal front, his photo, Unreal side): the top now stands about as tall as in the photo and sweeps up toward his left.
 **Open:** tips are still fine spikes where the photo has a few broad tufts; upper sides flare wider than the photo; a reddish stubble band along the front hairline; fade starts slightly higher on his left.
+
+## Hair pass 88: broader tufts, narrower upper sides (2026-12-04)
+**Changed:** 600 guide locks (was 1,500), clump strength 0.62 (was 0.42), sideways stand-out of the upper sides 4 mm (was 12 mm). Front height as pass 87. x range -0.112 to 0.102 m, top z 1.782 m. Pass 87 groom kept as hair_groom_87.npz.
+**Measured:** no scripted hair check rerun.
+**Visual verdict:** not passed. _hair88_cmp.jpg (Unreal front, his photo, Unreal left and right sides): the top reads as broader tufts swept up toward his left, and the silhouette is closer to the photo's width.
+**Open:** tufts still end in sharper points than the photo's soft ends; the mass leans further to his left than the photo; reddish stubble band along the front hairline; fade starts slightly higher on his left.
