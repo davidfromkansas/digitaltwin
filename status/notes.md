@@ -182,3 +182,10 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 **Visual verdict:** not passed. Bright lower-lid line gone; inner corners no longer glossy, pink muted.
 **Open:** lash ends still scatter over the eye white at the outer end (his right eye) and inner end (his left eye); a dark smear under the iris on the lower lid; soft fold at the inner corner above the lid; blink only measured on the mesh, not viewed in Unreal; combination expressions with blink not rescaled; eye gate; fade not in Unreal; disk 3.0 GB free.
 **Next:** lash ends, eye gate, blink viewed in Unreal, then the fade in Unreal.
+
+## Eye corners pass 29 (2026-12-04)
+**Changed** (fit54u copy; fit54t untouched): upper lashes stop 40 % of the way short of each corner (were 22 %) and are denser and thicker in between (778 strands, 30 micron, median 2.8 mm). Lid shadow layer eased back (strength 0.2) after the first widening greyed the nasal eye white. Added an eye catchlight to the review light: a small weak lamp in front of the face that leaves one highlight on each cornea.
+**Measured (eye gate 41, one eye):** cornea PASS (1 highlight, 77 px); iris PASS (L 12.2, pupil darker by 10.2, fibre detail 3.6); lid shadow PASS; tear line PASS; sclera FAIL (L 51.0, min 52; 4.1 above skin, min 6; blotch 9.2, max 9; chroma 13.8 passes); lashes FAIL (coverage along lid 0.66; loose-fragment share 0.81, was 0.08 on the same lashes one run earlier without the catchlight, so that number is not trusted).
+**Visual verdict:** not passed. Both eyes carry a small catchlight and read as wet; lower-lid line and corner gloss gone; lashes a dark line with a few stray strokes at the temple end.
+**Open:** eye white slightly dark and uneven on the nasal side; stray lash strokes at the temple end; lash gate numbers unstable; soft fold above the inner corner; contact shadows and the tear-duct blend piece not done; blink not viewed in Unreal; fade not in Unreal.
+**Next:** eye white evenness, lash gate stability, blink in Unreal, then the fade in Unreal.
