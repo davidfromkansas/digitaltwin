@@ -5,7 +5,7 @@ Pass numbers are per piece and only order the images; gaps are passes with no sa
 Earlier passes have pictures but no written note here. "Measured" = scripted check. "Visual" = read by eye.
 
 ## Now
-- Working on: eyelashes (strand lashes), then brows, then the open hair items.
+- Working on: the open hair items (back step, right-side streak, sideburn tuft, top front).
 - Blocked: nothing. Hair cards are on hold until the four open hair items are settled.
 
 ## Milestones
@@ -22,6 +22,10 @@ Earlier passes have pictures but no written note here. "Measured" = scripted che
 
 ### Eyes (Unreal, layered: cornea, iris, eye white, lid shadow, tear line, lashes)
 Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Pictures: `eyes_unreal_<pass>`, `eyes_gate_sheet_<pass>`, `eyes_vs_reference_<pass>`.
+- **Pass 32** - Changed: lashes angled about 26 degrees down from straight ahead and capped at 4 mm, so from the front they form a continuous short fringe along the upper lid; brows cut to 2,410 finer strands, feathered at the nose end, colour lifted to a softer brown. Check renders are now shot twice and the second kept (three repeat runs agree).
+  Measured (pass 31, before the brow change): cornea, iris, eye white, lid shadow, tear line pass. Lashes FAIL (21% of lash area in loose pieces, limit 12%; coverage just under minimum). The lash check cannot see lashes where they cross the dark iris.
+  Visual: lashes read as a thin dark upper-lid line at face distance; brows soft with skin showing through. Still wrong: whites too clean; brow tail faint and a little patchy; not saved into the character.
+  Next: hair items (back step, right-side streak, sideburn tuft, top front).
 - **Pass 26** - Changed: lashes shortened to about 3.8 mm (455 strands), shorter and fewer toward the corners, none on the last 2 mm at each corner; lash check now treats a short piece that starts at the lid margin as a short lash, not a broken stroke.
   Measured: cornea, iris, eye white, lid shadow, tear line pass. Lashes FAIL (18% of lash area in loose pieces, limit 12%; lash coverage of the picture just under its minimum).
   Measurement noise: the same scene rendered three times gave iris lightness 4.9, 8.5 and 8.3 (minimum 7), so single iris/eye-white results near a limit are not reliable yet.
@@ -40,8 +44,8 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 - Style target: David's own features (`eyes_features_1/2`) rendered in the Death Stranding manner (soft off-white whites, wet lower rim, fine sparse lashes).
 
 ### Brows
-- Current: 3,980 strands, own dark-brown material, tail extended 8 mm (inferred; the capture dropped it).
-- Visual, still wrong: heavier and darker than David's soft grey-brown brows; clumped at the inner end.
+- Current (eye pass 32): 2,410 finer strands, softer brown, feathered at the nose end, tail extended 8 mm (inferred; the capture dropped it).
+- Visual, still wrong: tail faint and a little patchy. No scripted brow check yet.
 
 ### Hair (`hair_<pass>` four sides beside photos, `hair_close_<pass>`, `hair_unreal_<pass>`)
 - David on the fade and temple (shown passes 46/47 and Unreal sheet 50): "Fade reads right". Covers fade and temple only.
