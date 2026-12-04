@@ -115,3 +115,16 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 - David: outer corner per reference IMG_5553, and inner corners too.
 - Changed: neutral DNA positions of head, lid shadow, tear line, caruncle and lash cards moved together (l3_eyes/eye_corners.py). Inner corner 2-3 mm shorter, slightly raised, last 2 mm of the tip closed (blunt notch with a skin fold beyond). Outer corner: opening closes to a slim taper, upper lid line carries past, tear line tucked. Left lower lid brought forward where the iris showed through. Strand lashes regenerated on the new lid (470 upper, ~3 mm, denser outer third).
 - Still wrong: a glossy speck at the end of the inner fold; inner notch still shows more wet pink than the reference; outer corner on his left eye still shows a pale sliver of white past the lashes; eye-layer gates not rerun on fit54u; expressions (blink) not checked on fit54u.
+
+## Hair pass 80, eye corners pass 11, eye gate run 37 (2026-12-04)
+**Changed**
+- Hair: front-of-ear stubble and the scalp shading under it now fall off over ~1.5 cm toward the cheek (the hard edge was the scalp shading, not stray strands). Hairline density falloff 13 mm (was 7).
+- Eyes (fit54u copy, fit54t untouched): upper lid margin lowered ~2.7 mm over the iris, lower lid raised ~0.7 mm, for a narrow almond opening. Inner corner fold cleaned. Upper lashes regenerated on the new lid: 774 strands, ~2.9 mm.
+**Measured (eye gate run 37, taken before the lid lowering)**
+- Pass: cornea, lid shadow, tear line, lashes (loose fragments 0.05, limit 0.12).
+- Fail: iris (L 6.14, min 7; pupil darker by 4.26, min 5), sclera (chroma 14.74, max 14).
+**Visual verdict:** not passed.
+**Open**
+- Fade: faint lighter streak mid-fade on his right and on the back. Top front still peaks at centre. Not yet in Unreal.
+- Eyes: inner corner slightly too wet-pink; pale sliver at one outer corner; iris/sclera gate fails; gate not rerun after lid lowering; blink untested.
+**Next:** eye gate on the lowered lid, blink test, fade into Unreal, mid-fade streak, top front.

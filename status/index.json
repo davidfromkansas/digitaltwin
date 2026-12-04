@@ -858,6 +858,24 @@
   "rendered_utc": "2026-12-04T15:18Z"
  },
  {
+  "piece": "hair",
+  "pass": 78,
+  "file": "status/img/hair_78.jpg",
+  "rendered_utc": "2026-12-04T15:22Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 79,
+  "file": "status/img/hair_79.jpg",
+  "rendered_utc": "2026-12-04T15:34Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 80,
+  "file": "status/img/hair_80.jpg",
+  "rendered_utc": "2026-12-04T15:46Z"
+ },
+ {
   "piece": "hair_close",
   "pass": 10,
   "file": "status/img/hair_close_10.jpg",
@@ -1168,6 +1186,24 @@
   "pass": 77,
   "file": "status/img/hair_close_77.jpg",
   "rendered_utc": "2026-12-04T15:18Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 78,
+  "file": "status/img/hair_close_78.jpg",
+  "rendered_utc": "2026-12-04T15:22Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 79,
+  "file": "status/img/hair_close_79.jpg",
+  "rendered_utc": "2026-12-04T15:34Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 80,
+  "file": "status/img/hair_close_80.jpg",
+  "rendered_utc": "2026-12-04T15:46Z"
  },
  {
   "piece": "hair_unreal",
@@ -1896,6 +1932,12 @@
   "rendered_utc": "2026-12-04T13:21Z"
  },
  {
+  "piece": "eyes_gate_sheet",
+  "pass": 37,
+  "file": "status/img/eyes_gate_sheet_37.jpg",
+  "rendered_utc": "2026-12-04T15:47Z"
+ },
+ {
   "piece": "eyes_vs_reference",
   "pass": 12,
   "file": "status/img/eyes_vs_reference_12.jpg",
@@ -1960,6 +2002,30 @@
   "pass": 7,
   "file": "status/img/eye_corners_7.jpg",
   "rendered_utc": "2026-12-04T15:14Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 8,
+  "file": "status/img/eye_corners_8.jpg",
+  "rendered_utc": "2026-12-04T15:27Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 9,
+  "file": "status/img/eye_corners_9.jpg",
+  "rendered_utc": "2026-12-04T15:33Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 10,
+  "file": "status/img/eye_corners_10.jpg",
+  "rendered_utc": "2026-12-04T15:56Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 11,
+  "file": "status/img/eye_corners_11.jpg",
+  "rendered_utc": "2026-12-04T16:02Z"
  },
  {
   "piece": "eyes_features",
