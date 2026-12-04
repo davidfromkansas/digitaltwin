@@ -271,3 +271,10 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Visual verdict:** not passed; judged by eye. _ue_sheet84.jpg front: the centre of the hairline now thins into the forehead with skin showing between hairs.
 **Open:** temple corners and the edge down each side of the forehead are still a sharp dark line; top tips read as separate spikes; front silhouette narrower than the photo; fade starts higher on his left.
 **Next:** the temple edge the same way; closed-eye lashes.
+
+## Hair pass 85: temple edge softened; closed-eye lashes third try, not kept (2026-12-04)
+**Hair, changed:** l5_groom/temple_soft.py re-ramps the scalp shading down each side of the forehead over 14 mm, measured in from the bare-skin edge, with an irregular edge (the forehead fix of pass 84 works by height and could not reach this near-vertical edge). Texture before it kept as skin_groom_84.png.
+**Hair, visual verdict:** not passed; judged by eye. _ue_sheet85.jpg: from the sides the temple edge thins into the skin; from the front the temple corners are still dark, because the hair mass above overhangs them.
+**Closed-eye lashes:** third try (LASH_BLINKCLEAR in lash_groom.py: carry each strand to the full-blink pose with its lid triangle, which turns 23 deg median and up to 53 deg, and push it out of the closed-eye skin; 589 of 1190 strands were inside, up to 1.1 mm, 0 after). The close-up looked the same (_blink58.jpg), so strands inside the skin are not the cause of the broken look. Not used; pass 53 set restored.
+**Open:** closed-eye lashes read as broken pieces in the close-up (cause not found; not yet checked whether it shows at normal viewing distance); top tips read as spikes; front silhouette narrow; fade higher on his left.
+**Next:** check the closed-eye lashes at normal viewing distance; front silhouette width.
