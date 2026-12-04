@@ -225,3 +225,10 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 **Visual verdict:** not passed. Top front is lower and sweeps back and to his left with no centre peak; ear marks gone; side and back fade unchanged.
 **Open:** front hairline still a clean dark arc against the forehead; top still reads as fine separate spikes at the tips, narrower than his photo from the front; fade slightly higher on his left; cards on hold.
 **Next:** lash line fill and lash follow in blink by another route; hairline edge.
+
+## Eye blink pass 34: lashes follow the lid (2026-12-04)
+**Changed** (fit54u copy; fit54t untouched): lash strands are attached to the lid skin again, by a route that does not crash. Cause of the pass-33 crashes: the binding was created with the asset factory, which leaves it unbuilt (its build call needs a callback the script did not pass); the editor then crashed when the lash component asked for it. The binding is now made with the engine's GroomLibrary call, which builds it, saved, and set on the component in a separate step (l3_eyes/lash_pass.sh). Not the cause: the head's 8 detail levels (a one-level copy crashed the same way, and its blink did not work). After the cache clear the fit54u head did not blink until its DNA was re-applied in Unreal (m3_take6_dna_u.py).
+**Measured:** none new; eye gate not rerun.
+**Visual verdict:** not passed. _blink34.jpg (open, half, full blink): lashes ride down with the upper lid and lie as a fringe along the closed lid line; lids close fully.
+**Open:** closed-eye lashes read long and spiky; one stray strand above his left lid; the route has run once, not yet repeated after a lash regeneration; lash line thin over the iris; soft fold above inner corner; contact shadows, tear-duct blend piece; blink with other expressions.
+**Next:** repeat the attachment after regenerating a fuller, shorter lash set; eye gate; blink with expressions.
