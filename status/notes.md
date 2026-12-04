@@ -151,3 +151,13 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 **Visual verdict:** not passed. Ridge much weaker at mid-lid; a faint band remains toward both corners.
 **Open:** residual groove toward the corners; lash ends heavy and past the outer corner; inner corner slightly too wet-pink; lower-detail meshes not smoothed; blink untested.
 **Next:** residual groove, lash ends, blink test, eye gate.
+
+## Eye corners pass 16 (2026-12-04)
+**Incident:** disk filled (551 MB free); Unreal crashed and the fit54u character asset was saved truncated. Freed 8 GB (Unreal derived-data cache, temp), rebuilt fit54u from fit54t + the edited neutral. fit54t untouched.
+**Changed** (fit54u copy)
+- Groove fill now covers the whole lid width (206 vertices, was 110).
+- Lashes lean outward less toward the corners; they no longer run past the outer corner.
+**Measured:** eye gate not rerun.
+**Visual verdict:** not passed. A glossy band still follows the lid about 1.5 mm above the margin, strongest at the inner corners; from the side it is the rounded roll of the lid margin catching light, not a groove.
+**Open:** lid-margin roll/gloss; lashes now thin and clumped mid-lid; inner corner slightly too wet-pink; lower-detail meshes not smoothed; blink untested; fade not in Unreal.
+**Next:** flatten the lid-margin roll and lower its gloss, even out lash density, blink test, eye gate.
