@@ -105,3 +105,13 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 - Iris replaced by one authored from David's iris reference (very dark warm brown, radial fibres, collarette, darker limbus).
 - Checks: cornea, lid shadow, tear line pass. Iris fails (lightness 6.4, min 7; pupil darker by 4.3, needs 5). Eye white fails (chroma 14.7, limit 14). Lashes fail (17% loose pieces, limit 12%).
 - Next: inner and outer eye corners to David's reference photo (upper lid overlapping the lower at the outer corner, no open pink wedge; small rounded inner notch partly covered by the lid fold).
+
+## Hair pass 77 (not passed; cards on hold; Blender only)
+- David: left and right sides should look like a natural fade; on pass 75 he said "Keep refining" (bare-skin height not changed).
+- Changed (75-77): the fade keeps near-full root density and only shortens (147k strands, was 112k); finer stubble shafts; scalp under stubble is tinted grey-black rather than darkened skin tone; scalp under 5-15 mm hair darker so the fade runs dark to light one way; temple edge and the front-of-ear stubble edge feathered wider.
+- Still wrong: front-of-ear stubble still ends in a visible diagonal edge against the cheek; faint lighter streak mid-fade on his right; less bare skin at the bottom than his photos; top front unchanged (still peaks at the centre). Judged by eye, no scripted hair check rerun; not yet in Unreal.
+
+## Eye corners pass 7 (not passed; Unreal, derivative character fit54u; fit54t untouched)
+- David: outer corner per reference IMG_5553, and inner corners too.
+- Changed: neutral DNA positions of head, lid shadow, tear line, caruncle and lash cards moved together (l3_eyes/eye_corners.py). Inner corner 2-3 mm shorter, slightly raised, last 2 mm of the tip closed (blunt notch with a skin fold beyond). Outer corner: opening closes to a slim taper, upper lid line carries past, tear line tucked. Left lower lid brought forward where the iris showed through. Strand lashes regenerated on the new lid (470 upper, ~3 mm, denser outer third).
+- Still wrong: a glossy speck at the end of the inner fold; inner notch still shows more wet pink than the reference; outer corner on his left eye still shows a pale sliver of white past the lashes; eye-layer gates not rerun on fit54u; expressions (blink) not checked on fit54u.

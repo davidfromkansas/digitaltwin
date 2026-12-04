@@ -840,6 +840,24 @@
   "rendered_utc": "2026-12-04T14:14Z"
  },
  {
+  "piece": "hair",
+  "pass": 75,
+  "file": "status/img/hair_75.jpg",
+  "rendered_utc": "2026-12-04T14:38Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 76,
+  "file": "status/img/hair_76.jpg",
+  "rendered_utc": "2026-12-04T15:01Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 77,
+  "file": "status/img/hair_77.jpg",
+  "rendered_utc": "2026-12-04T15:18Z"
+ },
+ {
   "piece": "hair_close",
   "pass": 10,
   "file": "status/img/hair_close_10.jpg",
@@ -1134,6 +1152,24 @@
   "rendered_utc": "2026-12-04T14:14Z"
  },
  {
+  "piece": "hair_close",
+  "pass": 75,
+  "file": "status/img/hair_close_75.jpg",
+  "rendered_utc": "2026-12-04T14:38Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 76,
+  "file": "status/img/hair_close_76.jpg",
+  "rendered_utc": "2026-12-04T15:01Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 77,
+  "file": "status/img/hair_close_77.jpg",
+  "rendered_utc": "2026-12-04T15:18Z"
+ },
+ {
   "piece": "hair_unreal",
   "pass": 2,
   "file": "status/img/hair_unreal_2.jpg",
@@ -1264,6 +1300,12 @@
   "pass": 68,
   "file": "status/img/hair_unreal_68.jpg",
   "rendered_utc": "2026-12-04T13:13Z"
+ },
+ {
+  "piece": "hair_unreal",
+  "pass": 74,
+  "file": "status/img/hair_unreal_74.jpg",
+  "rendered_utc": "2026-12-04T14:16Z"
  },
  {
   "piece": "brows",
@@ -1644,6 +1686,12 @@
   "rendered_utc": "2026-12-04T13:14Z"
  },
  {
+  "piece": "eyes_unreal",
+  "pass": 37,
+  "file": "status/img/eyes_unreal_37.jpg",
+  "rendered_utc": "2026-12-04T14:30Z"
+ },
+ {
   "piece": "eyes_gate_sheet",
   "pass": 1,
   "file": "status/img/eyes_gate_sheet_1.jpg",
@@ -1876,6 +1924,42 @@
   "pass": 32,
   "file": "status/img/eyes_vs_reference_32.jpg",
   "rendered_utc": "2026-12-04T11:03Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 2,
+  "file": "status/img/eye_corners_2.jpg",
+  "rendered_utc": "2026-12-04T14:42Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 3,
+  "file": "status/img/eye_corners_3.jpg",
+  "rendered_utc": "2026-12-04T14:49Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 4,
+  "file": "status/img/eye_corners_4.jpg",
+  "rendered_utc": "2026-12-04T14:56Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 5,
+  "file": "status/img/eye_corners_5.jpg",
+  "rendered_utc": "2026-12-04T15:04Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 6,
+  "file": "status/img/eye_corners_6.jpg",
+  "rendered_utc": "2026-12-04T15:11Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 7,
+  "file": "status/img/eye_corners_7.jpg",
+  "rendered_utc": "2026-12-04T15:14Z"
  },
  {
   "piece": "eyes_features",
