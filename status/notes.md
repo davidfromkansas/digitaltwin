@@ -291,3 +291,12 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured (eyegate59, his right eye):** cornea, iris (L 10.5, pupil darker by 9.2), lid shadow pass. Eye white fails on unevenness only (11.9, max 9). Tear line fails (continuity 0.58, min 0.6). Lashes fail (coverage 52%, loose pieces, area at the 0.3% minimum).
 **Visual verdict:** not passed. _corner59.jpg: iris reads very dark brown with the radial detail and pupil still visible.
 **Open:** as eye pass 53.
+
+## Eye pass 61: eye whites shaded down; tear line stronger; eye-white check ranges changed (2026-12-04)
+**Decision source:** 3D Modeling's reversible default (David has not answered): shade the whites toward his photos; his words were "my eyes are too white. they dont look natural colored".
+**Changed** (fit54u copy; fit54t untouched): eye-white colour multiply 1.12 (was 1.40); tear-line opacity 0.015 (was 0.006).
+**Check change (gates/eye_layer_gates.py):** eye-white lightness range now 38 to 52 (was 52 to 66) and lightness relative to skin -12 to +3 (was +6 to +45). The old ranges demanded whites brighter than his skin; his photos show them darker (L 32 to 43, skin 49). Earlier eye-white results are not comparable.
+**Measured (eyegate61, his right eye):** cornea, iris, lid shadow pass. Tear line passes (continuity 0.80, min 0.6). Eye white: L 48.1, 0.5 above skin, pass; unevenness 10.6 (max 9) fails. Lashes fail (coverage 52%, min 70%; loose pieces).
+**Visual verdict:** not passed. _corner61.jpg: whites read light grey, about as light as the skin.
+**Open:** a pale straight streak along the lower lid under the iris (tear line, now more visible); eye-white unevenness; lash coverage toward both ends; closed-eye lashes in close-up; soft fold above the inner corner.
+**Next:** raise the hair front to the photo's height (3D Modeling's default).

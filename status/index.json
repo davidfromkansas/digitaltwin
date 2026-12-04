@@ -2064,6 +2064,18 @@
   "rendered_utc": "2026-12-04T23:19Z"
  },
  {
+  "piece": "eyes_gate_sheet",
+  "pass": 60,
+  "file": "status/img/eyes_gate_sheet_60.jpg",
+  "rendered_utc": "2026-12-04T23:20Z"
+ },
+ {
+  "piece": "eyes_gate_sheet",
+  "pass": 61,
+  "file": "status/img/eyes_gate_sheet_61.jpg",
+  "rendered_utc": "2026-12-04T23:22Z"
+ },
+ {
   "piece": "eyes_vs_reference",
   "pass": 12,
   "file": "status/img/eyes_vs_reference_12.jpg",
@@ -2410,6 +2422,18 @@
   "pass": 59,
   "file": "status/img/eye_corners_59.jpg",
   "rendered_utc": "2026-12-04T23:18Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 60,
+  "file": "status/img/eye_corners_60.jpg",
+  "rendered_utc": "2026-12-04T23:21Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 61,
+  "file": "status/img/eye_corners_61.jpg",
+  "rendered_utc": "2026-12-04T23:23Z"
  },
  {
   "piece": "eye_blink",
