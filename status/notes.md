@@ -128,3 +128,18 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 - Fade: faint lighter streak mid-fade on his right and on the back. Top front still peaks at centre. Not yet in Unreal.
 - Eyes: inner corner slightly too wet-pink; pale sliver at one outer corner; iris/sclera gate fails; gate not rerun after lid lowering; blink untested.
 **Next:** eye gate on the lowered lid, blink test, fade into Unreal, mid-fade streak, top front.
+
+## Eye corners pass 14, eye gate run 38 (2026-12-04)
+**Changed** (fit54u copy)
+- Lid lowering now spreads up to the brow instead of moving only the margin; upper lid lowered 2.4 mm (was 2.7).
+- Lashes laid outward along the lid (713 strands, ~2.9 mm, thinner shafts) so they read as a line, not upright spikes.
+- DNA vertex normals are now updated for moved vertices.
+**Measured (gate run 38, on pass 11 lid)**
+- Pass: cornea, iris (L 7.97, pupil darker by 6.11), tear line.
+- Fail: sclera chroma 14.98 (max 14); lid shadow darkening 0.8; lash loose fragments 0.13 (max 0.12).
+- Iris result flipped from run 37 with no iris change, so it is at the limit, not settled.
+**Visual verdict:** not passed.
+**Open**
+- A pale ridge still runs above the upper lid margin. Ruled out: skin texture, a crease pocket in the mesh, stale normals. Cause not found.
+- Lashes are heavy at both ends and run past the outer corner. Inner corner slightly too wet-pink. Blink untested.
+**Next:** find the ridge (render shading buffers one at a time), trim lash ends, blink test.
