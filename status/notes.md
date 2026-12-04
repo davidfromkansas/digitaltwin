@@ -278,3 +278,9 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Closed-eye lashes:** third try (LASH_BLINKCLEAR in lash_groom.py: carry each strand to the full-blink pose with its lid triangle, which turns 23 deg median and up to 53 deg, and push it out of the closed-eye skin; 589 of 1190 strands were inside, up to 1.1 mm, 0 after). The close-up looked the same (_blink58.jpg), so strands inside the skin are not the cause of the broken look. Not used; pass 53 set restored.
 **Open:** closed-eye lashes read as broken pieces in the close-up (cause not found; not yet checked whether it shows at normal viewing distance); top tips read as spikes; front silhouette narrow; fade higher on his left.
 **Next:** check the closed-eye lashes at normal viewing distance; front silhouette width.
+
+## Hair pass 86: thicker locks on top (2026-12-04)
+**Changed:** strands gather into 1,500 locks (was about 4,900), same 141k strands (groom.py 100000 1500 3 4, FRONT_UP 0.3, FRONT_BACK 0.9, FRONT_HF -0.15). Previous groom kept as hair_groom_85.npz.
+**Visual verdict:** not passed; judged by eye against refs/photos/front.jpg. _ue_sheet86.jpg: the top reads as tufts instead of a haze of fine spikes, closer to the photo.
+**Open:** the photo's top is taller and sweeps up toward his left in a few large tufts, ours leans back lower; silhouette at the upper sides a little narrower; fade higher on his left.
+**Next:** eye-white evenness; tear line.
