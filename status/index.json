@@ -2184,6 +2184,12 @@
   "rendered_utc": "2026-12-04T19:42Z"
  },
  {
+  "piece": "eye_corners",
+  "pass": 33,
+  "file": "status/img/eye_corners_33.jpg",
+  "rendered_utc": "2026-12-04T20:46Z"
+ },
+ {
   "piece": "eyes_features",
   "pass": 1,
   "file": "status/img/eyes_features_1.jpg",

@@ -204,3 +204,10 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 **Visual verdict:** not passed. _blink31.jpg (open | half | full blink): lashes ride the lid down and at full blink lie as a fringe over the closed lid line. Open eye looks the same as pass 30.
 **Open:** one or two stray lash strands sit above the lid on his left eye at half/full blink; closed-eye lashes read slightly long and spiky; lash line thin over the iris; soft fold above inner corner; contact shadows, tear-duct blend piece; blink with other expressions; fade in Unreal.
 **Next:** lash line fill and strays, then the fade in Unreal.
+
+## Eye corners pass 33 (2026-12-04)
+**Changed** (fit54u copy; fit54t untouched): lash attachment to the lid skin is withdrawn. It built once (pass 31) and then crashed Unreal on each of five further builds (same assertion inside the engine's hair binding code, index -1 into an array of 8), with the pass-30 lashes and a denser set, on a fresh binding name, after a fresh fit54u re-import and after waiting for renders. Lashes are back on the head bone; scene restored to the pass-30 state (778 strands). lash_pass.sh now removes the lash actor before re-importing the lash groom.
+**Measured:** none new.
+**Visual verdict:** not passed. Open eye matches pass 30. During a blink the lashes again stay where the open lid was.
+**Open:** lashes following the lid in a blink (cause of the engine crash not found); lash line fill and strays; soft fold above inner corner; contact shadows, tear-duct blend piece; blink with other expressions; fade in Unreal; disk 2.4 GB free.
+**Next:** the fade in Unreal; lash attachment by another route (binding built against a mesh with fewer detail levels, or lash cards skinned to the lid for blinks).
