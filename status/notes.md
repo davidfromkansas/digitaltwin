@@ -22,6 +22,11 @@ Earlier passes have pictures but no written note here. "Measured" = scripted che
 
 ### Eyes (Unreal, layered: cornea, iris, eye white, lid shadow, tear line, lashes)
 Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Pictures: `eyes_unreal_<pass>`, `eyes_gate_sheet_<pass>`, `eyes_vs_reference_<pass>`.
+- **Pass 26** - Changed: lashes shortened to about 3.8 mm (455 strands), shorter and fewer toward the corners, none on the last 2 mm at each corner; lash check now treats a short piece that starts at the lid margin as a short lash, not a broken stroke.
+  Measured: cornea, iris, eye white, lid shadow, tear line pass. Lashes FAIL (18% of lash area in loose pieces, limit 12%; lash coverage of the picture just under its minimum).
+  Measurement noise: the same scene rendered three times gave iris lightness 4.9, 8.5 and 8.3 (minimum 7), so single iris/eye-white results near a limit are not reliable yet.
+  Visual, still wrong: lashes at one end of the lid stick out sideways and longer than the rest; whites too clean; brows unchanged.
+  Next: the sideways lashes, steady the check renders, then brows.
 - **Pass 20** - Changed: lash strips replaced by 448 real hair strands on the upper lid, short, straight, forward and slightly down; no lower lashes. Lash check changed from "dark above the lid" to "unbroken fringe along the lid".
   Measured: cornea, eye white, lid shadow, tear line pass. Iris FAIL (lightness 6.92, minimum 7; the lashes now shade it). Lashes FAIL (46% of lash area in broken pieces, limit 12%).
   Visual, still wrong: inner-end lashes too long and tangled over the white; fringe thin elsewhere; whites too clean.
