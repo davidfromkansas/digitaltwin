@@ -2016,6 +2016,12 @@
   "rendered_utc": "2026-12-04T22:05Z"
  },
  {
+  "piece": "eyes_gate_sheet",
+  "pass": 46,
+  "file": "status/img/eyes_gate_sheet_46.jpg",
+  "rendered_utc": "2026-12-04T22:23Z"
+ },
+ {
   "piece": "eyes_vs_reference",
   "pass": 12,
   "file": "status/img/eyes_vs_reference_12.jpg",
@@ -2250,6 +2256,60 @@
   "rendered_utc": "2026-12-04T21:58Z"
  },
  {
+  "piece": "eye_corners",
+  "pass": 39,
+  "file": "status/img/eye_corners_39.jpg",
+  "rendered_utc": "2026-12-04T22:10Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 40,
+  "file": "status/img/eye_corners_40.jpg",
+  "rendered_utc": "2026-12-04T22:11Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 41,
+  "file": "status/img/eye_corners_41.jpg",
+  "rendered_utc": "2026-12-04T22:13Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 42,
+  "file": "status/img/eye_corners_42.jpg",
+  "rendered_utc": "2026-12-04T22:14Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 43,
+  "file": "status/img/eye_corners_43.jpg",
+  "rendered_utc": "2026-12-04T22:15Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 44,
+  "file": "status/img/eye_corners_44.jpg",
+  "rendered_utc": "2026-12-04T22:17Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 45,
+  "file": "status/img/eye_corners_45.jpg",
+  "rendered_utc": "2026-12-04T22:18Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 46,
+  "file": "status/img/eye_corners_46.jpg",
+  "rendered_utc": "2026-12-04T22:20Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 47,
+  "file": "status/img/eye_corners_47.jpg",
+  "rendered_utc": "2026-12-04T22:26Z"
+ },
+ {
   "piece": "eye_blink",
   "pass": 19,
   "file": "status/img/eye_blink_19.jpg",
@@ -2284,6 +2344,18 @@
   "pass": 36,
   "file": "status/img/eye_blink_36.jpg",
   "rendered_utc": "2026-12-04T22:04Z"
+ },
+ {
+  "piece": "eye_blink",
+  "pass": 46,
+  "file": "status/img/eye_blink_46.jpg",
+  "rendered_utc": "2026-12-04T22:21Z"
+ },
+ {
+  "piece": "eye_blink",
+  "pass": 47,
+  "file": "status/img/eye_blink_47.jpg",
+  "rendered_utc": "2026-12-04T22:25Z"
  },
  {
   "piece": "eye_expressions",
