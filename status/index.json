@@ -714,6 +714,36 @@
   "rendered_utc": "2026-12-04T09:52Z"
  },
  {
+  "piece": "hair",
+  "pass": 53,
+  "file": "status/img/hair_53.jpg",
+  "rendered_utc": "2026-12-04T11:11Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 54,
+  "file": "status/img/hair_54.jpg",
+  "rendered_utc": "2026-12-04T11:16Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 55,
+  "file": "status/img/hair_55.jpg",
+  "rendered_utc": "2026-12-04T11:19Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 56,
+  "file": "status/img/hair_56.jpg",
+  "rendered_utc": "2026-12-04T11:23Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 57,
+  "file": "status/img/hair_57.jpg",
+  "rendered_utc": "2026-12-04T11:27Z"
+ },
+ {
   "piece": "hair_close",
   "pass": 10,
   "file": "status/img/hair_close_10.jpg",
@@ -880,6 +910,36 @@
   "pass": 52,
   "file": "status/img/hair_close_52.jpg",
   "rendered_utc": "2026-12-04T09:52Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 53,
+  "file": "status/img/hair_close_53.jpg",
+  "rendered_utc": "2026-12-04T11:11Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 54,
+  "file": "status/img/hair_close_54.jpg",
+  "rendered_utc": "2026-12-04T11:16Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 55,
+  "file": "status/img/hair_close_55.jpg",
+  "rendered_utc": "2026-12-04T11:19Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 56,
+  "file": "status/img/hair_close_56.jpg",
+  "rendered_utc": "2026-12-04T11:23Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 57,
+  "file": "status/img/hair_close_57.jpg",
+  "rendered_utc": "2026-12-04T11:27Z"
  },
  {
   "piece": "hair_unreal",

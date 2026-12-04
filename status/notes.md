@@ -61,3 +61,8 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 ### Teeth and mouth (`teeth_<pass>`)
 - First pass only: own colour texture and glossy material in Unreal.
 - Still wrong: gums too bright, soft gum margin, no variation between teeth; not checked through an open mouth.
+
+## Hair pass 57 (not passed; cards on hold)
+- Changed: back grade from stubble to full length spread over about 1.7x the height; thinning of 4-15 mm hair now only at the back, so the pale streak behind the right temple is mostly closed; scalp under the upper fade darker on both sides; sideburn skin slightly darkened.
+- Still wrong: back has a mottled middle zone; sideburn reads grey rather than dark; top front unchanged (neater and lower than the right-side photo). Unreal still holds groom 50.
+- Next: top front shape, then re-import to Unreal.
