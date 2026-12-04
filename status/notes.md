@@ -197,3 +197,10 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 **Open:** lash line thin where it crosses the dark iris and stray strokes at the temple end; sclera and tear-line checks sit at their limits on the narrow opening; soft fold above inner corner; contact shadows, tear-duct blend piece; blink in Unreal; fade in Unreal.
 **Next:** blink viewed in Unreal, lash strays, then the fade in Unreal.
 **Blink viewed in Unreal (pass 30, _blink30.jpg: half blink | full blink):** lids close and meet along the whole eye at full blink with no gap, no upper lid riding over the lower and no pit at the inner corner. The strand lashes do not follow the lid: they stay where the open lid was, so they float on the lid skin during a blink (the lash strands are not yet attached to the moving skin). Blink combined with other expressions not viewed.
+
+## Eye corners pass 31 (2026-12-04)
+**Changed** (fit54u copy; fit54t untouched): the strand lashes are now attached to the skin of the fit54u head (a groom binding, /Game/Twin6Groom/David_Lashes_Binding), not just to the head bone, so they travel with the upper lid.
+**Measured:** none; eye gate not rerun (open-eye render is unchanged from pass 30 by eye).
+**Visual verdict:** not passed. _blink31.jpg (open | half | full blink): lashes ride the lid down and at full blink lie as a fringe over the closed lid line. Open eye looks the same as pass 30.
+**Open:** one or two stray lash strands sit above the lid on his left eye at half/full blink; closed-eye lashes read slightly long and spiky; lash line thin over the iris; soft fold above inner corner; contact shadows, tear-duct blend piece; blink with other expressions; fade in Unreal.
+**Next:** lash line fill and strays, then the fade in Unreal.
