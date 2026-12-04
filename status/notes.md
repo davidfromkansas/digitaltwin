@@ -196,3 +196,4 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 **Visual verdict:** not passed. Whites read clean and even; catchlight in both eyes.
 **Open:** lash line thin where it crosses the dark iris and stray strokes at the temple end; sclera and tear-line checks sit at their limits on the narrow opening; soft fold above inner corner; contact shadows, tear-duct blend piece; blink in Unreal; fade in Unreal.
 **Next:** blink viewed in Unreal, lash strays, then the fade in Unreal.
+**Blink viewed in Unreal (pass 30, _blink30.jpg: half blink | full blink):** lids close and meet along the whole eye at full blink with no gap, no upper lid riding over the lower and no pit at the inner corner. The strand lashes do not follow the lid: they stay where the open lid was, so they float on the lid skin during a blink (the lash strands are not yet attached to the moving skin). Blink combined with other expressions not viewed.
