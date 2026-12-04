@@ -2358,6 +2358,18 @@
   "rendered_utc": "2026-12-04T22:46Z"
  },
  {
+  "piece": "eye_corners",
+  "pass": 54,
+  "file": "status/img/eye_corners_54.jpg",
+  "rendered_utc": "2026-12-04T22:49Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 55,
+  "file": "status/img/eye_corners_55.jpg",
+  "rendered_utc": "2026-12-04T22:53Z"
+ },
+ {
   "piece": "eye_blink",
   "pass": 19,
   "file": "status/img/eye_blink_19.jpg",
@@ -2434,6 +2446,24 @@
   "pass": 53,
   "file": "status/img/eye_blink_53.jpg",
   "rendered_utc": "2026-12-04T22:47Z"
+ },
+ {
+  "piece": "eye_blink",
+  "pass": 54,
+  "file": "status/img/eye_blink_54.jpg",
+  "rendered_utc": "2026-12-04T22:50Z"
+ },
+ {
+  "piece": "eye_blink",
+  "pass": 55,
+  "file": "status/img/eye_blink_55.jpg",
+  "rendered_utc": "2026-12-04T22:54Z"
+ },
+ {
+  "piece": "eye_blink",
+  "pass": 56,
+  "file": "status/img/eye_blink_56.jpg",
+  "rendered_utc": "2026-12-04T22:57Z"
  },
  {
   "piece": "eye_expressions",

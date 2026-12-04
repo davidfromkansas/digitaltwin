@@ -261,3 +261,6 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 **Visual verdict:** not passed. _corner53.jpg: lashes read as a fine, subtle fringe; whites lighter. _blink53.jpg: lashes follow the lid. _expr50.jpg: lids and lashes hold in all six expressions.
 **Open:** fringe sparse over the eye white toward both ends (the 53% coverage); at full blink the lashes show 1 to 2 mm below the lid seam as broken pieces (they dip into the lower lid); eye white graded dark to light across the eye; brow hair blurs with brows down; soft fold above inner corner; paler patch of skin on the upper lid.
 **Next:** closed-eye lashes; lash ends; then the front hairline.
+
+## Closed-eye lashes: two tries, neither kept (2026-12-04)
+Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the lid line and the open-eye fringe got sparser (_corner54, _blink54). Roots 0.25 mm further forward: the lashes attached to the brow fold again and stayed above the lid in a blink (_blink55); the attachment picks the nearest skin triangle and the fold lies within about 0.3 mm of the lid margin. Pass 53 lash set restored (l3_eyes/lash_current.sh). Open: closed-eye lashes.
