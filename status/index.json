@@ -2106,6 +2106,30 @@
   "rendered_utc": "2026-12-04T18:51Z"
  },
  {
+  "piece": "eye_corners",
+  "pass": 24,
+  "file": "status/img/eye_corners_24.jpg",
+  "rendered_utc": "2026-12-04T19:01Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 25,
+  "file": "status/img/eye_corners_25.jpg",
+  "rendered_utc": "2026-12-04T19:05Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 26,
+  "file": "status/img/eye_corners_26.jpg",
+  "rendered_utc": "2026-12-04T19:17Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 27,
+  "file": "status/img/eye_corners_27.jpg",
+  "rendered_utc": "2026-12-04T19:21Z"
+ },
+ {
   "piece": "eyes_features",
   "pass": 1,
   "file": "status/img/eyes_features_1.jpg",
