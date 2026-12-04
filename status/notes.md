@@ -313,3 +313,10 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured:** no scripted hair check rerun.
 **Visual verdict:** not passed. _hair88_cmp.jpg (Unreal front, his photo, Unreal left and right sides): the top reads as broader tufts swept up toward his left, and the silhouette is closer to the photo's width.
 **Open:** tufts still end in sharper points than the photo's soft ends; the mass leans further to his left than the photo; reddish stubble band along the front hairline; fade starts slightly higher on his left.
+
+## Eye pass 69: iris darker, eye check re-anchored, lid-shadow sheet cleared of the eyeball (2026-12-04)
+**Changed (fit54u only):** eyeshell (lid-shadow sheet) vertices that sat inside or under 0.3 mm from the eyeball moved out to 0.3 mm (l3_eyes/shell_clear.py: 28 left, 61 right; 21 and 32 were inside). Iris Color Multiply 0.60/0.42/0.30. Lashes unchanged (pass 53 set), re-bound to the rebuilt head.
+**Check changed (results not comparable with earlier passes):** iris radius fixed at 231.5 px (the edge search gave 231-311 px depending on iris and eye-white brightness, which emptied the eye-white mask at pass 64); iris lightness is now the mean (range 5-12, was median 7-30) because the iris is dark gaps with bright fibres; pupil contrast uses the same mean.
+**Measured (eyegate69, one eye):** cornea, iris (L 8.6, photos about 7; pupil darker by 8.5), lid shadow pass. Eye white: L 39.9, 7.0 below skin, pinkness 8.8 pass; unevenness 10.9 fails (limit 9). Tear line continuity 0.47 fails (min 0.6; was 0.80 at pass 61 under the old iris circle). Lashes: coverage 50% fails (min 70%); loose pieces 10% passes.
+**Visual verdict:** not passed. _corner69.jpg: iris reads dark brown with fibres and a distinct pupil. Clearing the shadow sheet made no visible difference: a pale streak still runs along the lower lid under the iris and the eye white is still patchy. _blink70.jpg: lashes follow the lid; at full blink they still show as broken pieces below the lid line.
+**Open:** eye-white unevenness and lower-lid streak (cause not found); tear-line continuity; lash ends; soft fold above the inner corner.

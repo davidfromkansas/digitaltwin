@@ -2088,6 +2088,54 @@
   "rendered_utc": "2026-12-04T23:22Z"
  },
  {
+  "piece": "eyes_gate_sheet",
+  "pass": 62,
+  "file": "status/img/eyes_gate_sheet_62.jpg",
+  "rendered_utc": "2026-12-04T23:28Z"
+ },
+ {
+  "piece": "eyes_gate_sheet",
+  "pass": 63,
+  "file": "status/img/eyes_gate_sheet_63.jpg",
+  "rendered_utc": "2026-12-04T23:30Z"
+ },
+ {
+  "piece": "eyes_gate_sheet",
+  "pass": 64,
+  "file": "status/img/eyes_gate_sheet_64.jpg",
+  "rendered_utc": "2026-12-04T23:42Z"
+ },
+ {
+  "piece": "eyes_gate_sheet",
+  "pass": 65,
+  "file": "status/img/eyes_gate_sheet_65.jpg",
+  "rendered_utc": "2026-12-04T23:44Z"
+ },
+ {
+  "piece": "eyes_gate_sheet",
+  "pass": 66,
+  "file": "status/img/eyes_gate_sheet_66.jpg",
+  "rendered_utc": "2026-12-04T23:45Z"
+ },
+ {
+  "piece": "eyes_gate_sheet",
+  "pass": 67,
+  "file": "status/img/eyes_gate_sheet_67.jpg",
+  "rendered_utc": "2026-12-04T23:48Z"
+ },
+ {
+  "piece": "eyes_gate_sheet",
+  "pass": 68,
+  "file": "status/img/eyes_gate_sheet_68.jpg",
+  "rendered_utc": "2026-12-04T23:50Z"
+ },
+ {
+  "piece": "eyes_gate_sheet",
+  "pass": 69,
+  "file": "status/img/eyes_gate_sheet_69.jpg",
+  "rendered_utc": "2026-12-04T23:51Z"
+ },
+ {
   "piece": "eyes_vs_reference",
   "pass": 12,
   "file": "status/img/eyes_vs_reference_12.jpg",
@@ -2448,6 +2496,24 @@
   "rendered_utc": "2026-12-04T23:23Z"
  },
  {
+  "piece": "eye_corners",
+  "pass": 62,
+  "file": "status/img/eye_corners_62.jpg",
+  "rendered_utc": "2026-12-04T23:28Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 64,
+  "file": "status/img/eye_corners_64.jpg",
+  "rendered_utc": "2026-12-04T23:40Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 69,
+  "file": "status/img/eye_corners_69.jpg",
+  "rendered_utc": "2026-12-04T23:52Z"
+ },
+ {
   "piece": "eye_blink",
   "pass": 19,
   "file": "status/img/eye_blink_19.jpg",
@@ -2554,6 +2620,12 @@
   "pass": 58,
   "file": "status/img/eye_blink_58.jpg",
   "rendered_utc": "2026-12-04T23:12Z"
+ },
+ {
+  "piece": "eye_blink",
+  "pass": 70,
+  "file": "status/img/eye_blink_70.jpg",
+  "rendered_utc": "2026-12-04T23:55Z"
  },
  {
   "piece": "eye_expressions",
