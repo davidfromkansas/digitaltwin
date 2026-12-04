@@ -168,3 +168,10 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 **Visual verdict:** not passed. The glossy band/roll above the upper lid is gone; a soft matte fold edge remains a few mm above the lash line.
 **Open:** soft fold edge; blink overshoot at full blink; a small pit above the inner corner when blinking; lash ends scattered over the eye white at both corners; inner corner slightly too wet-pink; fade not in Unreal.
 **Next:** cap the blink range, soften the fold edge, clean lash ends, eye gate.
+
+## Eye corners pass 23 (2026-12-04)
+**Changed** (fit54u copy; fit54t untouched): lash roots now come from the lash cards stored in the character file itself, not an older copy of them (the older copy sat a median 0.45 mm, at most 2.3 mm, from the current cards). The brow fold now stops a set distance above the lowered lid margin so it no longer covers the lash roots. Lashes lean outward less (0.5, was 0.8). 678 upper strands, median 2.8 mm.
+**Measured:** nothing new; eye gate not rerun, blink not rerun on this shape.
+**Visual verdict:** not passed. Lashes read as a more even dark line along the lid in the middle; the fold above the lid still shows as a visible edge running from the inner corner over the lid.
+**Open:** fold edge above the lid (reads as a crease); lash ends still break up into separate strokes at both corners; bright glossy line along the lower lid; inner corner too wet-pink; blink overshoot at full blink; inner-corner pit when blinking; fade not in Unreal; disk at 2.6 GB free.
+**Next:** fold edge, lower-lid gloss and inner-corner pink, lash ends, then blink cap and eye gate.

@@ -2082,6 +2082,30 @@
   "rendered_utc": "2026-12-04T18:15Z"
  },
  {
+  "piece": "eye_corners",
+  "pass": 20,
+  "file": "status/img/eye_corners_20.jpg",
+  "rendered_utc": "2026-12-04T18:19Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 21,
+  "file": "status/img/eye_corners_21.jpg",
+  "rendered_utc": "2026-12-04T18:29Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 22,
+  "file": "status/img/eye_corners_22.jpg",
+  "rendered_utc": "2026-12-04T18:38Z"
+ },
+ {
+  "piece": "eye_corners",
+  "pass": 23,
+  "file": "status/img/eye_corners_23.jpg",
+  "rendered_utc": "2026-12-04T18:51Z"
+ },
+ {
   "piece": "eyes_features",
   "pass": 1,
   "file": "status/img/eyes_features_1.jpg",
