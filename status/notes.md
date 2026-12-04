@@ -1,0 +1,54 @@
+# Status notes (written by the modeling session; newest pass first within each piece)
+
+Image names are `<piece>_<pass>.jpg`; `status/index.json` lists every image with its render time (UTC).
+Pass numbers are per piece and only order the images; gaps are passes with no saved picture.
+Earlier passes have pictures but no written note here. "Measured" = scripted check. "Visual" = read by eye.
+
+## Now
+- Working on: eyelashes (strand lashes), then brows, then the open hair items.
+- Blocked: nothing. Hair cards are on hold until the four open hair items are settled.
+
+## Milestones
+| Milestone | Status | Measured | Visual / approval |
+|---|---|---|---|
+| M1 Capture | passed | `gates/m1_report.json` pass | neutral front frame verified |
+| M2 Shape | passed | `gates/m2_final_fit54.json` numeric pass | accepted (fit54) |
+| M3 Rig | passed | `gates/m3_report.json` pass (874 bones, 858 face shapes) | David: "Looks right, move on" |
+| M4 Surface | in progress | per piece below | not passed |
+| M5 Assembly | planned | not run on current surface | - |
+| M6 Likeness review | planned | - | - |
+
+## M4 pieces
+
+### Eyes (Unreal, layered: cornea, iris, eye white, lid shadow, tear line, lashes)
+Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Pictures: `eyes_unreal_<pass>`, `eyes_gate_sheet_<pass>`, `eyes_vs_reference_<pass>`.
+- **Pass 20** - Changed: lash strips replaced by 448 real hair strands on the upper lid, short, straight, forward and slightly down; no lower lashes. Lash check changed from "dark above the lid" to "unbroken fringe along the lid".
+  Measured: cornea, eye white, lid shadow, tear line pass. Iris FAIL (lightness 6.92, minimum 7; the lashes now shade it). Lashes FAIL (46% of lash area in broken pieces, limit 12%).
+  Visual, still wrong: inner-end lashes too long and tangled over the white; fringe thin elsewhere; whites too clean.
+  Next: shorten/thin inner-end lashes, recheck iris.
+- **Pass 18** - first strand lashes: too long, hanging across the iris. Lashes FAIL.
+- **Pass 13-16** - brows lengthened past the outer eye corner and lifted to dark brown; iris darkened; tear-line check repaired.
+- **Pass 12** - lashes soft-edged and half length; brows thinned. Lashes and tear line FAIL.
+- **Pass 7** - per-layer checks written; all six passed their numbers while lashes were visibly broken, so the lash check was tightened afterwards.
+- **Pass 1** - painted eyeball replaced by MetaHuman layered eye shader.
+- `eyes_painted_*`: the earlier painted-eyeball approach in Blender (superseded).
+- Style target: David's own features (`eyes_features_1/2`) rendered in the Death Stranding manner (soft off-white whites, wet lower rim, fine sparse lashes).
+
+### Brows
+- Current: 3,980 strands, own dark-brown material, tail extended 8 mm (inferred; the capture dropped it).
+- Visual, still wrong: heavier and darker than David's soft grey-brown brows; clumped at the inner end.
+
+### Hair (`hair_<pass>` four sides beside photos, `hair_close_<pass>`, `hair_unreal_<pass>`)
+- David on the fade and temple (shown passes 46/47 and Unreal sheet 50): "Fade reads right". Covers fade and temple only.
+- **Pass 52** - top front widened, nape stubble 1.4 cm further down, right side denser behind the temple.
+- Open: back step from full hair to stubble too quick; paler streak behind the right temple; small stray sideburn tuft on the right; top neater than the right-side photo.
+- `hair_blockout_*`, `hair_cards_*`: earlier approaches before strand hair.
+- Not done: hair cards (on hold), groom binding that follows the face (attached to the head bone only).
+
+### Skin
+- Texture c11 approved direction (idealized). In Unreal: subsurface scatter tuned, tone close to approved (slightly yellower).
+- Visual, still wrong: smooth with no fine surface detail; cheeks darker than forehead in Unreal.
+
+### Teeth and mouth (`teeth_<pass>`)
+- First pass only: own colour texture and glossy material in Unreal.
+- Still wrong: gums too bright, soft gum margin, no variation between teeth; not checked through an open mouth.

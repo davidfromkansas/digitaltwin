@@ -1,0 +1,190 @@
+{
+ "iris_circle": [
+  576.5,
+  354.0,
+  289.5
+ ],
+ "found_iris": true,
+ "cornea": {
+  "checks": {
+   "highlight_px_in_iris": {
+    "value": 17.0,
+    "range": [
+     30,
+     6000
+    ],
+    "ok": false
+   },
+   "highlight_blobs": {
+    "value": 2.0,
+    "range": [
+     1,
+     4
+    ],
+    "ok": true
+   }
+  },
+  "measured_pass": false
+ },
+ "iris": {
+  "checks": {
+   "L": {
+    "value": 6.41,
+    "range": [
+     7,
+     30
+    ],
+    "ok": false
+   },
+   "a_warm": {
+    "value": 6.05,
+    "range": [
+     2,
+     25
+    ],
+    "ok": true
+   },
+   "b_warm": {
+    "value": 6.77,
+    "range": [
+     3,
+     30
+    ],
+    "ok": true
+   },
+   "pupil_darker_by_L": {
+    "value": 3.69,
+    "range": [
+     3,
+     30
+    ],
+    "ok": true
+   },
+   "pattern_std_L": {
+    "value": 16.65,
+    "range": [
+     1.5,
+     12
+    ],
+    "ok": false
+   }
+  },
+  "measured_pass": false
+ },
+ "sclera": {
+  "checks": {
+   "area_frac": {
+    "value": 0.07,
+    "range": [
+     0.03,
+     0.4
+    ],
+    "ok": true
+   },
+   "L": {
+    "value": 63.96,
+    "range": [
+     62,
+     90
+    ],
+    "ok": true
+   },
+   "L_above_skin": {
+    "value": 21.7,
+    "range": [
+     6,
+     45
+    ],
+    "ok": true
+   },
+   "chroma": {
+    "value": 11.87,
+    "range": [
+     0,
+     12
+    ],
+    "ok": true
+   },
+   "blotch_std_L": {
+    "value": 7.38,
+    "range": [
+     0,
+     9
+    ],
+    "ok": true
+   }
+  },
+  "measured_pass": true
+ },
+ "lid_shadow": {
+  "checks": {
+   "upper_vs_mid_L_ratio": {
+    "value": 1.0,
+    "range": [
+     0.7,
+     0.97
+    ],
+    "ok": false
+   },
+   "layer_effect_mean_diff": {
+    "value": 4.58,
+    "range": [
+     0.8,
+     40
+    ],
+    "ok": true
+   }
+  },
+  "measured_pass": false
+ },
+ "tear_line": {
+  "checks": {
+   "layer_effect_px": {
+    "value": 8210.0,
+    "range": [
+     300,
+     120000
+    ],
+    "ok": true
+   },
+   "continuity_along_lid": {
+    "value": 0.84,
+    "range": [
+     0.6,
+     1.0
+    ],
+    "ok": true
+   }
+  },
+  "measured_pass": true
+ },
+ "lashes": {
+  "checks": {
+   "layer_effect_frac": {
+    "value": 0.07,
+    "range": [
+     0.01,
+     0.1
+    ],
+    "ok": true
+   },
+   "white_glint_px": {
+    "value": 35.0,
+    "range": [
+     0,
+     150
+    ],
+    "ok": true
+   },
+   "upper_dark_frac_above_lid": {
+    "value": 0.06,
+    "range": [
+     0.04,
+     0.22
+    ],
+    "ok": true
+   }
+  },
+  "measured_pass": true
+ }
+}
