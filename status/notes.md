@@ -264,3 +264,10 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 
 ## Closed-eye lashes: two tries, neither kept (2026-12-04)
 Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the lid line and the open-eye fringe got sparser (_corner54, _blink54). Roots 0.25 mm further forward: the lashes attached to the brow fold again and stayed above the lid in a blink (_blink55); the attachment picks the nearest skin triangle and the fold lies within about 0.3 mm of the lid margin. Pass 53 lash set restored (l3_eyes/lash_current.sh). Open: closed-eye lashes.
+
+## Hair pass 84: forehead hairline softened (2026-12-04)
+**Cause found:** the clean dark arc at the front hairline was in the skin texture, not the strands: the scalp shading under the hair went from skin to near-black within about 6 mm in one smooth arc. Changing the strands (pass 83) could not show.
+**Changed:** l5_groom/hairline_soft.py re-ramps that shading over 22 mm with an irregular lower edge (3 mm waves) and grain, forehead only (within 55 deg of centre). Old texture kept as skin_groom_83.png.
+**Visual verdict:** not passed; judged by eye. _ue_sheet84.jpg front: the centre of the hairline now thins into the forehead with skin showing between hairs.
+**Open:** temple corners and the edge down each side of the forehead are still a sharp dark line; top tips read as separate spikes; front silhouette narrower than the photo; fade starts higher on his left.
+**Next:** the temple edge the same way; closed-eye lashes.
