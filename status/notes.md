@@ -300,3 +300,10 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Visual verdict:** not passed. _corner61.jpg: whites read light grey, about as light as the skin.
 **Open:** a pale straight streak along the lower lid under the iris (tear line, now more visible); eye-white unevenness; lash coverage toward both ends; closed-eye lashes in close-up; soft fold above the inner corner.
 **Next:** raise the hair front to the photo's height (3D Modeling's default).
+
+## Hair pass 87: front raised to the photo's height (2026-12-04)
+**Decision source:** 3D Modeling's reversible default (David has not answered): match the photo's top height.
+**Changed:** groom.py FRONT_UP 0.75, FRONT_BACK 0.4, FRONT_HF 0.7, new TOP_H 1.3 (top and front hair height x1.3), tip lift 9 mm. Top of hair z 1.779 m (pass 86: 1.768). 141,403 strands, 1,500 guides.
+**Measured:** no scripted hair check rerun.
+**Visual verdict:** not passed. _hair87_cmp.jpg (Unreal front, his photo, Unreal side): the top now stands about as tall as in the photo and sweeps up toward his left.
+**Open:** tips are still fine spikes where the photo has a few broad tufts; upper sides flare wider than the photo; a reddish stubble band along the front hairline; fade starts slightly higher on his left.
