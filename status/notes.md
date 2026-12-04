@@ -211,3 +211,10 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 **Visual verdict:** not passed. Open eye matches pass 30. During a blink the lashes again stay where the open lid was.
 **Open:** lashes following the lid in a blink (cause of the engine crash not found); lash line fill and strays; soft fold above inner corner; contact shadows, tear-duct blend piece; blink with other expressions; fade in Unreal; disk 2.4 GB free.
 **Next:** the fade in Unreal; lash attachment by another route (binding built against a mesh with fewer detail levels, or lash cards skinned to the lid for blinks).
+
+## Hair fade in Unreal, sheet 81 (2026-12-04)
+**Changed:** the latest strand groom (the _side80 fade: full density through the fade, grey-black stubble, feathered front-of-ear edge, no sideburn, fade 15 % lower) is re-imported into Unreal on the fit54u review head. Four sides: _ue_sheet81.jpg.
+**Measured:** none; no scripted hair check rerun.
+**Visual verdict:** not passed. Both sides grade from skin through stubble to full hair without a hard line or pale band; back grades evenly.
+**Open:** top front still stands in short spikes with a centre peak (his photo is flatter and swept back); hairline at the temples is a sharp dark edge against the forehead; one stray strand at the top of each ear; fade starts slightly higher on his left than his right; cards on hold.
+**Next:** clear Unreal cache (disk 2.4 GB), then top front and temple edge.
