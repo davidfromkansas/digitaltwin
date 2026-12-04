@@ -284,3 +284,10 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Visual verdict:** not passed; judged by eye against refs/photos/front.jpg. _ue_sheet86.jpg: the top reads as tufts instead of a haze of fine spikes, closer to the photo.
 **Open:** the photo's top is taller and sweeps up toward his left in a few large tufts, ours leans back lower; silhouette at the upper sides a little narrower; fade higher on his left.
 **Next:** eye-white evenness; tear line.
+
+## Eye pass 59: darker iris; eye white compared with his photos (2026-12-04)
+**Changed** (fit54u copy; fit54t untouched): iris colour multiply 0.40/0.27/0.19 (was 0.62/0.44/0.32), toward his very dark brown.
+**Measured on his photos** (gates/ref_kit_take6/front.png, capture frame, eyes about 70 px wide, so coarse): iris L about 7; eye white L 32 to 43 against skin L 49, i.e. his eye whites photograph darker than his skin, shaded by the lids. Ours: iris L 10.5, eye white L 52.7, 6 above skin. The eye-white gate (min L 52, min 6 above skin) therefore asks for whiter eyes than his photos show; left as is (idealized look), flagged for his call. The photos are too small to calibrate the unevenness limit.
+**Measured (eyegate59, his right eye):** cornea, iris (L 10.5, pupil darker by 9.2), lid shadow pass. Eye white fails on unevenness only (11.9, max 9). Tear line fails (continuity 0.58, min 0.6). Lashes fail (coverage 52%, loose pieces, area at the 0.3% minimum).
+**Visual verdict:** not passed. _corner59.jpg: iris reads very dark brown with the radial detail and pupil still visible.
+**Open:** as eye pass 53.
