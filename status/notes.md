@@ -77,3 +77,8 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 - Changed: spiky top partly undone (lift 34%, 8 mm), top 6 mm lower, forehead hairline 4 mm lower at centre and up to 7 mm lower toward the corners, side overhang 8 mm (was 12).
 - Pass 60 scores 0.57 / 0.64 / 0.67: fail. Still too tall at the top on his right; hairline 6 mm high in one view.
 - Still wrong by eye: back mid-grade mottled; sideburn grey. Unreal holds groom 58.
+
+## Hair pass 62 (not passed; cards on hold)
+- Pass 60/61 direction dropped: the outline check compares against the capture video (flatter, swept hair), and David chose the look of his four photos. Top and hairline restored to pass 58 (strand-for-strand identical before the sideburn change). The capture outline check is information only.
+- Changed: sideburn hair longer (1.6 mm at the bottom to 4.2 mm at the top, was 1.3-2.5), skin darkening under it reduced, so it reads as dark hair joined to the temple.
+- Still wrong: back mid-grade mottled; awaiting David on flatter versus spikier top.

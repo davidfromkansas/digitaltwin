@@ -762,6 +762,12 @@
   "rendered_utc": "2026-12-04T12:02Z"
  },
  {
+  "piece": "hair",
+  "pass": 62,
+  "file": "status/img/hair_62.jpg",
+  "rendered_utc": "2026-12-04T12:20Z"
+ },
+ {
   "piece": "hair_close",
   "pass": 10,
   "file": "status/img/hair_close_10.jpg",
@@ -976,6 +982,12 @@
   "pass": 60,
   "file": "status/img/hair_close_60.jpg",
   "rendered_utc": "2026-12-04T12:02Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 62,
+  "file": "status/img/hair_close_62.jpg",
+  "rendered_utc": "2026-12-04T12:20Z"
  },
  {
   "piece": "hair_unreal",
