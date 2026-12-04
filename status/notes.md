@@ -82,3 +82,16 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 - Pass 60/61 direction dropped: the outline check compares against the capture video (flatter, swept hair), and David chose the look of his four photos. Top and hairline restored to pass 58 (strand-for-strand identical before the sideburn change). The capture outline check is information only.
 - Changed: sideburn hair longer (1.6 mm at the bottom to 4.2 mm at the top, was 1.3-2.5), skin darkening under it reduced, so it reads as dark hair joined to the temple.
 - Still wrong: back mid-grade mottled; awaiting David on flatter versus spikier top.
+
+## Hair pass 68 (not passed; cards on hold)
+- David's decisions applied: sideburn removed (no hair in front of the ear below the ear top); fade about 1.4 cm lower on sides and back (about 15% of the fade height) so less skin shows; top flatter and lower like his front photo (fewer lifted tips 25%, 6 mm lift, centre lowered, front no longer taller than the rest).
+- Also: each fade strand now takes the length at its own root (was its guide's), to remove guide-sized patches in the back grade.
+- Re-imported to Unreal with the skin texture. Sideburn bar gone in Unreal.
+- Still wrong: lowering the fade changes the fade David approved earlier, awaiting his read; back mid-grade still slightly uneven in Blender; judged by eye, no scripted check against his photos.
+
+## Eye pass 35 (not passed)
+- David: whites too white, iris must be distinct from the pupil and detailed (iris reference photo).
+- Changed: eye white multiplier 1.75 -> 1.28 (off-white), pinker corners, faint veins, lid shadow 0.12 -> 0.18; iris warm dark brown with stronger fibre shading; pupil edge sharper.
+- Gate limits changed to David's request: eye-white lightness range 62-90 -> 52-66; pupil must be darker than iris by 5 (was 3).
+- Checks: cornea, lid shadow, tear line pass. Iris fails (pupil darker by 3.2, needs 5: a sky reflection crosses the pupil). Eye white fails (chroma 14.7, limit 14). Lashes fail (17% loose pieces, limit 12%).
+- Still wrong: iris fibres are soft, not as crisp as the reference; open level only, not saved into fit54t or Blender.
