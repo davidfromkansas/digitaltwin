@@ -161,3 +161,10 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 **Visual verdict:** not passed. A glossy band still follows the lid about 1.5 mm above the margin, strongest at the inner corners; from the side it is the rounded roll of the lid margin catching light, not a groove.
 **Open:** lid-margin roll/gloss; lashes now thin and clumped mid-lid; inner corner slightly too wet-pink; lower-detail meshes not smoothed; blink untested; fade not in Unreal.
 **Next:** flatten the lid-margin roll and lower its gloss, even out lash density, blink test, eye gate.
+
+## Eye corners pass 19 (2026-12-04)
+**Method change** (fit54u copy; fit54t untouched): the hand-made lid lowering, groove fill and membrane experiments (passes 11-18) are dropped. The lids are now part-closed by the rig's own blink (RigLogic joints + skin weights, blink 0.24, about 2.5 mm at mid-lid), and the brow fold above the lid is carried down with it so the lid stays hooded. Corner edits are applied on top. All detail levels of the head mesh get the same edit.
+**Measured:** blink posed at 0.5 / 0.8 / 1.0 on the new shape: lids meet at about 0.8; at 1.0 the upper lid overshoots the lower lid by about 2 mm. Eye gate not rerun.
+**Visual verdict:** not passed. The glossy band/roll above the upper lid is gone; a soft matte fold edge remains a few mm above the lash line.
+**Open:** soft fold edge; blink overshoot at full blink; a small pit above the inner corner when blinking; lash ends scattered over the eye white at both corners; inner corner slightly too wet-pink; fade not in Unreal.
+**Next:** cap the blink range, soften the fold edge, clean lash ends, eye gate.
