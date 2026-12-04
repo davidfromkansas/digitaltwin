@@ -750,6 +750,18 @@
   "rendered_utc": "2026-12-04T11:31Z"
  },
  {
+  "piece": "hair",
+  "pass": 59,
+  "file": "status/img/hair_59.jpg",
+  "rendered_utc": "2026-12-04T11:48Z"
+ },
+ {
+  "piece": "hair",
+  "pass": 60,
+  "file": "status/img/hair_60.jpg",
+  "rendered_utc": "2026-12-04T12:02Z"
+ },
+ {
   "piece": "hair_close",
   "pass": 10,
   "file": "status/img/hair_close_10.jpg",
@@ -954,6 +966,18 @@
   "rendered_utc": "2026-12-04T11:31Z"
  },
  {
+  "piece": "hair_close",
+  "pass": 59,
+  "file": "status/img/hair_close_59.jpg",
+  "rendered_utc": "2026-12-04T11:48Z"
+ },
+ {
+  "piece": "hair_close",
+  "pass": 60,
+  "file": "status/img/hair_close_60.jpg",
+  "rendered_utc": "2026-12-04T12:02Z"
+ },
+ {
   "piece": "hair_unreal",
   "pass": 2,
   "file": "status/img/hair_unreal_2.jpg",
@@ -1054,6 +1078,18 @@
   "pass": 53,
   "file": "status/img/hair_unreal_53.jpg",
   "rendered_utc": "2026-12-04T10:05Z"
+ },
+ {
+  "piece": "hair_unreal",
+  "pass": 58,
+  "file": "status/img/hair_unreal_58.jpg",
+  "rendered_utc": "2026-12-04T11:32Z"
+ },
+ {
+  "piece": "hair_unreal",
+  "pass": 59,
+  "file": "status/img/hair_unreal_59.jpg",
+  "rendered_utc": "2026-12-04T11:33Z"
  },
  {
   "piece": "brows",

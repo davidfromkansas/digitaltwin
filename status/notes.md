@@ -71,3 +71,9 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 - Changed: top front: more strands lift at the tip (42% from 30%), lift up to 10 mm (from 7), wider length spread, for the uneven spikes of the right-side photo.
 - Still wrong: from the front the top is now taller and more peaked than the front photo; back mid-grade mottled; sideburn grey. Unreal still holds groom 50.
 - Next: re-import to Unreal, rerun the scripted surface gate.
+
+## Hair pass 60 (not passed; cards on hold)
+- Reran the scripted hair outline check against three capture frames (pass limit: overlap >= 0.70). Pass 58 (spikier top) scored 0.52 / 0.57 / 0.61: too tall, and forehead hairline too high.
+- Changed: spiky top partly undone (lift 34%, 8 mm), top 6 mm lower, forehead hairline 4 mm lower at centre and up to 7 mm lower toward the corners, side overhang 8 mm (was 12).
+- Pass 60 scores 0.57 / 0.64 / 0.67: fail. Still too tall at the top on his right; hairline 6 mm high in one view.
+- Still wrong by eye: back mid-grade mottled; sideburn grey. Unreal holds groom 58.
