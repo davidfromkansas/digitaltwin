@@ -143,3 +143,11 @@ Gate files: `gates/eyegate<pass>.json` (one eye, front view, one light). Picture
 - A pale ridge still runs above the upper lid margin. Ruled out: skin texture, a crease pocket in the mesh, stale normals. Cause not found.
 - Lashes are heavy at both ends and run past the outer corner. Inner corner slightly too wet-pink. Blink untested.
 **Next:** find the ridge (render shading buffers one at a time), trim lash ends, blink test.
+
+## Eye corners pass 15 (2026-12-04)
+**Changed** (fit54u copy)
+- Ridge above the upper lid traced to geometry, seen in a side render: (1) my lid lowering pushed only the skin nearest the eyeball forward, leaving a step about 9 mm above the lid margin; (2) the base mesh has a crease groove about 1.5 mm above the margin. The push now fades out smoothly with distance from the eyeball, and 110 groove vertices are brought forward to the surrounding skin (highest-detail mesh only).
+**Measured:** centre-of-lid depth profile is now monotonic above the margin (no step); eye gate not rerun.
+**Visual verdict:** not passed. Ridge much weaker at mid-lid; a faint band remains toward both corners.
+**Open:** residual groove toward the corners; lash ends heavy and past the outer corner; inner corner slightly too wet-pink; lower-detail meshes not smoothed; blink untested.
+**Next:** residual groove, lash ends, blink test, eye gate.
