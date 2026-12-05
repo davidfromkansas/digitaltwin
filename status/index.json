@@ -2706,6 +2706,12 @@
   "rendered_utc": "2026-12-05T00:15Z"
  },
  {
+  "piece": "eye_expressions",
+  "pass": 95,
+  "file": "status/img/eye_expressions_95.jpg",
+  "rendered_utc": "2026-12-05T00:37Z"
+ },
+ {
   "piece": "eyes_features",
   "pass": 1,
   "file": "status/img/eyes_features_1.jpg",

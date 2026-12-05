@@ -347,3 +347,11 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured:** none; no scripted hair check rerun.
 **Visual verdict:** not passed. _hair93_cmp.jpg (Unreal four sides over profile_left, profile_right, back photos): the top no longer sticks out behind the head; tuft count and size from the side are close to profile_right. Tufts are still thinner and sharper than the photo's; a faint reddish hairline band remains; the fade sits lower than in the photos by David's request and still starts slightly higher on his left.
 **Next:** fade height on his left; brow blur under brows-down.
+
+## Eye pass 95: brow hairs follow the brow skin (2026-12-04)
+**Changed (fit54u review scene only):** brow strands bound to the head skin with a groom binding (/Game/Twin6Groom/David_Brows_Binding), made and assigned by scripts/groom_ue_bind_lash.py with {"groom":"David_Brows","actor":"GroomBrows"}; corner_shot.sh re-assigns it after a rebuild. Before, the brows were fixed to the head bone and stayed put while the skin moved.
+**Fade height, measured:** in hair_block.npz the 6 mm length line sits within 4 mm on both sides (slightly higher on his right). The higher start seen on his left is top hair sweeping over that side. Fade left as is.
+**Found:** groom_ue_skin.py resets the eye and lash settings; groom_ue_eyes.py must be run after it (expr94 was shot without and showed white grainy eyes and long lashes; discarded).
+**Measured:** none new; eye gates as pass 75.
+**Visual verdict:** not passed. _expr95.jpg: brows down now shows brow hairs lying over the painted brow, no blur. Pale hard-edged skin patches remain above each eye toward the nose in every expression; closed-eye lashes still broken pieces below the lid line.
+**Next:** the pale patches above the eyes; closed-eye lashes.
