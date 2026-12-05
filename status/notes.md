@@ -588,3 +588,12 @@ Notes for these passes were written to the wrong copy of this file and lost; rew
 **Not run:** post-build shape measurement on LidZb or LidZc.
 **Conclusion:** depth alone is the wrong lever. 152's depth is about the most a fixed fold can carry without marking the closed lid. A fold that reads open and vanishes closed needs the rig to flatten it with blink and look-down (shape correctives in the rig file), which this build route (Epic's joints-only rig) does not have.
 **Disk:** 1.1 GB free; not enough for another build (each build grows the page file about 1.5 to 2 GB).
+
+## Pass 154 (lash trial on Kelvin_LidZb, no build) - not passed
+- Crease: pass 152 (Kelvin_LidZb) kept. Failed KelvinLidZc and KelvinDavid builds deleted (source character assets kept). 2.3 GB free.
+- Backup: code (scripts, gates, layer code, 5 lid shape archives; 13 MB) pushed to branch `modeling-code`. Not backed up anywhere: Unreal project content 8.0 GB, export 3.6 GB, capture takes 0.6 GB, l5_groom 1.2 GB, l4_skin 0.6 GB, l1_fit 0.5 GB, l3_eyes 92 MB.
+- Lash trial: swapped Kelvin's stock lashes for our own short set (David_LashesMH), bound to the LidZb face mesh, with Kelvin's lash material. Level only, no build. img/_lash154_own.jpg, img/_eyegate154.jpg.
+- Result: no broken fragments (0.00), hairs point forward and down. But coverage 28% (min 70) and effect 0.0015 (min 0.003): too sparse and too short to read at face distance. FAIL.
+- Same run: sclera unevenness 9.16 (max 9) FAIL, lid shadow 0.76 (min 1) FAIL; camera 0.4 cm higher than earlier runs, so not comparable with 152's 7.0.
+- Level put back to stock lashes at 60% (pass 152 state).
+- Next: regenerate our own set denser and a little longer (groom re-import and re-bind, no MetaHuman build).
