@@ -376,3 +376,11 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Changed:** brow hair colour (M_DavidBrow base colour 0.13,0.10,0.085 -> 0.045,0.035,0.03) after putting the Unreal front view beside his front photo at face distance (_cmp98, _cmp99): ours read thin and pale, his are clearly dark. Strands unchanged (2410, 22 um); binding to the brow skin re-applied.
 **Visual verdict:** not passed. Brow weight now close to the photo. His brows run longer toward the temple in a thin arched tail; ours stop about above the outer edge of the iris.
 **Open:** brow tail length; reddish stubble band along the front hairline; eyes narrower than the photo with less iris showing (waits on David's eye-shape answer).
+
+## Brow pass 100 + hair pass 103: brow tail, hairline band (2026-12-04)
+**Changed:** brows: tail thinning 65% -> 30% (BROW_TAIL=0.3 python l5_groom/brows_groom.py 1 22; 2804 strands), imported and bound with the new l5_groom/brow_pass.sh. Hairline: l5_groom/scalp_band.py pulls the scalp shading toward a warm grey over the whole feathered edge (cap 0.55).
+**Measured:** skin between the front hairline hairs: redness a* 19.0 -> 17.1, yellowness b* 17.9 -> 17.7, lightness unchanged 32 (forehead a* 20). Eye gates not rerun (eye untouched).
+**Tried, not kept:** lower skin scatter under the scalp (SCALP_SSS in skin_rough.py, default off): no measurable change. A cool grey at cap 0.75 took a* to 15.1 but the bare fade skin behind the ears read blue-grey.
+**Mistake caught:** after the brow re-import the binding step ran before the editor was ready and the brows fell back to the head bone (hidden under the skin with brows down, _expr102). Re-created and re-assigned; _expr103 shows them following. brow_pass.sh waits longer now.
+**Visual verdict:** not passed. _ue_sheet103.jpg, _expr103.jpg. Brow weight and length close to the front photo; hairline band less red but still a darker band than his photo; faint grey cast on the bare fade skin from the side.
+**Open:** closed-eye lashes in close-up; eye-white unevenness; lash coverage; inner-corner fold and round wide eyes (wait on David); tuft ends sharper than photos.
