@@ -442,3 +442,26 @@ Sclera FAIL both: unevenness 9.57 (Fine run) / 9.31 (Sparse run), limit 9; L 40.
 Lashes FAIL both. S_Fine: coverage 1% (min 70%), layer effect 0.0001 -> on the open eye the Fine set is practically invisible (it sits under David's lid fold; it shows only as the dark line when the lid closes). S_Sparse: coverage 100%, stroke width p50 0.07 / p90 0.09 mm pass, lower-lash width 0.09 pass, but loose pieces 0.33 (fail) and 7.05 pieces per mm of lid (fail): separate hairs, the upper ones poke out above the lid fold and the lower ones are long.
 **Visual verdict:** not passed. _eyecmp122.jpg. Correction to pass 119/120: "Fine reads as a soft dark line" was the lid shadow; its hairs do not show on the open eye. Sparse hairs are the right quality (fine, tapered, whole) but wrong for David: roots sit where a stock lid is, so upper hairs come out above his fold, and lower lashes are too visible.
 **Next:** make an edited copy of a stock lash set: drop lower lashes, keep upper hairs that emerge under the fold, shorten; needs the stock strands read out of the groom asset. Then peach fuzz, tear-duct piece.
+
+## Eye passes 127 and 129: own lashes bound through MetaHuman's groom head (2026-12-05)
+Notes for these passes were written to the wrong copy of this file and lost; rewritten here in short.
+**Done (fit54u copy):** own lash strands carried onto MetaHuman's groom source head and bound the stock way (`l5_groom/lash_to_groomhead.py`, `l3_eyes/lash_mh_pass.sh`); tips kept under the lid fold, roots evened. Broken closed-eye lashes gone; lashes follow blink and six expressions.
+**Gates (129, limits unchanged):** cornea, iris, lid shadow, tear line pass. Fail: sclera unevenness 9.28 (limit 9); lash coverage 52% (min 70%); stroke width p90 0.20 mm.
+**Skin pass 130:** stock peach fuzz tested, no visible difference, not kept. Tear-duct piece still hidden.
+**Paused** on David's instruction in favour of the Kelvin-base route below.
+
+## Preset pass 131: Kelvin preset moved to David's face shape (2026-12-05)
+**David's decision:** run the Kelvin-based build now; lash, peach-fuzz and tear-duct work paused. Preset is a foundation only; `fit54t` untouched.
+**Done (copy only, `/Game/TwinPreset/Kelvin_David`):** copy of plugin preset Kelvin; David's shape brought in with MetaHuman's DNA import (`ImportFromFaceDna`, whole rig not imported). `scripts/mh_kelvin_david.py`.
+**Visual verdict:** not passed. David said it "looks messed up". Kelvin's skin, brows, hair, beard on David's shape; stock lashes come out through the lid fold.
+
+## Preset pass 132: Kelvin base dressed as David, shape match measured (2026-12-05)
+**Measured (`l3_eyes/preset_shape_err.py`):** Kelvin copy vs fit54u, skin paired by UV, rigid aligned: front face p50 0.23 / p95 0.42 / max 0.63 mm; lids max 0.51 mm. The import copied the shape; my first guess (model fit distorting it) was wrong and was corrected to David.
+**Done (preview only, `scripts/mh_kd_dress.py`):** beard/mustache/Kelvin hair and brows hidden, head skin given MI_DavidSkinMH, our hair groom kept. _eyecmp132.jpg.
+**Visual verdict:** not passed. Same outline and eye opening as the current twin. Gains: whole fine lashes, lid rim, cleaner eye whites. Faults: our brow hairs do not show, hairline hairs partly buried, skin darker, lashes through the lid fold, blink untested.
+**David:** "Shape is right, continue" (on the Kelvin base).
+
+## Preset pass 133: Kelvin copy rigged and built with Epic's online step (2026-12-05)
+**Done (copy only):** Epic online auto-rig (joints and blend shapes) returned in 24 s; texture sources downloaded (2k); `BuildMetaHuman` (Cinematic) succeeded -> `/Game/TwinPreset/Built/KelvinDavid/BP_KelvinDavid` (109 assets, saved). `scripts/mh_kd_build.py`, `scripts/mh_kd_save.py`.
+**Not checked yet:** no render of the built character; whether Epic's rig kept the shape; blink/expressions; still Kelvin's beard, brows, hair, skin tone.
+**Machine:** C: ran full during the build (172 MB free). Freed by deleting editor autosaves of preset copies, the Epic installer, four old test .blend files (test_v12, test_Hair_S_*), crash dumps. 2.4 GB free now.
