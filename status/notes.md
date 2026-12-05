@@ -428,3 +428,9 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured:** none; eye gates stale.
 **Visual verdict:** not passed. _eyecmp118.jpg: patch gone, lower lid reads with a thin moist rim; forehead/nose shine reduced to about the earlier level. Still: Kelvin's crease pattern, soft 1024 px detail in close-up, eye-white patches, lashes.
 **Next:** stock short lash groom (Eyelashes_S_Fine / S_Sparse / S_Thin) on the copy, peach fuzz, reseat cartilage, rerun eye gates.
+
+## Eye pass 119/120: stock MetaHuman strand lash grooms on David's head (2026-12-04)
+**Changed (review scene; fit54t, fit54u assets and stock assets untouched):** the three short stock lash grooms (Eyelashes_S_Sparse, S_Fine, S_Thin; real strand grooms, not the head's lash cards tested in pass 113) bound to the fit54u head through the plugin's groom source head SKM_Groom_Head_Legacy02 (bindings /Game/Twin6Groom/MHStock/MHLash_*_Binding) and put on the GroomLashes actor: scripts/mh_stock_groom.py (create, then assign; {"restore": true, "own": "David_Lashes"} puts our strands back). Scene currently on S_Fine, material M_DavidHair.
+**Measured:** none; eye gates not rerun.
+**Visual verdict:** not passed. _eyecmp120.jpg (S_Sparse | S_Fine | S_Thin; open, half, full blink), _eyecmp119.jpg (S_Fine: left eye open/closed, face distance open/closed). All three follow the lid through the blink and close to one continuous line: no broken dashes, which our own strands never achieved. S_Fine: shortest, reads as a soft dark line under the upper lid, almost no lower lashes -> closest to David's short subtle lashes; in close-up single hairs do not resolve (soft band). S_Sparse: single hairs visible, lower lashes clearly visible (more than David). S_Thin: too long and dense. Closed-eye line at face distance is heavier on David's left eye than right.
+**Next:** eye gates on S_Fine; peach fuzz; reseat tear-duct piece.
