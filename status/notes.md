@@ -355,3 +355,10 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured:** none new; eye gates as pass 75.
 **Visual verdict:** not passed. _expr95.jpg: brows down now shows brow hairs lying over the painted brow, no blur. Pale hard-edged skin patches remain above each eye toward the nose in every expression; closed-eye lashes still broken pieces below the lid line.
 **Next:** the pale patches above the eyes; closed-eye lashes.
+
+## Eye pass 96: pale hard-edged patches above the eyes removed (2026-12-04)
+**Cause:** in the skin colour map (skin_groom.png) the painted brow under the brow strands ended in hard-edged grey patches at the nose end of each brow, with pale blotches above the brow and a pale dot on the bridge. Not the shine map: rendering with the shine map neutral changed only the lid rims.
+**Changed:** new l5_groom/brow_clean.py: between the upper lids and the low forehead (and on the bridge) the colour map is rebuilt as smooth skin plus a blurred version of the brow darkening only. Original kept as skin_groom_prebrow.png.
+**Measured:** none.
+**Visual verdict:** not passed (M4). _browclean96.jpg (before over after): the patch beside his left brow and the dot on the bridge are gone; the brow strands sit on a soft shade.
+**Open:** closed-eye lashes; eye-white unevenness 9.3; lash coverage 51%; fold above the inner corner; eyes read round when wide.
