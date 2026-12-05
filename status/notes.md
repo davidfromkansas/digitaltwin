@@ -362,3 +362,9 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured:** none.
 **Visual verdict:** not passed (M4). _browclean96.jpg (before over after): the patch beside his left brow and the dot on the bridge are gone; the brow strands sit on a soft shade.
 **Open:** closed-eye lashes; eye-white unevenness 9.3; lash coverage 51%; fold above the inner corner; eyes read round when wide.
+
+## Eye pass 97: full recheck after the brow and skin-map changes (2026-12-04)
+**Changed:** nothing new; recheck of the state after passes 75, 95, 96.
+**Measured (eyegate97, one eye):** cornea, iris (L 8.7, pupil darker by 8.7), lid shadow, tear line (continuity 0.75) pass. Eye white fails on unevenness only (9.34, limit 9; L 39.7, 7.4 below skin). Lashes fail on coverage only (50%, min 70%).
+**Visual verdict:** not passed. _blink97.jpg: lids close fully, lashes follow the lid; at full blink the lashes show as broken dashes 1-2 mm below the lid line (close-up only). _expr97.jpg: all six expressions hold together; brows follow the skin; no pale patches.
+**Open:** closed-eye lashes in close-up (three fixes tried, cause not found); eye-white unevenness; lash coverage vs the "subtle lashes" brief (a denser set passed at 72% and looked worse); soft fold above the inner corner; eyes round at full widen.
