@@ -491,3 +491,6 @@ Notes for these passes were written to the wrong copy of this file and lost; rew
 **Visual verdict:** not passed. _eyecmp140.jpg. Kelvin lids: lashes whole and on the lid edge in open, half and full blink, none through a fold; lids close cleanly; no inner-corner bump. Own fold: hairs through the fold in half/full blink, corner bump on David's left eye. Faults on the Kelvin-lid build: skin shinier than the left (shine settings not re-applied after the colour-map swap), lower lashes longer than David's, eyes read rounder than his photos. Eye gates, six expressions not run.
 **Machine:** C: is full (under 150 MB free). Cause: the editor's memory use grew the Windows page file to 35 GB. Unreal's cache was pruned to keep going.
 **Next:** David picks the lid shape; free disk before further builds.
+
+- 2026-12-05 David on the side fade in Unreal: "Fade reads natural". Approval of the side fade only (not top front, hairline or the rest of the hair).
+- 2026-12-05 David sent three photos of his real eyes: "they feel closer to kelvins tbh"; "both my eyes are diff sizes -- so use my right (your left) one"; "dont aim for complete exactness. just they style of my eye is fine. you can infer where is needed". Kelvin lid shape taken forward, opening narrowed toward his photos (fit54w, experiment copy).
