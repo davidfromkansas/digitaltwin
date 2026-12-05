@@ -1,0 +1,4 @@
+#!/bin/bash
+# review render of the strand groom + brows: review.sh <tag>  -> l5_groom/_groom<tag>.jpg and _groom<tag>_close.jpg
+LASH_BAND=C:/Users/Administrator/repos/metahuman-twin/l5_groom/hair_groom.npz,C:/Users/Administrator/repos/metahuman-twin/l5_groom/brows_groom.npz RES=2 LIGHT=${LIGHT:-6} "/c/Program Files/Blender Foundation/Blender 5.3/blender.exe" -b --python l4_skin/render_tex.py -- C:/Users/Administrator/repos/metahuman-twin/export/take6_l2/David6_fit54t_Rig_UE.fbx C:/Users/Administrator/repos/metahuman-twin/l5_groom/views_syn.json C:/Users/Administrator/repos/metahuman-twin/l5_groom/skin_groom.png C:/Users/Administrator/repos/metahuman-twin/l5_groom/g$1 > l5_groom/g$1.log 2>&1
+python l5_groom/hair_cmp.py l5_groom/g$1 l5_groom/_groom$1.jpg; python l5_groom/close.py l5_groom/g$1 l5_groom/_groom$1_close.jpg

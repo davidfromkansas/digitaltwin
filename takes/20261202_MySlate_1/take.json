@@ -1,0 +1,23 @@
+{
+  "videoTargetFrameRate" : 60,
+  "subject" : "iPhone",
+  "startTimecode" : "12:18:51:49.149",
+  "date" : "2026-12-02T19:07:35Z",
+  "take" : 1,
+  "endTimecode" : "12:19:05:51.330",
+  "slate" : "MySlate",
+  "frames" : 841,
+  "identifier" : "20261202_MySlate_1",
+  "startTimestamp" : {
+    "value" : 389931819154541,
+    "timescale" : 1000000000
+  },
+  "endTimestamp" : {
+    "value" : 389945855515791,
+    "timescale" : 1000000000
+  },
+  "appVersion" : "v1.7.3 (build 185)",
+  "calibrated" : false,
+  "deviceModel" : "iPhone18,1",
+  "version" : 1
+}

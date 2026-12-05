@@ -1,0 +1,321 @@
+{
+ "views": {
+  "408": {
+   "R": {
+    "iris_dE": 12.1,
+    "sclera_dE": 12.0,
+    "iris_over_width_err_pct": 6.2,
+    "open_over_iris_err_pct": 20.7,
+    "cx_err": 0.089,
+    "capture": {
+     "iris_minus_cheek": [
+      -45.2,
+      -15.7,
+      -11.3
+     ],
+     "sclera_minus_cheek": [
+      -14.0,
+      -15.0,
+      -10.1
+     ],
+     "iris_over_width": 0.502,
+     "open_over_iris": 0.647,
+     "cx_rel": 0.564
+    },
+    "render": {
+     "iris_minus_cheek": [
+      -57.2,
+      -17.1,
+      -11.4
+     ],
+     "sclera_minus_cheek": [
+      -5.4,
+      -22.9,
+      -12.9
+     ],
+     "iris_over_width": 0.471,
+     "open_over_iris": 0.781,
+     "cx_rel": 0.475
+    }
+   },
+   "L": {
+    "iris_dE": 12.4,
+    "sclera_dE": 24.6,
+    "iris_over_width_err_pct": 5.2,
+    "open_over_iris_err_pct": 29.0,
+    "cx_err": 0.045,
+    "capture": {
+     "iris_minus_cheek": [
+      -46.2,
+      -15.3,
+      -14.8
+     ],
+     "sclera_minus_cheek": [
+      -31.1,
+      -13.7,
+      -10.9
+     ],
+     "iris_over_width": 0.481,
+     "open_over_iris": 0.582,
+     "cx_rel": 0.496
+    },
+    "render": {
+     "iris_minus_cheek": [
+      -58.2,
+      -17.3,
+      -12.2
+     ],
+     "sclera_minus_cheek": [
+      -6.9,
+      -18.3,
+      -11.1
+     ],
+     "iris_over_width": 0.456,
+     "open_over_iris": 0.751,
+     "cx_rel": 0.451
+    }
+   }
+  },
+  "164": {
+   "R": {
+    "iris_dE": 9.2,
+    "sclera_dE": 8.4,
+    "iris_over_width_err_pct": 5.1,
+    "open_over_iris_err_pct": 14.8,
+    "cx_err": 0.071,
+    "capture": {
+     "iris_minus_cheek": [
+      -45.8,
+      -16.9,
+      -12.0
+     ],
+     "sclera_minus_cheek": [
+      -8.9,
+      -14.8,
+      -10.5
+     ],
+     "iris_over_width": 0.493,
+     "open_over_iris": 0.668,
+     "cx_rel": 0.55
+    },
+    "render": {
+     "iris_minus_cheek": [
+      -55.0,
+      -17.1,
+      -11.6
+     ],
+     "sclera_minus_cheek": [
+      -5.2,
+      -22.2,
+      -12.1
+     ],
+     "iris_over_width": 0.468,
+     "open_over_iris": 0.767,
+     "cx_rel": 0.479
+    }
+   },
+   "L": {
+    "iris_dE": 12.0,
+    "sclera_dE": 22.3,
+    "iris_over_width_err_pct": 5.6,
+    "open_over_iris_err_pct": 12.5,
+    "cx_err": 0.011,
+    "capture": {
+     "iris_minus_cheek": [
+      -44.2,
+      -18.0,
+      -12.9
+     ],
+     "sclera_minus_cheek": [
+      -26.9,
+      -11.8,
+      -8.4
+     ],
+     "iris_over_width": 0.482,
+     "open_over_iris": 0.679,
+     "cx_rel": 0.487
+    },
+    "render": {
+     "iris_minus_cheek": [
+      -56.1,
+      -17.5,
+      -11.8
+     ],
+     "sclera_minus_cheek": [
+      -6.0,
+      -19.1,
+      -10.9
+     ],
+     "iris_over_width": 0.455,
+     "open_over_iris": 0.764,
+     "cx_rel": 0.476
+    }
+   }
+  },
+  "440": {
+   "R": {
+    "iris_dE": 20.3,
+    "sclera_dE": 7.4,
+    "iris_over_width_err_pct": 16.8,
+    "open_over_iris_err_pct": 57.0,
+    "cx_err": 0.193,
+    "capture": {
+     "iris_minus_cheek": [
+      -41.3,
+      -16.3,
+      -15.0
+     ],
+     "sclera_minus_cheek": [
+      -15.6,
+      -11.9,
+      -9.1
+     ],
+     "iris_over_width": 0.65,
+     "open_over_iris": 0.611,
+     "cx_rel": 0.529
+    },
+    "render": {
+     "iris_minus_cheek": [
+      -60.3,
+      -10.9,
+      -10.2
+     ],
+     "sclera_minus_cheek": [
+      -19.4,
+      -5.8,
+      -7.5
+     ],
+     "iris_over_width": 0.541,
+     "open_over_iris": 0.959,
+     "cx_rel": 0.336
+    }
+   },
+   "L": {
+    "iris_dE": 17.9,
+    "sclera_dE": 22.8,
+    "iris_over_width_err_pct": 9.0,
+    "open_over_iris_err_pct": 40.5,
+    "cx_err": 0.134,
+    "capture": {
+     "iris_minus_cheek": [
+      -41.8,
+      -14.8,
+      -13.2
+     ],
+     "sclera_minus_cheek": [
+      -25.9,
+      -9.2,
+      -10.3
+     ],
+     "iris_over_width": 0.445,
+     "open_over_iris": 0.625,
+     "cx_rel": 0.429
+    },
+    "render": {
+     "iris_minus_cheek": [
+      -58.5,
+      -9.5,
+      -9.7
+     ],
+     "sclera_minus_cheek": [
+      -3.5,
+      -7.6,
+      -6.5
+     ],
+     "iris_over_width": 0.405,
+     "open_over_iris": 0.878,
+     "cx_rel": 0.563
+    }
+   }
+  },
+  "288": {
+   "R": {
+    "iris_dE": 12.4,
+    "sclera_dE": 32.6,
+    "iris_over_width_err_pct": 1.2,
+    "open_over_iris_err_pct": 7.6,
+    "cx_err": 0.016,
+    "capture": {
+     "iris_minus_cheek": [
+      -44.7,
+      -12.0,
+      -12.2
+     ],
+     "sclera_minus_cheek": [
+      -17.2,
+      -9.9,
+      -9.5
+     ],
+     "iris_over_width": 0.417,
+     "open_over_iris": 0.845,
+     "cx_rel": 0.633
+    },
+    "render": {
+     "iris_minus_cheek": [
+      -53.4,
+      -6.7,
+      -5.2
+     ],
+     "sclera_minus_cheek": [
+      15.1,
+      -11.8,
+      -5.5
+     ],
+     "iris_over_width": 0.412,
+     "open_over_iris": 0.909,
+     "cx_rel": 0.617
+    }
+   },
+   "L": {
+    "iris_dE": 18.4,
+    "sclera_dE": 11.5,
+    "iris_over_width_err_pct": 10.8,
+    "open_over_iris_err_pct": 10.4,
+    "cx_err": 0.043,
+    "capture": {
+     "iris_minus_cheek": [
+      -45.8,
+      -12.2,
+      -13.8
+     ],
+     "sclera_minus_cheek": [
+      -30.2,
+      -9.8,
+      -9.1
+     ],
+     "iris_over_width": 0.565,
+     "open_over_iris": 0.857,
+     "cx_rel": 0.278
+    },
+    "render": {
+     "iris_minus_cheek": [
+      -63.1,
+      -10.1,
+      -7.8
+     ],
+     "sclera_minus_cheek": [
+      -19.5,
+      -13.7,
+      -7.7
+     ],
+     "iris_over_width": 0.504,
+     "open_over_iris": 0.946,
+     "cx_rel": 0.321
+    }
+   }
+  }
+ },
+ "iris_dE_worst": 20.3,
+ "sclera_dE_worst": 32.6,
+ "iris_over_width_err_pct_worst": 16.8,
+ "open_over_iris_err_pct_worst": 57.0,
+ "cx_err_worst": 0.193,
+ "checks": {
+  "iris_dE<=8": false,
+  "sclera_dE<=12": false,
+  "iris/width within 8%": false,
+  "opening/iris within 15%": false,
+  "iris centre within 0.06": false
+ },
+ "pass": false
+}

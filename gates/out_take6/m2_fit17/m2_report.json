@@ -1,0 +1,197 @@
+{
+  "milestone": "M2_Shape",
+  "layer": "L1",
+  "pass": false,
+  "checks": {
+    "eye_mirror_within_2mm": {
+      "pass": false,
+      "dx_sym_mm": 1.85,
+      "dy_mm": 1.87,
+      "dz_mm": 2.36
+    },
+    "ipd_sanity_55_78mm": {
+      "pass": true,
+      "ipd_mm": 61.15
+    },
+    "face_width_and_jaw": {
+      "pass": false,
+      "face_w_err_pct": 3.39,
+      "jaw_nme_pct": 13.84
+    },
+    "nose_proportions": {
+      "pass": false,
+      "nose_len_err_pct": 18.74,
+      "nose_nme_pct": 7.79
+    },
+    "mouth_proportions": {
+      "pass": false,
+      "mouth_w_err_pct": 7.8,
+      "mouth_nme_pct": 10.97
+    },
+    "eye_contour_match": {
+      "pass": false,
+      "eyes_nme_pct": 4.59,
+      "eye_ear_err_pct": 26.82
+    },
+    "three_angle_overlay_generated": {
+      "pass": true,
+      "image": "C:\\Users\\Administrator\\repos\\metahuman-twin\\gates\\out_take6\\m2_fit17\\m2_overlay_3angles.jpg"
+    }
+  },
+  "metrics": {
+    "eye_neg_m": [
+      -0.0315,
+      -0.1027,
+      1.61
+    ],
+    "eye_pos_m": [
+      0.0297,
+      -0.1046,
+      1.6076
+    ],
+    "dx_sym_mm": 1.85,
+    "dy_mm": 1.87,
+    "dz_mm": 2.36,
+    "ipd_mm": 61.15,
+    "verts": 34657
+  },
+  "landmarks": {
+    "detected": true,
+    "nme_pct": {
+      "overall": 9.38,
+      "eyes": 4.59,
+      "brows": 13.8,
+      "nose": 7.79,
+      "mouth": 10.97,
+      "jaw_contour": 13.84
+    },
+    "ratio_err_pct": {
+      "face_w": 3.39,
+      "jaw_w": 1.28,
+      "chin_y": 7.9,
+      "nose_len": 18.74,
+      "nose_w": 14.7,
+      "mouth_w": 7.8,
+      "mouth_y": 7.73,
+      "eye_ear": 26.82,
+      "brow_h": 33.58
+    },
+    "ref_ratios": {
+      "face_w": 2.1613,
+      "jaw_w": 1.6794,
+      "chin_y": 1.9249,
+      "nose_len": 0.9895,
+      "nose_w": 0.6442,
+      "mouth_w": 0.7743,
+      "mouth_y": 1.3306,
+      "eye_ear": 0.3479,
+      "brow_h": 0.3642
+    },
+    "rend_ratios": {
+      "face_w": 2.0881,
+      "jaw_w": 1.6579,
+      "chin_y": 1.7729,
+      "nose_len": 0.8041,
+      "nose_w": 0.5495,
+      "mouth_w": 0.7139,
+      "mouth_y": 1.2277,
+      "eye_ear": 0.2546,
+      "brow_h": 0.2419
+    }
+  },
+  "side_landmarks": {
+    "left30": {
+      "detected": true,
+      "nme_pct": {
+        "overall": 9.14,
+        "eyes": 6.56,
+        "brows": 14.96,
+        "nose": 8.48,
+        "mouth": 8.64,
+        "jaw_contour": 11.61
+      },
+      "ratio_err_pct": {
+        "face_w": 0.37,
+        "jaw_w": 2.13,
+        "chin_y": 2.2,
+        "nose_len": 12.94,
+        "nose_w": 13.16,
+        "mouth_w": 16.36,
+        "mouth_y": 5.54,
+        "eye_ear": 11.09,
+        "brow_h": 34.45
+      },
+      "ref_ratios": {
+        "face_w": 2.1581,
+        "jaw_w": 1.7538,
+        "chin_y": 2.1322,
+        "nose_len": 1.0352,
+        "nose_w": 0.6028,
+        "mouth_w": 0.7193,
+        "mouth_y": 1.424,
+        "eye_ear": 0.3274,
+        "brow_h": 0.3942
+      },
+      "rend_ratios": {
+        "face_w": 2.166,
+        "jaw_w": 1.7164,
+        "chin_y": 2.0852,
+        "nose_len": 0.9012,
+        "nose_w": 0.5235,
+        "mouth_w": 0.6016,
+        "mouth_y": 1.3451,
+        "eye_ear": 0.2911,
+        "brow_h": 0.2584
+      }
+    },
+    "right30": {
+      "detected": true,
+      "nme_pct": {
+        "overall": 11.24,
+        "eyes": 3.49,
+        "brows": 17.67,
+        "nose": 7.83,
+        "mouth": 14.4,
+        "jaw_contour": 19.67
+      },
+      "ratio_err_pct": {
+        "face_w": 0.76,
+        "jaw_w": 1.1,
+        "chin_y": 9.08,
+        "nose_len": 18.76,
+        "nose_w": 10.91,
+        "mouth_w": 7.24,
+        "mouth_y": 8.82,
+        "eye_ear": 50.52,
+        "brow_h": 36.41
+      },
+      "ref_ratios": {
+        "face_w": 2.2478,
+        "jaw_w": 1.7868,
+        "chin_y": 2.2612,
+        "nose_len": 1.0937,
+        "nose_w": 0.6149,
+        "mouth_w": 0.7665,
+        "mouth_y": 1.4837,
+        "eye_ear": 0.2324,
+        "brow_h": 0.4537
+      },
+      "rend_ratios": {
+        "face_w": 2.2308,
+        "jaw_w": 1.8065,
+        "chin_y": 2.0559,
+        "nose_len": 0.8885,
+        "nose_w": 0.5478,
+        "mouth_w": 0.711,
+        "mouth_y": 1.3528,
+        "eye_ear": 0.3498,
+        "brow_h": 0.2885
+      }
+    }
+  },
+  "calibrated_views": {
+    "front": 66,
+    "left30": 438,
+    "right30": 246
+  }
+}

@@ -1,0 +1,92 @@
+{
+ "A_depth": {
+  "verts": 10383,
+  "frames": 56,
+  "median_abs_mm": 0.39,
+  "p90_abs_mm": 1.33,
+  "p98_abs_mm": 2.88,
+  "bias_mm": -0.0,
+  "pass": true
+ },
+ "C_xview": {
+  "66": {
+   "pass": false,
+   "nme_pct": {
+    "overall": 3.2,
+    "eyes": 2.8,
+    "brows": 4.94,
+    "nose": 1.95,
+    "mouth": 3.85,
+    "jaw_contour": 4.71
+   },
+   "ratio_err_pct": {
+    "face_w": 3.29,
+    "jaw_w": 2.57,
+    "chin_y": 1.8,
+    "nose_len": 4.23,
+    "nose_w": 4.35,
+    "mouth_w": 0.68,
+    "mouth_y": 1.32,
+    "eye_ear": 31.47,
+    "brow_h": 10.19
+   },
+   "src": [
+    440,
+    244
+   ]
+  },
+  "438": {
+   "pass": false,
+   "nme_pct": {
+    "overall": 9.57,
+    "eyes": 9.41,
+    "brows": 15.02,
+    "nose": 8.67,
+    "mouth": 7.93,
+    "jaw_contour": 12.26
+   },
+   "ratio_err_pct": {
+    "face_w": 2.65,
+    "jaw_w": 3.64,
+    "chin_y": 0.14,
+    "nose_len": 0.89,
+    "nose_w": 3.83,
+    "mouth_w": 0.96,
+    "mouth_y": 2.17,
+    "eye_ear": 11.79,
+    "brow_h": 3.17
+   },
+   "src": [
+    64,
+    244
+   ]
+  },
+  "246": {
+   "pass": false,
+   "nme_pct": {
+    "overall": 10.77,
+    "eyes": 5.61,
+    "brows": 8.88,
+    "nose": 11.99,
+    "mouth": 14.02,
+    "jaw_contour": 14.38
+   },
+   "ratio_err_pct": {
+    "face_w": 0.48,
+    "jaw_w": 1.79,
+    "chin_y": 6.92,
+    "nose_len": 6.26,
+    "nose_w": 1.92,
+    "mouth_w": 2.22,
+    "mouth_y": 2.99,
+    "eye_ear": 57.49,
+    "brow_h": 10.14
+   },
+   "src": [
+    64,
+    440
+   ]
+  }
+ },
+ "pass": false
+}

@@ -1,0 +1,4 @@
+{
+ "ok": true,
+ "err": "Exception(\"HairAdvancedRenderingSettings: Failed to find property 'hair_raster_scale' for attribute 'hair_raster_scale' on 'HairAdvancedRenderingSettings'\")"
+}

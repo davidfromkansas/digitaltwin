@@ -1,0 +1,26 @@
+{
+ "actor": "MetaHumanDefaultEditorPipelineActor_14",
+ "origin": [
+  141.4820446171878,
+  0.40895076531521113,
+  102.00537603403373
+ ],
+ "extent": [
+  202.04155007983428,
+  33.090466539677465,
+  102.35415536855416
+ ],
+ "comps": [
+  "SceneComponent:Root",
+  "DebugSkelMeshComponent:Body",
+  "DebugSkelMeshComponent:Face",
+  "GroomComponent:Hair",
+  "GroomComponent:Eyebrows",
+  "GroomComponent:Beard",
+  "GroomComponent:Mustache",
+  "GroomComponent:Eyelashes",
+  "GroomComponent:Peachfuzz",
+  "ChaosClothComponent:ChaosClothComponent_0"
+ ],
+ "head_settings": "<Struct 'MetaHumanCharacterHeadModelSettings' (0x0000023EBA873840) {eyelashes: {type: None, dye_color: {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}, melanin: 0.300000, redness: 0.280000, roughness: 0.250000, salt_and_pepper: 0.200000, lightness: 0.500000, enable_grooms: True}, teeth: {tooth_length: -0.282000, tooth_spacing: 0.000000, upper_shift: 0.000000, lower_shift: 0.000000, overbite: -0.324000, overjet: 0.247000, worn_down: 0.000000, polycanine: 0.000000, receding_gums: 0.000000, narrowness: 0.000000, variation: 0.813071, jaw_open: 0.000000, teeth_color: {r: 1.000000, g: 1.000000,"
+}

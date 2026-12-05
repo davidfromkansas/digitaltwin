@@ -1,0 +1,73 @@
+{
+  "milestone": "M3_Rig",
+  "layer": "L2",
+  "pass": true,
+  "checks": {
+    "no_drift_from_l1": {
+      "pass": true,
+      "mean_drift_mm": 0.0,
+      "max_drift_mm": 0.0
+    },
+    "bone_count_874": {
+      "pass": true,
+      "actual": 874
+    },
+    "blendshape_count_858": {
+      "pass": true,
+      "actual": 858
+    },
+    "blink_deforms": {
+      "pass": true,
+      "max_disp_mm": 15.12
+    },
+    "smile_deforms": {
+      "pass": true,
+      "max_disp_mm": 10.46
+    },
+    "jaw_open_deforms": {
+      "pass": true,
+      "max_disp_mm": 41.62
+    }
+  },
+  "metrics": {
+    "bone_count": 874,
+    "blendshape_count": 858,
+    "mean_drift_mm": 0.0,
+    "max_drift_mm": 0.0,
+    "expressions": {
+      "neutral": {
+        "controls_applied": [],
+        "max_disp_mm": 0.0
+      },
+      "blink": {
+        "controls_applied": [
+          "head_lod0_mesh__eye_blink_L",
+          "head_lod0_mesh__eye_blink_R",
+          "FACIAL_L_EyelidUpperA",
+          "FACIAL_L_EyelidUpperB",
+          "FACIAL_R_EyelidUpperA",
+          "FACIAL_R_EyelidUpperB"
+        ],
+        "max_disp_mm": 15.12
+      },
+      "smile": {
+        "controls_applied": [
+          "head_lod0_mesh__mouth_cornerPull_left",
+          "head_lod0_mesh__mouth_cornerPull_right",
+          "head_lod0_mesh__eye_cheekRaise_L",
+          "head_lod0_mesh__eye_cheekRaise_R",
+          "FACIAL_L_LipCorner",
+          "FACIAL_R_LipCorner"
+        ],
+        "max_disp_mm": 10.46
+      },
+      "jaw_open": {
+        "controls_applied": [
+          "head_lod0_mesh__jaw_open",
+          "FACIAL_C_Jaw"
+        ],
+        "max_disp_mm": 41.62
+      }
+    }
+  }
+}

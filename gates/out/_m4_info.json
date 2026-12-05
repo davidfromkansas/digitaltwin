@@ -1,0 +1,103 @@
+{
+  "transparent_max_bounces": 128,
+  "groom_objects": [
+    {
+      "name": "Eyebrows_M_Natural",
+      "verts": 3858,
+      "parent": "root",
+      "parent_bone": "head"
+    },
+    {
+      "name": "Hair_S_BrushCut",
+      "verts": 92194,
+      "parent": "root",
+      "parent_bone": "head"
+    }
+  ],
+  "textures": {
+    "Body_Basecolor_pbr.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    "Body_Normal.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    "Body_SRMF.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    "Eyebrows_M_Natural_CardsAtlas_Attribute.tga": {
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    "Eyelashes_Color.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    "Eyes_Color.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    "Hair_S_BrushCut_CardsAtlas_Attribute.tga": {
+      "size": [
+        4096,
+        4096
+      ],
+      "packed": true
+    },
+    "Head_Basecolor_pbr.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    "Head_Normal.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    "Head_SRMF.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    "Teeth_Color.png": {
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true
+    },
+    "Teeth_Normal.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    }
+  }
+}

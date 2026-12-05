@@ -1,0 +1,278 @@
+{
+ "views": {
+  "164": {
+   "R": {
+    "capture": {
+     "iris": [
+      -42.4,
+      -17.1,
+      -11.8
+     ],
+     "sclera": [
+      -7.4,
+      -13.9,
+      -9.6
+     ]
+    },
+    "render": {
+     "iris": [
+      -40.0,
+      -21.2,
+      -15.0
+     ],
+     "sclera": [
+      -12.9,
+      -16.3,
+      -11.4
+     ]
+    },
+    "iris_dE": 5.7,
+    "sclera_dE": 6.3,
+    "box_dE": 11.9,
+    "centre_err": 0.124,
+    "diam_err_pct": 3.2
+   },
+   "L": {
+    "capture": {
+     "iris": [
+      -40.9,
+      -15.4,
+      -11.6
+     ],
+     "sclera": [
+      -21.9,
+      -10.5,
+      -9.4
+     ]
+    },
+    "render": {
+     "iris": [
+      -52.2,
+      -19.2,
+      -13.4
+     ],
+     "sclera": [
+      -17.8,
+      -18.7,
+      -12.7
+     ]
+    },
+    "iris_dE": 12.1,
+    "sclera_dE": 9.7,
+    "box_dE": 12.9,
+    "centre_err": 0.0,
+    "diam_err_pct": 3.1
+   }
+  },
+  "288": {
+   "R": {
+    "capture": {
+     "iris": [
+      -43.4,
+      -12.9,
+      -12.6
+     ],
+     "sclera": [
+      -13.9,
+      -9.1,
+      -8.6
+     ]
+    },
+    "render": {
+     "iris": [
+      -50.7,
+      -11.1,
+      -8.4
+     ],
+     "sclera": [
+      -11.8,
+      -4.5,
+      -4.8
+     ]
+    },
+    "iris_dE": 8.6,
+    "sclera_dE": 6.3,
+    "box_dE": 12.3,
+    "centre_err": 0.0,
+    "diam_err_pct": 10.0
+   },
+   "L": {
+    "capture": {
+     "iris": [
+      -38.3,
+      -13.0,
+      -12.8
+     ],
+     "sclera": [
+      -25.3,
+      -9.2,
+      -8.5
+     ]
+    },
+    "render": {
+     "iris": [
+      -37.3,
+      -11.3,
+      -8.3
+     ],
+     "sclera": [
+      -44.5,
+      -9.7,
+      -6.8
+     ]
+    },
+    "iris_dE": 4.9,
+    "sclera_dE": 19.3,
+    "box_dE": 16.0,
+    "centre_err": 0.271,
+    "diam_err_pct": 22.9
+   }
+  },
+  "408": {
+   "R": {
+    "capture": {
+     "iris": [
+      -41.2,
+      -14.7,
+      -10.7
+     ],
+     "sclera": [
+      -11.7,
+      -14.3,
+      -9.4
+     ]
+    },
+    "render": {
+     "iris": [
+      -52.1,
+      -21.1,
+      -15.0
+     ],
+     "sclera": [
+      -11.6,
+      -18.7,
+      -13.1
+     ]
+    },
+    "iris_dE": 13.4,
+    "sclera_dE": 5.7,
+    "box_dE": 12.5,
+    "centre_err": 0.063,
+    "diam_err_pct": 1.1
+   },
+   "L": {
+    "capture": {
+     "iris": [
+      -43.8,
+      -15.0,
+      -14.6
+     ],
+     "sclera": [
+      -25.4,
+      -12.3,
+      -10.0
+     ]
+    },
+    "render": {
+     "iris": [
+      -53.3,
+      -19.7,
+      -13.8
+     ],
+     "sclera": [
+      -14.3,
+      -18.1,
+      -12.3
+     ]
+    },
+    "iris_dE": 10.6,
+    "sclera_dE": 12.7,
+    "box_dE": 14.1,
+    "centre_err": 0.0,
+    "diam_err_pct": 1.2
+   }
+  },
+  "440": {
+   "R": {
+    "capture": {
+     "iris": [
+      -32.2,
+      -14.9,
+      -13.8
+     ],
+     "sclera": [
+      -14.3,
+      -11.4,
+      -9.4
+     ]
+    },
+    "render": {
+     "iris": [
+      -29.1,
+      -8.0,
+      -10.4
+     ],
+     "sclera": [
+      -38.3,
+      -4.4,
+      -8.5
+     ]
+    },
+    "iris_dE": 8.3,
+    "sclera_dE": 25.0,
+    "box_dE": 17.9,
+    "centre_err": 0.335,
+    "diam_err_pct": 3.2
+   },
+   "L": {
+    "capture": {
+     "iris": [
+      -39.1,
+      -10.8,
+      -11.0
+     ],
+     "sclera": [
+      -21.2,
+      -8.7,
+      -9.7
+     ]
+    },
+    "render": {
+     "iris": [
+      -54.8,
+      -8.3,
+      -10.9
+     ],
+     "sclera": [
+      -15.9,
+      -7.7,
+      -10.6
+     ]
+    },
+    "iris_dE": 15.9,
+    "sclera_dE": 5.5,
+    "box_dE": 14.3,
+    "centre_err": 0.0,
+    "diam_err_pct": 3.6
+   }
+  }
+ },
+ "iris_dE_worst": 15.9,
+ "iris_dE_mean": 9.94,
+ "sclera_dE_worst": 25.0,
+ "sclera_dE_mean": 11.31,
+ "box_dE_worst": 17.9,
+ "box_dE_mean": 13.99,
+ "centre_err_worst": 0.124,
+ "centre_err_mean": 0.05,
+ "diam_err_pct_worst": 3.2,
+ "diam_err_pct_mean": 2.15,
+ "checks": {
+  "iris_dE<=8": false,
+  "sclera_dE<=12": false,
+  "box_dE mean<=8": false,
+  "iris centre within 0.06 eye widths": false,
+  "iris diameter within 8%": true
+ },
+ "pass": false
+}

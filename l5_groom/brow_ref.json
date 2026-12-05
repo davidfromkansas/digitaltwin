@@ -1,0 +1,22 @@
+{
+ "3": {
+  "texels": 10792,
+  "length_mm": 53.8,
+  "thickness_mm_p5_p95": 13.8,
+  "mean_dark": 0.17,
+  "max_dark": 0.42,
+  "centre_above_eye_mm": 22.1,
+  "inner_end_x_mm": 11.8,
+  "tilt_deg": -10.0
+ },
+ "4": {
+  "texels": 8374,
+  "length_mm": 41.3,
+  "thickness_mm_p5_p95": 10.1,
+  "mean_dark": 0.19,
+  "max_dark": 0.45,
+  "centre_above_eye_mm": 22.1,
+  "inner_end_x_mm": -20.8,
+  "tilt_deg": -5.0
+ }
+}

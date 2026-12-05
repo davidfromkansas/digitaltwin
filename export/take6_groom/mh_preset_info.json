@@ -1,0 +1,69 @@
+{
+ "loc": "<Struct 'Vector' (0x0000023783372130) {x: 150.000000, y: 0.000000, z: 0.000000}>",
+ "rot": "<Struct 'Rotator' (0x0000023783372130) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+ "Body": {
+  "head": [
+   150.0000010585215,
+   1.1995603893732227,
+   161.06660469973815
+  ],
+  "FACIAL_L_Eye": [
+   150.0,
+   0.0,
+   0.0
+  ],
+  "FACIAL_R_Eye": [
+   150.0,
+   0.0,
+   0.0
+  ],
+  "mats": [
+   "body_shader_shader=/Engine/Transient.MID_MI_Skin_Body_MHC_Editable_3"
+  ]
+ },
+ "Face": {
+  "head": [
+   150.0000010585215,
+   1.1995603893732223,
+   161.06660469973815
+  ],
+  "FACIAL_L_Eye": [
+   153.004650769677,
+   9.33805316222663,
+   166.99832291521506
+  ],
+  "FACIAL_R_Eye": [
+   146.97584256311143,
+   9.311183971631086,
+   166.99092164500624
+  ],
+  "mats": [
+   "head_shader_shader=/Engine/Transient.MID_MI_Skin_Head_UI_LOD0_Editable_3",
+   "teeth_shader_shader=/Engine/Transient.MID_MI_Teeth_MHC_UI_Editable_3",
+   "saliva_shader_shader=/MetaHumanCharacter/Materials/M_Hide.M_Hide",
+   "eyeLeft_shader_shader=/Engine/Transient.MID_MI_Eye_Left_MHC_Editable_3",
+   "eyeRight_shader_shader=/Engine/Transient.MID_MI_Eye_Right_MHC_Editable_3",
+   "eyeshell_shader_shader=/Engine/Transient.MID_MI_eye_occlusion_unified_Editable_3",
+   "eyelashes_shader_shader=/Engine/Transient.MID_MI_Eyelashes_LowerLODs_Editable_3",
+   "eyeEdge_shader_shader=/Engine/Transient.MID_MI_eye_lacrimal_fluid_unified_Editable_3",
+   "cartilage_shader_shader=/MetaHumanCharacter/Materials/M_Hide.M_Hide",
+   "head_LOD1_shader_shader=/Engine/Transient.MID_MI_Skin_Head_UI_LOD1_Editable_3",
+   "eyelashes_HiLOD_shader_shader=/Engine/Transient.MID_MI_Eyelashes_HigherLODs_Editable_3",
+   "head_LOD2_shader_shader=/Engine/Transient.MID_MI_Skin_Head_UI_LOD2_Editable_3",
+   "head_LOD3_shader_shader=/Engine/Transient.MID_MI_Skin_Head_UI_LOD3_Editable_3",
+   "head_LOD4_shader_shader=/Engine/Transient.MID_MI_Skin_Head_UI_LOD4_Editable_3"
+  ]
+ },
+ "groom_Hair": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_CurlyFade/Hair_S_CurlyFade.Hair_S_CurlyFade",
+ "groom_Eyebrows": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Eyebrows/Eyebrows_M_Wide/Eyebrows_M_Wide.Eyebrows_M_Wide",
+ "groom_Beard": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Beards/Goatee_S_ChinStrap/Goatee_S_ChinStrap.Goatee_S_ChinStrap",
+ "groom_Mustache": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Mustaches/Mustache_S_Curly/Mustache_S_Curly.Mustache_S_Curly",
+ "groom_Eyelashes": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Eyelashes/Eyelashes_S_Sparse/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+ "groom_Peachfuzz": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Peachfuzz/Peachfuzz_M_Thin/Peachfuzz_M_Thin.Peachfuzz_M_Thin",
+ "ours_L_eye": [
+  2.9118307732236097,
+  10.239628737275407,
+  160.83668731851375
+ ],
+ "ours_rot": "<Struct 'Rotator' (0x0000023783373B20) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>"
+}

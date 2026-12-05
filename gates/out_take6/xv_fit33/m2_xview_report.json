@@ -1,0 +1,153 @@
+{
+ "A_depth": {
+  "verts": 10204,
+  "frames": 56,
+  "median_abs_mm": 0.46,
+  "p90_abs_mm": 1.8,
+  "p98_abs_mm": 4.23,
+  "bias_mm": -0.0,
+  "pass": false
+ },
+ "C_xview": {
+  "66": {
+   "pass": true,
+   "cal_nme_pct": {
+    "overall": 2.99,
+    "eyes": 2.71,
+    "brows": 2.37,
+    "nose": 3.05,
+    "mouth": 1.68,
+    "jaw_contour": 4.93
+   },
+   "clay_eyes_nme_pct": 1.82,
+   "nme_pct": {
+    "overall": 2.93,
+    "eyes": 2.4,
+    "brows": 3.9,
+    "nose": 2.34,
+    "mouth": 3.29,
+    "jaw_contour": 4.2
+   },
+   "ratio_err_pct": {
+    "face_w": 2.57,
+    "jaw_w": 2.6,
+    "chin_y": 0.89,
+    "nose_len": 4.96,
+    "nose_w": 6.35,
+    "mouth_w": 2.04,
+    "mouth_y": 0.6,
+    "eye_ear": 31.33,
+    "brow_h": 7.63
+   },
+   "src": [
+    440,
+    244
+   ]
+  },
+  "438": {
+   "pass": true,
+   "cal_nme_pct": {
+    "overall": 3.71,
+    "eyes": 4.34,
+    "brows": 3.35,
+    "nose": 2.95,
+    "mouth": 2.42,
+    "jaw_contour": 7.02
+   },
+   "clay_eyes_nme_pct": 1.77,
+   "nme_pct": {
+    "overall": 8.96,
+    "eyes": 8.01,
+    "brows": 14.32,
+    "nose": 6.39,
+    "mouth": 9.28,
+    "jaw_contour": 12.61
+   },
+   "ratio_err_pct": {
+    "face_w": 1.23,
+    "jaw_w": 1.56,
+    "chin_y": 2.55,
+    "nose_len": 1.89,
+    "nose_w": 5.71,
+    "mouth_w": 4.0,
+    "mouth_y": 4.07,
+    "eye_ear": 15.73,
+    "brow_h": 6.32
+   },
+   "src": [
+    64,
+    244
+   ]
+  },
+  "254": {
+   "pass": true,
+   "cal_nme_pct": {
+    "overall": 4.02,
+    "eyes": 2.68,
+    "brows": 5.43,
+    "nose": 1.78,
+    "mouth": 3.31,
+    "jaw_contour": 8.19
+   },
+   "clay_eyes_nme_pct": 1.97,
+   "nme_pct": {
+    "overall": 8.39,
+    "eyes": 4.19,
+    "brows": 7.95,
+    "nose": 7.39,
+    "mouth": 10.19,
+    "jaw_contour": 12.17
+   },
+   "ratio_err_pct": {
+    "face_w": 5.37,
+    "jaw_w": 4.33,
+    "chin_y": 3.32,
+    "nose_len": 1.9,
+    "nose_w": 8.76,
+    "mouth_w": 13.84,
+    "mouth_y": 1.28,
+    "eye_ear": 5.46,
+    "brow_h": 4.86
+   },
+   "src": [
+    64,
+    440
+   ]
+  }
+ },
+ "E_silhouette": {
+  "438": {
+   "rows": 203,
+   "mean_abs_pct": 2.93,
+   "p90_abs_pct": 4.01,
+   "bias_pct": -3.01
+  },
+  "254": {
+   "rows": 183,
+   "mean_abs_pct": 1.69,
+   "p90_abs_pct": 2.51,
+   "bias_pct": 1.51
+  },
+  "pass": true
+ },
+ "D_aperture": {
+  "fit33_L": {
+   "h": 33.7,
+   "w": 74.0,
+   "ratio": 0.455,
+   "h_err_pct": 8.7,
+   "w_err_pct": -20.4,
+   "iou": 0.653
+  },
+  "fit33_R": {
+   "h": 29.0,
+   "w": 81.0,
+   "ratio": 0.358,
+   "h_err_pct": -9.4,
+   "w_err_pct": -25.0,
+   "iou": 0.627
+  },
+  "pass": false
+ },
+ "pass": false
+}

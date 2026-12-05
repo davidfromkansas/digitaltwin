@@ -1,0 +1,23 @@
+{
+ "groups": [
+  {
+   "num_curves": 152894,
+   "num_guides": 15289,
+   "num_curve_vertices": 1681834,
+   "max_curve_length": 9.664586067199707
+  }
+ ],
+ "actor": "GroomActor",
+ "groom_bounds": {
+  "origin": [
+   0.1,
+   -0.5,
+   167.7
+  ],
+  "ext": [
+   10.2,
+   11.3,
+   9.9
+  ]
+ }
+}

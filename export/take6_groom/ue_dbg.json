@@ -1,0 +1,28 @@
+{
+ "playing": true,
+ "pos": 0.0017580129206180573,
+ "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+ "pp": "?",
+ "ai": "<Object '/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE97755331B03_1571196332.SkeletalMeshComponent0.AnimSingleNodeInstance_0' (0x00000237C8824600) Class 'AnimSingleNodeInstance'>",
+ "ppi": "<Object '/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE97755331B03_1571196332.SkeletalMeshComponent0.ABP_Face_PostProcess_C_2' (0x000002395BF91800) Class 'ABP_Face_PostProcess_C'>",
+ "CTRL_expressions_eyeBlinkL": 1.0,
+ "FACIAL_L_EyelidUpperA": [
+  2.913,
+  10.288,
+  160.858
+ ],
+ "FACIAL_L_EyelidUpperA1": [
+  1.718,
+  11.588,
+  160.425
+ ],
+ "FACIAL_L_EyelidUpperA2": [
+  2.472,
+  11.759,
+  160.6
+ ],
+ "ud": [
+  "AssetUserData",
+  "DNAAssetUserData"
+ ]
+}

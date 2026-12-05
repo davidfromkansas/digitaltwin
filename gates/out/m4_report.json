@@ -1,0 +1,29 @@
+{
+  "milestone": "M4_Surface",
+  "pass": false,
+  "layers": {
+    "L3_Eyes_Mouth": {
+      "pass": false,
+      "iris_delta_e": 1.5,
+      "eye_ear_err_pct": 8.4,
+      "eyes_nme_pct": 1.62,
+      "image": "C:\\Users\\Administrator\\repos\\metahuman-twin\\gates\\out\\m4_l3_eyes_mouth.jpg"
+    },
+    "L4_Skin": {
+      "pass": false,
+      "skin_delta_e": 14.8,
+      "detail_lap_var": 48.8,
+      "image": "C:\\Users\\Administrator\\repos\\metahuman-twin\\gates\\out\\m4_l4_skin.jpg"
+    },
+    "L5_Groom": {
+      "pass": false,
+      "has_hair": true,
+      "has_brow": true,
+      "transparent_max_bounces": 128,
+      "parented_to_head": true,
+      "hair_silhouette_iou": 0.435,
+      "brow_nme_pct": 3.01,
+      "image": "C:\\Users\\Administrator\\repos\\metahuman-twin\\gates\\out\\m4_l5_groom.jpg"
+    }
+  }
+}

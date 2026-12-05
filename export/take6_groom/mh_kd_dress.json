@@ -1,0 +1,15 @@
+{
+ "labels": [
+  "GroomHead",
+  "GroomHair",
+  "GroomBrows",
+  "GroomLashes",
+  "PresetMH"
+ ],
+ "brow_before": [
+  true,
+  false,
+  "SkeletalMeshComponent0",
+  "SkeletalMeshComponent0"
+ ]
+}

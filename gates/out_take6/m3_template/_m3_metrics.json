@@ -1,0 +1,3324 @@
+{
+  "bone_count": 874,
+  "blendshape_count": 858,
+  "mean_drift_mm": 0.0,
+  "max_drift_mm": 0.0,
+  "skin_drift_p50_p95_p99_mm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "eye_centre_shift_mm": [
+    0.0,
+    0.0
+  ],
+  "eye_pivot_offset_mm": [
+    [
+      0.03,
+      2.8,
+      -0.09
+    ],
+    [
+      -0.05,
+      2.72,
+      -0.05
+    ]
+  ],
+  "expressions": {
+    "neutral": {
+      "controls_applied": [],
+      "max_disp_mm": 0.0,
+      "gaps_mm": {
+        "lip": 5.37,
+        "lid_L": 5.02,
+        "lid_R": 5.23
+      }
+    },
+    "blink": {
+      "controls_applied": [
+        "head_lod0_mesh__eye_blink_L",
+        "head_lod0_mesh__eye_blink_R",
+        "FACIAL_L_EyelidUpperA",
+        "FACIAL_L_EyelidUpperB",
+        "FACIAL_R_EyelidUpperA",
+        "FACIAL_R_EyelidUpperB"
+      ],
+      "max_disp_mm": 15.12,
+      "gaps_mm": {
+        "lip": 5.37,
+        "lid_L": 0.97,
+        "lid_R": 1.18
+      }
+    },
+    "smile": {
+      "controls_applied": [
+        "head_lod0_mesh__mouth_cornerPull_left",
+        "head_lod0_mesh__mouth_cornerPull_right",
+        "head_lod0_mesh__eye_cheekRaise_L",
+        "head_lod0_mesh__eye_cheekRaise_R",
+        "FACIAL_L_LipCorner",
+        "FACIAL_R_LipCorner"
+      ],
+      "max_disp_mm": 10.46,
+      "gaps_mm": {
+        "lip": 4.86,
+        "lid_L": 5.02,
+        "lid_R": 5.22
+      }
+    },
+    "jaw_open": {
+      "controls_applied": [
+        "head_lod0_mesh__jaw_open",
+        "FACIAL_C_Jaw"
+      ],
+      "max_disp_mm": 41.62,
+      "gaps_mm": {
+        "lip": 5.24,
+        "lid_L": 5.02,
+        "lid_R": 5.23
+      }
+    }
+  },
+  "joint_offsets_mm": {
+    "FACIAL_R_Ear1": [
+      6.131,
+      5.913,
+      -6.505
+    ],
+    "FACIAL_R_HairC4": [
+      -1.016,
+      6.351,
+      12.819
+    ],
+    "FACIAL_R_HairC3": [
+      -1.891,
+      4.031,
+      17.814
+    ],
+    "FACIAL_L_HairC3": [
+      1.905,
+      4.018,
+      17.85
+    ],
+    "FACIAL_L_HairC4": [
+      1.047,
+      6.358,
+      12.823
+    ],
+    "FACIAL_L_Ear1": [
+      -6.015,
+      5.781,
+      -6.543
+    ],
+    "FACIAL_L_12IPV_NeckBackB2": [
+      6.546,
+      -3.669,
+      3.527
+    ],
+    "FACIAL_L_12IPV_NeckB7": [
+      -2.333,
+      -4.44,
+      -0.999
+    ],
+    "FACIAL_L_12IPV_NeckB5": [
+      -1.525,
+      -0.117,
+      1.67
+    ],
+    "FACIAL_L_12IPV_NeckB3": [
+      0.243,
+      -0.594,
+      -1.247
+    ],
+    "FACIAL_R_12IPV_NeckB3": [
+      -0.349,
+      -0.522,
+      -1.153
+    ],
+    "FACIAL_C_12IPV_NeckB2": [
+      -0.064,
+      0.503,
+      -2.922
+    ],
+    "FACIAL_R_12IPV_NeckB5": [
+      1.554,
+      -0.027,
+      1.903
+    ],
+    "FACIAL_R_12IPV_NeckB7": [
+      2.456,
+      -4.44,
+      -0.838
+    ],
+    "FACIAL_C_12IPV_NeckBackB2": [
+      -0.11,
+      3.877,
+      3.539
+    ],
+    "FACIAL_R_12IPV_NeckBackB2": [
+      -6.434,
+      -3.764,
+      3.588
+    ],
+    "FACIAL_C_12IPV_NeckBackA2": [
+      -0.149,
+      6.122,
+      5.601
+    ],
+    "FACIAL_R_12IPV_NeckBackA2": [
+      -3.389,
+      -3.462,
+      4.255
+    ],
+    "FACIAL_C_12IPV_NeckBackB1": [
+      -0.102,
+      4.96,
+      4.876
+    ],
+    "FACIAL_R_12IPV_NeckBackB1": [
+      -3.78,
+      -3.557,
+      1.629
+    ],
+    "FACIAL_C_12IPV_NeckBackA1": [
+      -0.159,
+      4.761,
+      4.195
+    ],
+    "FACIAL_R_12IPV_NeckBackA1": [
+      -3.518,
+      -4.944,
+      -2.313
+    ],
+    "FACIAL_C_Hair6": [
+      0.007,
+      2.969,
+      5.027
+    ],
+    "FACIAL_R_HairA6": [
+      0.168,
+      -0.516,
+      6.884
+    ],
+    "FACIAL_C_Hair5": [
+      0.022,
+      7.745,
+      4.213
+    ],
+    "FACIAL_R_HairB5": [
+      -3.868,
+      -4.515,
+      4.113
+    ],
+    "FACIAL_R_HairA5": [
+      -1.774,
+      6.212,
+      3.068
+    ],
+    "FACIAL_R_HairB4": [
+      -1.813,
+      7.083,
+      3.331
+    ],
+    "FACIAL_R_HairC2": [
+      -1.468,
+      1.808,
+      5.733
+    ],
+    "FACIAL_R_Sideburn3": [
+      0.062,
+      3.597,
+      -0.6
+    ],
+    "FACIAL_R_Ear2": [
+      -4.502,
+      3.511,
+      4.084
+    ],
+    "FACIAL_R_Ear3": [
+      -4.101,
+      5.738,
+      4.979
+    ],
+    "FACIAL_R_12IPV_NeckA5": [
+      -2.562,
+      -2.661,
+      5.171
+    ],
+    "FACIAL_R_Ear4": [
+      -2.498,
+      -3.146,
+      1.18
+    ],
+    "FACIAL_R_12IPV_NeckA3": [
+      -3.016,
+      0.836,
+      5.436
+    ],
+    "FACIAL_R_12IPV_NeckB6": [
+      -3.009,
+      -3.491,
+      1.899
+    ],
+    "FACIAL_R_12IPV_NeckA6": [
+      -3.279,
+      0.207,
+      5.323
+    ],
+    "FACIAL_R_12IPV_NeckB4": [
+      2.695,
+      -3.469,
+      -4.498
+    ],
+    "FACIAL_R_12IPV_Jawline6": [
+      -3.224,
+      -3.435,
+      2.929
+    ],
+    "FACIAL_R_12IPV_UnderChin6": [
+      -0.709,
+      -1.862,
+      1.316
+    ],
+    "FACIAL_R_12IPV_NeckA4": [
+      -6.552,
+      2.202,
+      3.812
+    ],
+    "FACIAL_R_JawBulge": [
+      -0.452,
+      -4.415,
+      -2.578
+    ],
+    "FACIAL_R_12IPV_UnderChin5": [
+      -4.335,
+      1.975,
+      1.075
+    ],
+    "FACIAL_R_HairC1": [
+      -1.545,
+      2.808,
+      4.158
+    ],
+    "FACIAL_R_Sideburn2": [
+      -1.596,
+      8.348,
+      3.295
+    ],
+    "FACIAL_R_Sideburn6": [
+      0.13,
+      4.494,
+      0.404
+    ],
+    "FACIAL_R_HairB3": [
+      -4.519,
+      6.883,
+      1.262
+    ],
+    "FACIAL_R_Sideburn5": [
+      -1.042,
+      -0.67,
+      4.69
+    ],
+    "FACIAL_C_Hair4": [
+      0.01,
+      4.825,
+      5.185
+    ],
+    "FACIAL_R_HairB2": [
+      -1.865,
+      5.194,
+      6.609
+    ],
+    "FACIAL_R_12IPV_Temple4": [
+      -1.257,
+      3.907,
+      3.719
+    ],
+    "FACIAL_R_Sideburn1": [
+      -0.984,
+      1.152,
+      0.507
+    ],
+    "FACIAL_R_12IPV_Temple3": [
+      -1.843,
+      3.799,
+      2.383
+    ],
+    "FACIAL_R_12IPV_Temple2": [
+      -0.492,
+      0.853,
+      0.277
+    ],
+    "FACIAL_R_12IPV_Temple1": [
+      -0.237,
+      0.01,
+      -0.404
+    ],
+    "FACIAL_R_12IPV_ForeheadOut27": [
+      2.242,
+      -4.803,
+      -1.341
+    ],
+    "FACIAL_R_12IPV_ForeheadOut28": [
+      2.937,
+      -4.889,
+      5.844
+    ],
+    "FACIAL_R_12IPV_CheekOuter3": [
+      -0.085,
+      0.375,
+      3.498
+    ],
+    "FACIAL_R_HairB1": [
+      -1.814,
+      1.921,
+      2.483
+    ],
+    "FACIAL_R_ForeheadOutSkin": [
+      -2.795,
+      1.239,
+      -3.024
+    ],
+    "FACIAL_R_12IPV_ForeheadOut23": [
+      0.146,
+      -2.208,
+      -3.406
+    ],
+    "FACIAL_R_HairA2": [
+      -0.454,
+      4.087,
+      6.696
+    ],
+    "FACIAL_R_12IPV_ForeheadMid19": [
+      3.156,
+      -3.677,
+      -1.354
+    ],
+    "FACIAL_R_ForeheadMidSkin": [
+      -1.937,
+      -0.755,
+      -4.15
+    ],
+    "FACIAL_R_12IPV_ForeheadMid20": [
+      3.513,
+      -2.904,
+      1.621
+    ],
+    "FACIAL_R_12IPV_ForeheadOut25": [
+      -0.585,
+      -0.454,
+      0.73
+    ],
+    "FACIAL_R_12IPV_ForeheadOut29": [
+      2.203,
+      -3.488,
+      0.888
+    ],
+    "FACIAL_R_12IPV_ForeheadMid21": [
+      3.561,
+      -2.559,
+      2.426
+    ],
+    "FACIAL_R_12IPV_ForeheadOut24": [
+      -0.079,
+      0.158,
+      3.365
+    ],
+    "FACIAL_R_12IPV_ForeheadOut31": [
+      1.528,
+      -2.709,
+      3.177
+    ],
+    "FACIAL_R_12IPV_ForeheadMid22": [
+      1.126,
+      -1.296,
+      7.271
+    ],
+    "FACIAL_R_Sideburn4": [
+      -1.206,
+      0.083,
+      -3.603
+    ],
+    "FACIAL_R_12IPV_CheekOuter4": [
+      -1.93,
+      1.541,
+      -3.94
+    ],
+    "FACIAL_R_EyeCornerOuter1": [
+      3.295,
+      -2.842,
+      -0.064
+    ],
+    "FACIAL_R_12IPV_CheekOuter1": [
+      0.233,
+      -0.496,
+      2.076
+    ],
+    "FACIAL_R_12IPV_ForeheadOut32": [
+      0.711,
+      -1.855,
+      3.576
+    ],
+    "FACIAL_R_EyesackUpper3": [
+      1.823,
+      -2.721,
+      0.884
+    ],
+    "FACIAL_R_12IPV_ForeheadOut30": [
+      1.053,
+      -2.388,
+      2.62
+    ],
+    "FACIAL_R_EyesackUpper4": [
+      -1.395,
+      0.616,
+      1.127
+    ],
+    "FACIAL_R_12IPV_ForeheadOut26": [
+      -0.366,
+      -0.778,
+      2.981
+    ],
+    "FACIAL_R_EyelidUpperFurrow3": [
+      -0.668,
+      0.738,
+      0.735
+    ],
+    "FACIAL_R_12IPV_EyeCornerO1": [
+      1.013,
+      -0.254,
+      0.178
+    ],
+    "FACIAL_R_EyesackUpper2": [
+      0.104,
+      -0.885,
+      0.178
+    ],
+    "FACIAL_R_EyelidUpperFurrow2": [
+      0.203,
+      0.419,
+      1.079
+    ],
+    "FACIAL_R_12IPV_ForeheadMid18": [
+      -1.246,
+      -1.227,
+      6.244
+    ],
+    "FACIAL_R_12IPV_ForeheadIn12": [
+      0.872,
+      -2.733,
+      5.392
+    ],
+    "FACIAL_R_12IPV_ForeheadMid17": [
+      -0.676,
+      -0.128,
+      1.467
+    ],
+    "FACIAL_R_EyesackUpper1": [
+      -1.532,
+      -0.816,
+      1.907
+    ],
+    "FACIAL_R_EyelidUpperFurrow1": [
+      -0.202,
+      0.601,
+      1.067
+    ],
+    "FACIAL_R_EyelidUpperB2": [
+      0.112,
+      -0.42,
+      0.49
+    ],
+    "FACIAL_R_EyelidUpperB3": [
+      0.856,
+      -1.237,
+      1.158
+    ],
+    "FACIAL_R_EyelidUpperA3": [
+      0.162,
+      -2.594,
+      1.531
+    ],
+    "FACIAL_R_EyelidUpperA2": [
+      0.004,
+      -1.805,
+      1.238
+    ],
+    "FACIAL_R_EyelidUpperB1": [
+      -1.781,
+      -0.683,
+      2.043
+    ],
+    "FACIAL_R_EyelidUpperA1": [
+      -2.142,
+      -2.156,
+      2.803
+    ],
+    "FACIAL_R_EyeCornerInner1": [
+      0.627,
+      0.029,
+      -0.016
+    ],
+    "FACIAL_R_12IPV_EyesackU0": [
+      2.622,
+      0.43,
+      -1.441
+    ],
+    "FACIAL_R_12IPV_ForeheadMid16": [
+      -1.896,
+      0.417,
+      1.104
+    ],
+    "FACIAL_R_12IPV_ForeheadIn14": [
+      -0.693,
+      -0.363,
+      0.229
+    ],
+    "FACIAL_R_12IPV_ForeheadIn8": [
+      0.887,
+      -1.458,
+      1.686
+    ],
+    "FACIAL_R_12IPV_ForeheadIn11": [
+      1.131,
+      -1.022,
+      0.091
+    ],
+    "FACIAL_R_12IPV_ForeheadIn10": [
+      -0.965,
+      -0.331,
+      0.685
+    ],
+    "FACIAL_R_12IPV_ForeheadIn13": [
+      2.863,
+      -1.119,
+      -0.411
+    ],
+    "FACIAL_R_NoseBridge": [
+      0.921,
+      0.404,
+      -0.026
+    ],
+    "FACIAL_R_12IPV_ForeheadIn7": [
+      1.189,
+      -0.751,
+      -0.721
+    ],
+    "FACIAL_R_12IPV_ForeheadIn6": [
+      0.929,
+      -0.724,
+      0.367
+    ],
+    "FACIAL_R_12IPV_ForeheadMid15": [
+      -0.591,
+      -1.674,
+      -4.319
+    ],
+    "FACIAL_R_HairA1": [
+      -3.367,
+      2.47,
+      3.2
+    ],
+    "FACIAL_R_HairA3": [
+      -2.556,
+      6.113,
+      4.817
+    ],
+    "FACIAL_R_12IPV_ForeheadIn9": [
+      -0.366,
+      -1.395,
+      -3.04
+    ],
+    "FACIAL_R_12IPV_ForeheadSkin6": [
+      1.272,
+      -0.463,
+      1.161
+    ],
+    "FACIAL_R_12IPV_ForeheadSkin5": [
+      -0.188,
+      0.569,
+      2.495
+    ],
+    "FACIAL_R_12IPV_Hair1": [
+      3.002,
+      -1.204,
+      1.779
+    ],
+    "FACIAL_R_HairA4": [
+      0.06,
+      7.05,
+      5.522
+    ],
+    "FACIAL_R_12IPV_ForeheadSkin3": [
+      3.586,
+      -0.218,
+      2.795
+    ],
+    "FACIAL_R_12IPV_ForeheadSkin4": [
+      3.302,
+      -0.725,
+      0.753
+    ],
+    "FACIAL_R_12IPV_ForeheadIn5": [
+      1.885,
+      -2.074,
+      -3.995
+    ],
+    "FACIAL_C_Hair2": [
+      0.022,
+      -1.911,
+      2.541
+    ],
+    "FACIAL_C_Hair3": [
+      0.001,
+      -3.176,
+      2.354
+    ],
+    "FACIAL_L_12IPV_MouthInteriorLower1": [
+      -3.084,
+      9.285,
+      -6.755
+    ],
+    "FACIAL_R_12IPV_MouthInteriorLower1": [
+      2.934,
+      9.077,
+      -6.852
+    ],
+    "FACIAL_L_12IPV_LipLower3": [
+      -1.21,
+      -1.206,
+      1.456
+    ],
+    "FACIAL_R_12IPV_LipLower3": [
+      1.146,
+      -1.265,
+      1.388
+    ],
+    "FACIAL_L_12IPV_LipLower4": [
+      -2.288,
+      -0.475,
+      0.644
+    ],
+    "FACIAL_R_12IPV_LipLower4": [
+      2.194,
+      -0.551,
+      0.615
+    ],
+    "FACIAL_L_12IPV_LipLower5": [
+      -2.581,
+      -1.572,
+      2.07
+    ],
+    "FACIAL_R_12IPV_LipLower5": [
+      2.493,
+      -1.646,
+      2.052
+    ],
+    "FACIAL_R_12IPV_LipLower10": [
+      0.602,
+      -0.942,
+      1.472
+    ],
+    "FACIAL_R_12IPV_LipLower12": [
+      2.103,
+      -0.52,
+      0.268
+    ],
+    "FACIAL_R_12IPV_LipLower13": [
+      2.395,
+      -1.464,
+      1.131
+    ],
+    "FACIAL_R_LipCorner": [
+      -4.484,
+      -0.091,
+      0.281
+    ],
+    "FACIAL_C_Jaw": [
+      0.563,
+      41.503,
+      44.348
+    ],
+    "FACIAL_R_12IPV_LipLower22": [
+      0.603,
+      -1.932,
+      2.267
+    ],
+    "FACIAL_R_12IPV_LipLower21": [
+      0.155,
+      -0.055,
+      0.325
+    ],
+    "FACIAL_R_12IPV_LipLower11": [
+      3.107,
+      -3.978,
+      1.525
+    ],
+    "FACIAL_R_12IPV_LipLower14": [
+      3.945,
+      -3.183,
+      0.646
+    ],
+    "FACIAL_R_12IPV_LipLower15": [
+      4.807,
+      -5.017,
+      1.264
+    ],
+    "FACIAL_R_12IPV_LipLower19": [
+      -0.603,
+      -0.48,
+      0.689
+    ],
+    "FACIAL_R_LipCorner3": [
+      -0.251,
+      3.93,
+      -3.927
+    ],
+    "FACIAL_R_12IPV_LipLower20": [
+      0.719,
+      -3.244,
+      0.621
+    ],
+    "FACIAL_R_12IPV_LipLower23": [
+      2.203,
+      -2.334,
+      -0.186
+    ],
+    "FACIAL_R_12IPV_LipLower24": [
+      2.862,
+      -4.303,
+      -0.1
+    ],
+    "FACIAL_R_12IPV_MouthInteriorLower2": [
+      -3.411,
+      7.344,
+      -7.792
+    ],
+    "FACIAL_R_LipCorner2": [
+      -2.016,
+      5.289,
+      2.49
+    ],
+    "FACIAL_R_12IPV_MouthInteriorUpper2": [
+      -5.744,
+      8.582,
+      9.562
+    ],
+    "FACIAL_R_12IPV_LipUpper23": [
+      1.663,
+      -2.437,
+      1.264
+    ],
+    "FACIAL_R_12IPV_LipUpper24": [
+      1.375,
+      -4.407,
+      3.445
+    ],
+    "FACIAL_R_12IPV_MouthInteriorUpper1": [
+      1.6,
+      0.244,
+      7.646
+    ],
+    "FACIAL_R_12IPV_LipUpper14": [
+      3.675,
+      -2.749,
+      0.505
+    ],
+    "FACIAL_R_12IPV_LipUpper15": [
+      4.186,
+      -4.067,
+      2.038
+    ],
+    "FACIAL_R_12IPV_LipUpper20": [
+      1.151,
+      -2.216,
+      -0.346
+    ],
+    "FACIAL_R_12IPV_LipUpper11": [
+      2.133,
+      -2.41,
+      -0.28
+    ],
+    "FACIAL_R_12IPV_LipUpper21": [
+      0.49,
+      -0.076,
+      0.349
+    ],
+    "FACIAL_R_12IPV_LipUpper22": [
+      0.486,
+      -1.364,
+      1.307
+    ],
+    "FACIAL_R_12IPV_LipUpper19": [
+      -0.087,
+      0.574,
+      -0.773
+    ],
+    "FACIAL_R_12IPV_LipUpper5": [
+      2.587,
+      -1.721,
+      1.287
+    ],
+    "FACIAL_R_12IPV_LipUpper4": [
+      2.069,
+      -0.283,
+      0.002
+    ],
+    "FACIAL_R_12IPV_LipUpper12": [
+      1.576,
+      -0.207,
+      0.345
+    ],
+    "FACIAL_R_12IPV_LipUpper13": [
+      1.634,
+      -1.418,
+      1.118
+    ],
+    "FACIAL_R_12IPV_LipUpper3": [
+      1.26,
+      -0.868,
+      -1.175
+    ],
+    "FACIAL_R_12IPV_LipUpper10": [
+      0.941,
+      -0.56,
+      -0.928
+    ],
+    "FACIAL_L_12IPV_MouthInteriorUpper1": [
+      -1.921,
+      0.393,
+      7.777
+    ],
+    "FACIAL_L_12IPV_LipUpper4": [
+      -2.209,
+      -0.206,
+      0.016
+    ],
+    "FACIAL_L_12IPV_LipUpper5": [
+      -2.821,
+      -1.689,
+      1.258
+    ],
+    "FACIAL_L_12IPV_LipUpper3": [
+      -1.336,
+      -0.762,
+      -1.079
+    ],
+    "FACIAL_R_EyelidLowerA1": [
+      -1.456,
+      -0.941,
+      -0.203
+    ],
+    "FACIAL_R_EyelidLowerA2": [
+      0.079,
+      0.047,
+      -0.061
+    ],
+    "FACIAL_R_EyelidLowerA3": [
+      1.227,
+      -1.06,
+      -0.154
+    ],
+    "FACIAL_R_EyeCornerInner2": [
+      -0.377,
+      -0.479,
+      0.137
+    ],
+    "FACIAL_R_EyeCornerOuter2": [
+      1.795,
+      -0.593,
+      2.061
+    ],
+    "FACIAL_L_12IPV_LipLower10": [
+      -0.646,
+      -0.885,
+      1.509
+    ],
+    "FACIAL_L_12IPV_LipLower12": [
+      -2.191,
+      -0.414,
+      0.316
+    ],
+    "FACIAL_L_12IPV_LipLower13": [
+      -2.517,
+      -1.361,
+      1.165
+    ],
+    "FACIAL_L_LipCorner": [
+      4.538,
+      -1.331,
+      -0.058
+    ],
+    "FACIAL_L_12IPV_LipLower22": [
+      -0.644,
+      -1.915,
+      2.307
+    ],
+    "FACIAL_L_12IPV_LipLower21": [
+      -0.174,
+      -0.038,
+      0.363
+    ],
+    "FACIAL_L_12IPV_LipLower11": [
+      -3.137,
+      -3.875,
+      1.552
+    ],
+    "FACIAL_L_12IPV_LipLower14": [
+      -4.148,
+      -2.964,
+      0.787
+    ],
+    "FACIAL_L_12IPV_LipLower15": [
+      -5.165,
+      -4.744,
+      1.458
+    ],
+    "FACIAL_L_12IPV_MouthInteriorLower2": [
+      3.403,
+      7.501,
+      -7.721
+    ],
+    "FACIAL_L_12IPV_MouthInteriorUpper2": [
+      5.6,
+      8.69,
+      9.829
+    ],
+    "FACIAL_L_12IPV_LipUpper13": [
+      -1.81,
+      -1.411,
+      1.125
+    ],
+    "FACIAL_L_12IPV_LipUpper12": [
+      -1.709,
+      -0.166,
+      0.387
+    ],
+    "FACIAL_L_12IPV_LipUpper10": [
+      -1.076,
+      -0.506,
+      -0.896
+    ],
+    "FACIAL_L_12IPV_LipUpper15": [
+      -4.521,
+      -3.874,
+      2.11
+    ],
+    "FACIAL_L_12IPV_LipUpper22": [
+      -0.611,
+      -1.309,
+      1.368
+    ],
+    "FACIAL_L_12IPV_LipUpper24": [
+      -1.548,
+      -4.324,
+      3.614
+    ],
+    "FACIAL_L_12IPV_LipLower24": [
+      -2.869,
+      -4.278,
+      -0.052
+    ],
+    "FACIAL_L_LipCorner3": [
+      0.365,
+      3.94,
+      -3.879
+    ],
+    "FACIAL_L_LipCorner2": [
+      2.01,
+      5.385,
+      2.686
+    ],
+    "FACIAL_L_12IPV_LipUpper23": [
+      -1.751,
+      -2.343,
+      1.419
+    ],
+    "FACIAL_L_12IPV_LipLower23": [
+      -2.242,
+      -2.262,
+      -0.09
+    ],
+    "FACIAL_L_12IPV_LipLower20": [
+      -0.781,
+      -3.272,
+      0.633
+    ],
+    "FACIAL_L_12IPV_LipLower19": [
+      0.556,
+      -0.491,
+      0.71
+    ],
+    "FACIAL_L_EyelidLowerA1": [
+      1.44,
+      -0.951,
+      -0.368
+    ],
+    "FACIAL_L_EyelidLowerA2": [
+      -0.03,
+      0.107,
+      -0.004
+    ],
+    "FACIAL_L_EyelidLowerA3": [
+      -1.304,
+      -0.948,
+      -0.251
+    ],
+    "FACIAL_L_EyeCornerInner2": [
+      0.357,
+      -0.439,
+      0.001
+    ],
+    "FACIAL_L_EyeCornerOuter2": [
+      -2.433,
+      0.017,
+      1.335
+    ],
+    "FACIAL_L_EyelidUpperA1": [
+      2.155,
+      -2.36,
+      2.615
+    ],
+    "FACIAL_L_EyeCornerInner1": [
+      -0.688,
+      0.091,
+      0.032
+    ],
+    "FACIAL_L_EyelidUpperA2": [
+      0.057,
+      -1.755,
+      1.226
+    ],
+    "FACIAL_L_EyelidUpperA3": [
+      -0.211,
+      -2.281,
+      1.283
+    ],
+    "FACIAL_L_EyeCornerOuter1": [
+      -4.226,
+      -2.493,
+      -0.933
+    ],
+    "FACIAL_R_JawRecess": [
+      -1.962,
+      -0.012,
+      11.842
+    ],
+    "FACIAL_R_Masseter": [
+      -2.814,
+      2.25,
+      6.92
+    ],
+    "FACIAL_R_CheekOuter3": [
+      -1.693,
+      -3.274,
+      -3.817
+    ],
+    "FACIAL_R_12IPV_CheekOuter2": [
+      -3.504,
+      1.877,
+      -3.77
+    ],
+    "FACIAL_R_CheekOuter2": [
+      -1.553,
+      -2.537,
+      -4.699
+    ],
+    "FACIAL_R_CheekOuter1": [
+      0.96,
+      -3.674,
+      -4.673
+    ],
+    "FACIAL_R_12IPV_CheekL3": [
+      1.674,
+      -4.193,
+      -5.604
+    ],
+    "FACIAL_R_12IPV_EyeCornerO2": [
+      0.606,
+      0.038,
+      0.909
+    ],
+    "FACIAL_R_12IPV_EyesackL8": [
+      -3.307,
+      1.355,
+      -1.499
+    ],
+    "FACIAL_R_12IPV_EyesackL7": [
+      -2.005,
+      1.742,
+      0.251
+    ],
+    "FACIAL_R_12IPV_EyesackL6": [
+      -1.496,
+      -0.087,
+      -0.984
+    ],
+    "FACIAL_R_CheekInner3": [
+      1.494,
+      -0.744,
+      1.578
+    ],
+    "FACIAL_R_12IPV_CheekL1": [
+      -5.783,
+      5.396,
+      -1.764
+    ],
+    "FACIAL_R_12IPV_EyesackL5": [
+      1.0,
+      -0.61,
+      -0.261
+    ],
+    "FACIAL_R_12IPV_NasolabialB14": [
+      0.855,
+      -1.511,
+      -2.121
+    ],
+    "FACIAL_R_12IPV_NasolabialB15": [
+      0.924,
+      -1.41,
+      -1.714
+    ],
+    "FACIAL_R_EyelidLowerB3": [
+      1.108,
+      -0.995,
+      0.713
+    ],
+    "FACIAL_R_EyelidLowerB2": [
+      0.513,
+      -0.37,
+      1.551
+    ],
+    "FACIAL_R_12IPV_EyesackL3": [
+      -0.215,
+      -0.052,
+      0.557
+    ],
+    "FACIAL_R_12IPV_EyesackL4": [
+      -0.66,
+      -0.165,
+      -0.509
+    ],
+    "FACIAL_R_CheekInner4": [
+      0.967,
+      -0.725,
+      -1.403
+    ],
+    "FACIAL_R_12IPV_NasolabialB1": [
+      -1.319,
+      0.182,
+      -4.001
+    ],
+    "FACIAL_R_12IPV_EyesackL2": [
+      0.085,
+      0.013,
+      -0.594
+    ],
+    "FACIAL_R_CheekInner1": [
+      -5.045,
+      2.584,
+      -1.48
+    ],
+    "FACIAL_R_CheekInner2": [
+      -3.196,
+      2.661,
+      -0.874
+    ],
+    "FACIAL_R_12IPV_Nostril3": [
+      1.058,
+      -0.127,
+      -0.435
+    ],
+    "FACIAL_R_12IPV_NasolabialB4": [
+      2.42,
+      -3.247,
+      -0.555
+    ],
+    "FACIAL_R_12IPV_NasolabialB13": [
+      -2.685,
+      0.124,
+      -2.755
+    ],
+    "FACIAL_R_12IPV_NasolabialF4": [
+      1.431,
+      -0.53,
+      0.192
+    ],
+    "FACIAL_R_12IPV_NasolabialF7": [
+      1.56,
+      -1.226,
+      1.781
+    ],
+    "FACIAL_R_12IPV_NasolabialF1": [
+      0.169,
+      -0.099,
+      -1.096
+    ],
+    "FACIAL_R_12IPV_Nostril13": [
+      -0.183,
+      0.633,
+      0.244
+    ],
+    "FACIAL_R_12IPV_NasolabialB2": [
+      -1.951,
+      0.663,
+      -3.341
+    ],
+    "FACIAL_R_12IPV_NasolabialB5": [
+      -0.128,
+      -0.059,
+      -0.422
+    ],
+    "FACIAL_R_12IPV_NasolabialF8": [
+      1.072,
+      -0.66,
+      1.874
+    ],
+    "FACIAL_R_12IPV_NasolabialF5": [
+      0.697,
+      -0.107,
+      0.734
+    ],
+    "FACIAL_R_12IPV_LipUpper16": [
+      1.769,
+      -1.861,
+      0.127
+    ],
+    "FACIAL_R_12IPV_NasolabialF2": [
+      0.238,
+      0.135,
+      -0.079
+    ],
+    "FACIAL_R_12IPV_Nostril8": [
+      -0.432,
+      1.344,
+      -0.465
+    ],
+    "FACIAL_R_12IPV_NasolabialF3": [
+      -1.33,
+      1.138,
+      1.303
+    ],
+    "FACIAL_R_12IPV_LipUpperOuterSkin1": [
+      -0.903,
+      -0.079,
+      -0.361
+    ],
+    "FACIAL_R_12IPV_NasolabialF6": [
+      -1.006,
+      0.964,
+      2.398
+    ],
+    "FACIAL_R_12IPV_NasolabialB3": [
+      -1.953,
+      0.526,
+      -0.726
+    ],
+    "FACIAL_R_12IPV_Nostril14": [
+      0.823,
+      -0.294,
+      1.18
+    ],
+    "FACIAL_R_12IPV_LipUpperSkin": [
+      1.728,
+      -1.046,
+      0.97
+    ],
+    "FACIAL_R_12IPV_Nostril11": [
+      -1.41,
+      1.869,
+      0.205
+    ],
+    "FACIAL_C_Nose": [
+      0.167,
+      9.088,
+      25.992
+    ],
+    "FACIAL_R_12IPV_Nostril2": [
+      0.486,
+      -0.445,
+      -1.159
+    ],
+    "FACIAL_R_12IPV_Nostril5": [
+      0.302,
+      0.494,
+      0.594
+    ],
+    "FACIAL_R_12IPV_NoseUpper6": [
+      0.636,
+      -0.572,
+      -0.049
+    ],
+    "FACIAL_R_12IPV_NoseUpper5": [
+      1.889,
+      -1.308,
+      -1.088
+    ],
+    "FACIAL_R_12IPV_Nostril1": [
+      -0.125,
+      -1.276,
+      -2.089
+    ],
+    "FACIAL_R_12IPV_NoseTip1": [
+      0.547,
+      -2.2,
+      -0.211
+    ],
+    "FACIAL_R_12IPV_Nostril4": [
+      -0.459,
+      0.263,
+      -0.029
+    ],
+    "FACIAL_R_12IPV_NoseUpper2": [
+      2.04,
+      -1.713,
+      1.425
+    ],
+    "FACIAL_R_12IPV_NoseUpper4": [
+      -1.965,
+      1.272,
+      -1.117
+    ],
+    "FACIAL_R_12IPV_NoseTip2": [
+      0.033,
+      -1.08,
+      0.981
+    ],
+    "FACIAL_R_12IPV_Nostril6": [
+      -0.343,
+      -0.217,
+      0.674
+    ],
+    "FACIAL_R_12IPV_Nostril7": [
+      -1.446,
+      0.008,
+      -2.173
+    ],
+    "FACIAL_C_12IPV_NoseTip3": [
+      -0.202,
+      -5.752,
+      1.82
+    ],
+    "FACIAL_R_12IPV_NoseTip3": [
+      -1.133,
+      -2.08,
+      1.024
+    ],
+    "FACIAL_C_12IPV_NoseTip2": [
+      -0.009,
+      -1.058,
+      0.82
+    ],
+    "FACIAL_C_12IPV_NoseTip1": [
+      -0.059,
+      -1.809,
+      -1.247
+    ],
+    "FACIAL_C_12IPV_NoseL1": [
+      -0.06,
+      -0.954,
+      -1.117
+    ],
+    "FACIAL_R_12IPV_Nostril9": [
+      0.057,
+      -0.514,
+      -0.119
+    ],
+    "FACIAL_C_12IPV_NoseUpper2": [
+      0.024,
+      -0.186,
+      0.605
+    ],
+    "FACIAL_R_12IPV_Nostril10": [
+      -0.43,
+      -1.1,
+      -0.225
+    ],
+    "FACIAL_R_NostrilThickness1": [
+      0.253,
+      -0.985,
+      -0.968
+    ],
+    "FACIAL_R_Nostril": [
+      -5.185,
+      0.712,
+      4.113
+    ],
+    "FACIAL_C_NoseLower": [
+      0.408,
+      4.232,
+      -8.847
+    ],
+    "FACIAL_R_NostrilThickness2": [
+      -0.659,
+      -1.163,
+      -0.638
+    ],
+    "FACIAL_R_12IPV_Nostril12": [
+      -0.023,
+      0.138,
+      -0.654
+    ],
+    "FACIAL_R_NostrilThickness3": [
+      -0.546,
+      1.177,
+      -0.605
+    ],
+    "FACIAL_L_12IPV_NoseUpper2": [
+      -2.058,
+      -1.501,
+      1.008
+    ],
+    "FACIAL_L_12IPV_NoseUpper4": [
+      2.037,
+      0.787,
+      -0.708
+    ],
+    "FACIAL_R_12IPV_NoseUpper1": [
+      2.466,
+      -1.361,
+      1.839
+    ],
+    "FACIAL_R_12IPV_NoseUpper3": [
+      -1.348,
+      1.566,
+      -0.5
+    ],
+    "FACIAL_C_12IPV_NoseUpper1": [
+      0.008,
+      0.149,
+      0.489
+    ],
+    "FACIAL_L_12IPV_NoseTip1": [
+      -0.755,
+      -1.839,
+      -0.341
+    ],
+    "FACIAL_L_12IPV_Nostril1": [
+      0.025,
+      -1.024,
+      -1.917
+    ],
+    "FACIAL_L_12IPV_Nostril4": [
+      0.46,
+      0.361,
+      0.176
+    ],
+    "FACIAL_L_CheekInner1": [
+      5.149,
+      1.701,
+      -0.691
+    ],
+    "FACIAL_L_12IPV_NoseTip2": [
+      -0.172,
+      -0.897,
+      1.031
+    ],
+    "FACIAL_L_CheekInner2": [
+      3.521,
+      1.448,
+      -0.521
+    ],
+    "FACIAL_L_12IPV_Nostril6": [
+      0.265,
+      0.006,
+      0.944
+    ],
+    "FACIAL_L_12IPV_NoseTip3": [
+      0.875,
+      -1.916,
+      1.516
+    ],
+    "FACIAL_L_12IPV_Nostril9": [
+      -0.163,
+      -0.187,
+      0.182
+    ],
+    "FACIAL_L_Nostril": [
+      6.274,
+      -0.326,
+      3.059
+    ],
+    "FACIAL_C_12IPV_NoseL2": [
+      0.168,
+      -0.829,
+      -0.397
+    ],
+    "FACIAL_L_NostrilThickness3": [
+      0.786,
+      1.207,
+      -0.639
+    ],
+    "FACIAL_L_NostrilThickness1": [
+      -0.322,
+      -1.109,
+      -1.065
+    ],
+    "FACIAL_L_12IPV_Nostril7": [
+      1.348,
+      0.59,
+      -1.881
+    ],
+    "FACIAL_L_12IPV_Nostril10": [
+      0.271,
+      -0.656,
+      0.25
+    ],
+    "FACIAL_L_NostrilThickness2": [
+      0.479,
+      -0.842,
+      -0.084
+    ],
+    "FACIAL_L_12IPV_Nostril12": [
+      0.127,
+      0.109,
+      -0.712
+    ],
+    "FACIAL_C_12IPV_LipUpperSkin1": [
+      0.371,
+      -0.826,
+      -2.456
+    ],
+    "FACIAL_L_12IPV_LipUpper1": [
+      -1.181,
+      -0.524,
+      -0.193
+    ],
+    "FACIAL_L_12IPV_Nostril5": [
+      -0.182,
+      0.173,
+      0.599
+    ],
+    "FACIAL_L_12IPV_NoseUpper6": [
+      -0.606,
+      -0.771,
+      0.052
+    ],
+    "FACIAL_L_12IPV_Nostril2": [
+      -0.448,
+      -0.373,
+      -1.057
+    ],
+    "FACIAL_L_12IPV_Nostril8": [
+      0.412,
+      1.19,
+      -0.613
+    ],
+    "FACIAL_L_12IPV_NoseUpper1": [
+      -2.406,
+      -1.082,
+      1.563
+    ],
+    "FACIAL_L_12IPV_NoseUpper3": [
+      1.347,
+      1.435,
+      -0.359
+    ],
+    "FACIAL_L_12IPV_NoseUpper5": [
+      -1.704,
+      -1.631,
+      -0.755
+    ],
+    "FACIAL_L_CheekInner3": [
+      -1.518,
+      -1.1,
+      2.004
+    ],
+    "FACIAL_L_CheekInner4": [
+      -0.873,
+      -0.955,
+      -1.375
+    ],
+    "FACIAL_L_12IPV_Nostril3": [
+      -0.993,
+      -0.102,
+      -0.332
+    ],
+    "FACIAL_L_12IPV_NasolabialF3": [
+      1.182,
+      1.033,
+      1.412
+    ],
+    "FACIAL_L_12IPV_NasolabialF2": [
+      -0.295,
+      0.226,
+      -0.092
+    ],
+    "FACIAL_L_12IPV_Nostril13": [
+      0.106,
+      0.796,
+      0.278
+    ],
+    "FACIAL_L_12IPV_Nostril11": [
+      1.394,
+      1.55,
+      0.088
+    ],
+    "FACIAL_L_12IPV_LipUpperSkin": [
+      -1.406,
+      -0.941,
+      1.024
+    ],
+    "FACIAL_L_12IPV_Nostril14": [
+      -0.77,
+      -0.1,
+      1.361
+    ],
+    "FACIAL_L_12IPV_NasolabialB13": [
+      2.698,
+      0.395,
+      -3.156
+    ],
+    "FACIAL_L_12IPV_NasolabialB2": [
+      1.833,
+      0.678,
+      -3.868
+    ],
+    "FACIAL_L_12IPV_NasolabialB3": [
+      1.769,
+      0.498,
+      -0.964
+    ],
+    "FACIAL_L_12IPV_NasolabialF1": [
+      -0.219,
+      0.051,
+      -1.225
+    ],
+    "FACIAL_L_12IPV_LipUpperOuterSkin1": [
+      0.932,
+      -0.121,
+      -0.556
+    ],
+    "FACIAL_L_12IPV_LipUpper8": [
+      0.056,
+      -0.646,
+      0.887
+    ],
+    "FACIAL_L_12IPV_LipUpper6": [
+      -1.166,
+      -0.886,
+      0.041
+    ],
+    "FACIAL_L_12IPV_LipUpper16": [
+      -1.583,
+      -2.013,
+      -0.02
+    ],
+    "FACIAL_L_12IPV_NasolabialF6": [
+      0.917,
+      1.067,
+      2.672
+    ],
+    "FACIAL_L_12IPV_NasolabialF5": [
+      -0.665,
+      -0.033,
+      0.832
+    ],
+    "FACIAL_L_12IPV_NasolabialB1": [
+      1.187,
+      0.48,
+      -4.424
+    ],
+    "FACIAL_L_12IPV_NasolabialB14": [
+      -0.879,
+      -1.385,
+      -2.305
+    ],
+    "FACIAL_L_CheekOuter2": [
+      1.602,
+      -2.617,
+      -4.641
+    ],
+    "FACIAL_L_CheekOuter1": [
+      -0.893,
+      -3.907,
+      -4.392
+    ],
+    "FACIAL_L_12IPV_EyesackL2": [
+      -0.036,
+      -0.169,
+      -0.373
+    ],
+    "FACIAL_L_12IPV_EyesackL4": [
+      0.662,
+      -0.208,
+      -0.349
+    ],
+    "FACIAL_L_12IPV_EyesackL6": [
+      1.629,
+      -0.271,
+      -0.766
+    ],
+    "FACIAL_L_12IPV_NasolabialF4": [
+      -1.421,
+      -0.409,
+      0.23
+    ],
+    "FACIAL_L_12IPV_CheekL1": [
+      5.764,
+      5.484,
+      -1.74
+    ],
+    "FACIAL_L_12IPV_NasolabialF7": [
+      -1.41,
+      -1.146,
+      1.925
+    ],
+    "FACIAL_L_12IPV_NasolabialF8": [
+      -0.911,
+      -0.589,
+      2.013
+    ],
+    "FACIAL_L_12IPV_NasolabialB15": [
+      -1.028,
+      -1.237,
+      -1.877
+    ],
+    "FACIAL_L_12IPV_CheekL3": [
+      -1.792,
+      -4.106,
+      -5.715
+    ],
+    "FACIAL_L_12IPV_EyesackL1": [
+      -0.011,
+      -0.219,
+      -0.697
+    ],
+    "FACIAL_L_EyelidLowerB1": [
+      -0.191,
+      0.173,
+      0.947
+    ],
+    "FACIAL_L_EyelidLowerB2": [
+      -0.709,
+      -0.088,
+      1.104
+    ],
+    "FACIAL_L_12IPV_EyesackL3": [
+      0.13,
+      0.053,
+      0.398
+    ],
+    "FACIAL_L_12IPV_EyesackL5": [
+      -1.079,
+      -0.51,
+      -0.315
+    ],
+    "FACIAL_L_EyelidLowerB3": [
+      -1.391,
+      -0.712,
+      0.347
+    ],
+    "FACIAL_L_12IPV_EyesackL8": [
+      3.801,
+      0.786,
+      -0.902
+    ],
+    "FACIAL_L_12IPV_EyesackL7": [
+      2.414,
+      1.362,
+      0.677
+    ],
+    "FACIAL_L_CheekOuter3": [
+      2.323,
+      -4.303,
+      -2.785
+    ],
+    "FACIAL_L_12IPV_NasolabialB4": [
+      -2.706,
+      -3.093,
+      -0.814
+    ],
+    "FACIAL_L_Masseter": [
+      2.785,
+      2.298,
+      6.898
+    ],
+    "FACIAL_L_12IPV_NasolabialB5": [
+      -0.039,
+      -0.048,
+      -0.554
+    ],
+    "FACIAL_L_12IPV_NasolabialB7": [
+      -0.82,
+      -2.77,
+      2.324
+    ],
+    "FACIAL_L_12IPV_CheekL2": [
+      5.448,
+      3.037,
+      2.843
+    ],
+    "FACIAL_L_12IPV_CheekL4": [
+      -1.771,
+      -4.088,
+      -6.505
+    ],
+    "FACIAL_L_12IPV_Jawline3": [
+      2.619,
+      2.676,
+      -0.352
+    ],
+    "FACIAL_L_12IPV_ChinS2": [
+      3.106,
+      1.502,
+      1.668
+    ],
+    "FACIAL_L_12IPV_NasolabialB8": [
+      0.203,
+      -0.35,
+      0.844
+    ],
+    "FACIAL_L_12IPV_ChinS1": [
+      1.152,
+      0.829,
+      -0.193
+    ],
+    "FACIAL_L_LipCorner1": [
+      2.147,
+      0.277,
+      0.715
+    ],
+    "FACIAL_L_12IPV_NasolabialF9": [
+      0.417,
+      0.216,
+      3.24
+    ],
+    "FACIAL_L_12IPV_NasolabialB6": [
+      1.563,
+      0.519,
+      -0.149
+    ],
+    "FACIAL_L_12IPV_LipUpperOuterSkin2": [
+      -0.196,
+      -0.643,
+      1.664
+    ],
+    "FACIAL_C_12IPV_LipUpperSkin2": [
+      0.304,
+      -0.618,
+      -1.185
+    ],
+    "FACIAL_L_12IPV_LipUpper2": [
+      -1.204,
+      -0.694,
+      -1.163
+    ],
+    "FACIAL_L_12IPV_LipUpper7": [
+      -1.329,
+      -0.799,
+      -0.844
+    ],
+    "FACIAL_L_12IPV_LipUpper9": [
+      -1.635,
+      -1.306,
+      -0.476
+    ],
+    "FACIAL_L_12IPV_LipUpper17": [
+      -0.512,
+      0.455,
+      -1.722
+    ],
+    "FACIAL_L_12IPV_LipUpper11": [
+      -2.194,
+      -2.392,
+      -0.302
+    ],
+    "FACIAL_L_12IPV_LipUpper19": [
+      0.033,
+      0.583,
+      -0.702
+    ],
+    "FACIAL_L_12IPV_LipUpper18": [
+      -1.401,
+      -0.158,
+      -0.503
+    ],
+    "FACIAL_L_12IPV_LipUpper20": [
+      -1.237,
+      -2.182,
+      -0.269
+    ],
+    "FACIAL_L_12IPV_LipCorner2": [
+      1.662,
+      -0.195,
+      0.589
+    ],
+    "FACIAL_L_12IPV_LipCorner1": [
+      1.976,
+      -0.652,
+      -0.536
+    ],
+    "FACIAL_L_12IPV_LipCorner3": [
+      1.116,
+      0.506,
+      -1.251
+    ],
+    "FACIAL_L_12IPV_LipUpper14": [
+      -3.87,
+      -2.614,
+      0.598
+    ],
+    "FACIAL_L_12IPV_LipUpper21": [
+      -0.541,
+      -0.024,
+      0.413
+    ],
+    "FACIAL_R_12IPV_LipUpper2": [
+      1.387,
+      -0.73,
+      -1.203
+    ],
+    "FACIAL_L_12IPV_LipLower18": [
+      -0.955,
+      -0.618,
+      0.682
+    ],
+    "FACIAL_L_12IPV_NasolabialB9": [
+      1.509,
+      0.663,
+      0.137
+    ],
+    "FACIAL_L_12IPV_LipLower16": [
+      -0.954,
+      -1.198,
+      0.172
+    ],
+    "FACIAL_L_12IPV_LipLowerOuterSkin1": [
+      -1.412,
+      -1.224,
+      -1.154
+    ],
+    "FACIAL_L_12IPV_LipLower9": [
+      -2.269,
+      -2.642,
+      -0.198
+    ],
+    "FACIAL_L_12IPV_LipLower8": [
+      -1.351,
+      -0.374,
+      -2.725
+    ],
+    "FACIAL_L_12IPV_NasolabialB12": [
+      2.335,
+      1.557,
+      0.331
+    ],
+    "FACIAL_L_12IPV_LipLower17": [
+      0.139,
+      0.143,
+      1.914
+    ],
+    "FACIAL_L_12IPV_ChinS3": [
+      0.19,
+      -0.192,
+      -0.237
+    ],
+    "FACIAL_L_12IPV_LipLowerOuterSkin3": [
+      -2.677,
+      -1.514,
+      -0.975
+    ],
+    "FACIAL_L_12IPV_EyeCornerO2": [
+      -0.591,
+      0.091,
+      0.883
+    ],
+    "FACIAL_L_12IPV_EyeCornerO1": [
+      -1.253,
+      -0.178,
+      -0.066
+    ],
+    "FACIAL_L_12IPV_CheekOuter2": [
+      4.004,
+      1.258,
+      -3.067
+    ],
+    "FACIAL_L_NoseBridge": [
+      -0.831,
+      0.348,
+      0.034
+    ],
+    "FACIAL_R_12IPV_EyesackL1": [
+      0.078,
+      -0.115,
+      -0.873
+    ],
+    "FACIAL_R_EyelidLowerB1": [
+      0.037,
+      -0.066,
+      1.382
+    ],
+    "FACIAL_R_12IPV_NoseBridge2": [
+      1.32,
+      -0.695,
+      -0.151
+    ],
+    "FACIAL_L_12IPV_NasolabialB10": [
+      1.385,
+      -3.131,
+      4.809
+    ],
+    "FACIAL_L_12IPV_NasolabialB11": [
+      2.195,
+      0.92,
+      2.641
+    ],
+    "FACIAL_L_12IPV_Jawline5": [
+      0.207,
+      -0.136,
+      -3.117
+    ],
+    "FACIAL_L_Sideburn5": [
+      0.849,
+      -0.443,
+      4.559
+    ],
+    "FACIAL_L_12IPV_Jawline6": [
+      3.194,
+      -3.431,
+      2.78
+    ],
+    "FACIAL_L_JawBulge": [
+      0.481,
+      -4.458,
+      -2.56
+    ],
+    "FACIAL_L_12IPV_UnderChin5": [
+      4.266,
+      2.031,
+      1.071
+    ],
+    "FACIAL_L_12IPV_Jawline4": [
+      7.072,
+      -3.124,
+      5.845
+    ],
+    "FACIAL_L_12IPV_ChinS4": [
+      2.65,
+      -1.367,
+      -0.114
+    ],
+    "FACIAL_L_12IPV_NeckA1": [
+      -2.633,
+      4.193,
+      -4.412
+    ],
+    "FACIAL_L_12IPV_UnderChin6": [
+      0.707,
+      -1.761,
+      1.164
+    ],
+    "FACIAL_L_12IPV_NeckA3": [
+      3.055,
+      0.834,
+      5.466
+    ],
+    "FACIAL_L_12IPV_Jawline1": [
+      -0.514,
+      -3.872,
+      -1.826
+    ],
+    "FACIAL_L_12IPV_Jawline2": [
+      0.896,
+      -4.135,
+      -1.024
+    ],
+    "FACIAL_L_12IPV_UnderChin1": [
+      2.509,
+      -3.874,
+      -0.014
+    ],
+    "FACIAL_L_JawRecess": [
+      1.782,
+      0.093,
+      11.839
+    ],
+    "FACIAL_L_Sideburn4": [
+      1.157,
+      0.131,
+      -3.669
+    ],
+    "FACIAL_L_12IPV_CheekOuter4": [
+      1.967,
+      1.471,
+      -3.88
+    ],
+    "FACIAL_L_EyelidUpperB3": [
+      -0.949,
+      -1.005,
+      0.992
+    ],
+    "FACIAL_L_EyelidUpperB1": [
+      1.76,
+      -0.696,
+      1.879
+    ],
+    "FACIAL_L_EyelidUpperB2": [
+      -0.105,
+      -0.363,
+      0.481
+    ],
+    "FACIAL_L_EyelidUpperFurrow3": [
+      0.59,
+      0.791,
+      0.613
+    ],
+    "FACIAL_L_12IPV_ForeheadOut30": [
+      -1.213,
+      -2.036,
+      2.196
+    ],
+    "FACIAL_L_12IPV_ForeheadOut32": [
+      -1.02,
+      -1.333,
+      3.01
+    ],
+    "FACIAL_L_12IPV_CheekOuter1": [
+      -0.35,
+      -0.242,
+      1.812
+    ],
+    "FACIAL_L_12IPV_ForeheadOut26": [
+      0.449,
+      -0.742,
+      2.742
+    ],
+    "FACIAL_L_EyesackUpper3": [
+      -2.057,
+      -2.39,
+      0.526
+    ],
+    "FACIAL_L_EyesackUpper4": [
+      1.495,
+      0.632,
+      1.144
+    ],
+    "FACIAL_L_12IPV_CheekOuter3": [
+      -0.071,
+      0.679,
+      3.181
+    ],
+    "FACIAL_L_12IPV_ForeheadOut31": [
+      -1.663,
+      -2.464,
+      2.882
+    ],
+    "FACIAL_L_Sideburn1": [
+      0.831,
+      1.376,
+      0.311
+    ],
+    "FACIAL_L_12IPV_ForeheadOut28": [
+      -3.166,
+      -4.496,
+      5.302
+    ],
+    "FACIAL_L_Sideburn2": [
+      1.524,
+      8.6,
+      3.052
+    ],
+    "FACIAL_L_Sideburn6": [
+      -0.126,
+      4.521,
+      0.357
+    ],
+    "FACIAL_L_12IPV_Temple2": [
+      0.443,
+      0.931,
+      0.215
+    ],
+    "FACIAL_L_Sideburn3": [
+      -0.054,
+      3.608,
+      -0.626
+    ],
+    "FACIAL_L_Ear4": [
+      2.517,
+      -3.132,
+      1.24
+    ],
+    "FACIAL_L_HairC1": [
+      1.479,
+      2.843,
+      4.043
+    ],
+    "FACIAL_L_12IPV_ForeheadOut27": [
+      -2.225,
+      -4.826,
+      -1.368
+    ],
+    "FACIAL_L_Ear2": [
+      4.487,
+      3.53,
+      4.066
+    ],
+    "FACIAL_L_HairC2": [
+      1.493,
+      1.761,
+      5.753
+    ],
+    "FACIAL_L_Ear3": [
+      3.954,
+      5.798,
+      4.976
+    ],
+    "FACIAL_L_12IPV_NeckBackA1": [
+      3.551,
+      -4.93,
+      -2.124
+    ],
+    "FACIAL_L_12IPV_NeckA5": [
+      2.691,
+      -2.388,
+      5.474
+    ],
+    "FACIAL_L_12IPV_NeckBackB1": [
+      3.785,
+      -3.539,
+      1.809
+    ],
+    "FACIAL_L_12IPV_NeckB6": [
+      3.058,
+      -3.547,
+      1.993
+    ],
+    "FACIAL_L_12IPV_NeckBackA2": [
+      3.439,
+      -3.454,
+      4.043
+    ],
+    "FACIAL_L_HairB5": [
+      3.859,
+      -4.535,
+      4.121
+    ],
+    "FACIAL_L_HairB4": [
+      1.893,
+      7.035,
+      3.374
+    ],
+    "FACIAL_L_12IPV_Temple4": [
+      1.198,
+      3.976,
+      3.595
+    ],
+    "FACIAL_L_HairB2": [
+      1.923,
+      5.132,
+      6.653
+    ],
+    "FACIAL_L_12IPV_Temple1": [
+      0.244,
+      0.023,
+      -0.408
+    ],
+    "FACIAL_L_12IPV_Temple3": [
+      1.814,
+      3.837,
+      2.331
+    ],
+    "FACIAL_L_12IPV_ForeheadOut29": [
+      -2.332,
+      -3.355,
+      0.605
+    ],
+    "FACIAL_L_12IPV_ForeheadMid22": [
+      -0.871,
+      -1.497,
+      6.727
+    ],
+    "FACIAL_L_EyesackUpper2": [
+      -0.111,
+      -0.683,
+      0.045
+    ],
+    "FACIAL_L_12IPV_ForeheadOut25": [
+      0.562,
+      -0.407,
+      0.702
+    ],
+    "FACIAL_L_12IPV_ForeheadMid21": [
+      -3.56,
+      -2.55,
+      2.098
+    ],
+    "FACIAL_L_12IPV_ForeheadOut24": [
+      0.083,
+      0.222,
+      3.294
+    ],
+    "FACIAL_L_HairB1": [
+      1.815,
+      1.948,
+      2.56
+    ],
+    "FACIAL_L_12IPV_ForeheadMid20": [
+      -3.526,
+      -2.903,
+      1.334
+    ],
+    "FACIAL_L_EyelidUpperFurrow2": [
+      -0.228,
+      0.492,
+      1.07
+    ],
+    "FACIAL_L_12IPV_ForeheadMid18": [
+      1.459,
+      -1.504,
+      5.778
+    ],
+    "FACIAL_L_EyelidUpperFurrow1": [
+      0.147,
+      0.545,
+      0.964
+    ],
+    "FACIAL_L_EyesackUpper1": [
+      1.577,
+      -0.826,
+      1.3
+    ],
+    "FACIAL_L_12IPV_ForeheadIn12": [
+      -0.573,
+      -3.22,
+      4.453
+    ],
+    "FACIAL_L_12IPV_ForeheadOut23": [
+      -0.18,
+      -2.189,
+      -3.449
+    ],
+    "FACIAL_L_HairB3": [
+      4.589,
+      6.808,
+      1.232
+    ],
+    "FACIAL_L_ForeheadOutSkin": [
+      2.788,
+      1.282,
+      -2.932
+    ],
+    "FACIAL_L_12IPV_ForeheadMid19": [
+      -3.17,
+      -3.703,
+      -1.582
+    ],
+    "FACIAL_L_12IPV_ForeheadMid16": [
+      1.856,
+      0.507,
+      1.186
+    ],
+    "FACIAL_L_12IPV_ForeheadMid17": [
+      0.677,
+      -0.086,
+      1.47
+    ],
+    "FACIAL_L_12IPV_EyesackU0": [
+      -2.525,
+      0.344,
+      -1.194
+    ],
+    "FACIAL_L_12IPV_ForeheadIn14": [
+      0.742,
+      -0.552,
+      -0.275
+    ],
+    "FACIAL_L_12IPV_ForeheadIn11": [
+      -1.082,
+      -1.11,
+      -0.118
+    ],
+    "FACIAL_L_12IPV_ForeheadMid15": [
+      0.554,
+      -1.66,
+      -4.503
+    ],
+    "FACIAL_L_ForeheadMidSkin": [
+      1.892,
+      -0.739,
+      -4.208
+    ],
+    "FACIAL_L_HairA2": [
+      0.469,
+      4.17,
+      6.813
+    ],
+    "FACIAL_L_HairA1": [
+      3.32,
+      2.526,
+      3.331
+    ],
+    "FACIAL_L_12IPV_ForeheadIn10": [
+      0.946,
+      -0.304,
+      0.589
+    ],
+    "FACIAL_L_12IPV_ForeheadIn9": [
+      0.366,
+      -1.423,
+      -3.288
+    ],
+    "FACIAL_L_12IPV_ForeheadSkin6": [
+      -1.237,
+      -0.476,
+      1.168
+    ],
+    "FACIAL_L_12IPV_ForeheadSkin5": [
+      0.179,
+      0.58,
+      2.598
+    ],
+    "FACIAL_L_HairA3": [
+      2.618,
+      6.089,
+      4.836
+    ],
+    "FACIAL_L_HairA4": [
+      0.027,
+      6.962,
+      5.543
+    ],
+    "FACIAL_L_HairA5": [
+      1.839,
+      6.179,
+      3.09
+    ],
+    "FACIAL_L_12IPV_Hair1": [
+      -2.958,
+      -1.227,
+      1.817
+    ],
+    "FACIAL_L_12IPV_ForeheadSkin3": [
+      -3.538,
+      -0.197,
+      2.986
+    ],
+    "FACIAL_L_12IPV_ForeheadSkin4": [
+      -3.236,
+      -0.713,
+      0.916
+    ],
+    "FACIAL_L_12IPV_ForeheadIn5": [
+      -1.818,
+      -2.157,
+      -4.215
+    ],
+    "FACIAL_L_12IPV_ForeheadIn6": [
+      -0.888,
+      -0.77,
+      0.3
+    ],
+    "FACIAL_L_12IPV_ForeheadIn7": [
+      -1.135,
+      -0.845,
+      -0.85
+    ],
+    "FACIAL_L_12IPV_ForeheadIn8": [
+      -0.727,
+      -1.695,
+      1.193
+    ],
+    "FACIAL_L_12IPV_ForeheadIn13": [
+      -2.617,
+      -1.325,
+      -0.698
+    ],
+    "FACIAL_L_12IPV_ForeheadSkin1": [
+      1.489,
+      0.889,
+      3.114
+    ],
+    "FACIAL_L_12IPV_ForeheadSkin2": [
+      1.387,
+      0.101,
+      1.008
+    ],
+    "FACIAL_L_12IPV_ForeheadIn2": [
+      -0.315,
+      -0.365,
+      1.196
+    ],
+    "FACIAL_L_12IPV_ForeheadIn3": [
+      -0.134,
+      -0.402,
+      0.248
+    ],
+    "FACIAL_L_12IPV_ForeheadIn4": [
+      0.024,
+      -1.887,
+      4.413
+    ],
+    "FACIAL_L_12IPV_NoseBridge2": [
+      -1.298,
+      -0.611,
+      -0.069
+    ],
+    "FACIAL_L_12IPV_NoseBridge1": [
+      -1.248,
+      -1.177,
+      1.986
+    ],
+    "FACIAL_L_12IPV_Forehead6": [
+      0.734,
+      0.008,
+      0.668
+    ],
+    "FACIAL_C_12IPV_NoseBridge2": [
+      -0.006,
+      0.117,
+      -0.426
+    ],
+    "FACIAL_C_12IPV_Forehead6": [
+      0.01,
+      -0.098,
+      0.433
+    ],
+    "FACIAL_R_12IPV_Forehead6": [
+      -0.709,
+      0.089,
+      0.92
+    ],
+    "FACIAL_R_12IPV_ForeheadIn4": [
+      0.109,
+      -1.793,
+      4.854
+    ],
+    "FACIAL_C_12IPV_NoseBridge1": [
+      0.017,
+      -0.31,
+      1.218
+    ],
+    "FACIAL_R_12IPV_NoseBridge1": [
+      1.343,
+      -1.21,
+      1.998
+    ],
+    "FACIAL_L_12IPV_Forehead5": [
+      1.095,
+      -0.292,
+      0.983
+    ],
+    "FACIAL_C_12IPV_Forehead5": [
+      0.009,
+      -0.326,
+      1.12
+    ],
+    "FACIAL_L_12IPV_Forehead4": [
+      0.928,
+      -0.113,
+      -1.934
+    ],
+    "FACIAL_C_12IPV_Forehead4": [
+      0.007,
+      -0.266,
+      -3.477
+    ],
+    "FACIAL_L_12IPV_Forehead3": [
+      1.125,
+      0.4,
+      3.445
+    ],
+    "FACIAL_L_12IPV_NeckB4": [
+      -2.702,
+      -3.59,
+      -4.332
+    ],
+    "FACIAL_L_12IPV_NeckA6": [
+      3.343,
+      0.326,
+      4.993
+    ],
+    "FACIAL_L_HairA6": [
+      -0.139,
+      -0.517,
+      6.93
+    ],
+    "FACIAL_R_12IPV_UnderChin4": [
+      -3.782,
+      1.331,
+      3.111
+    ],
+    "FACIAL_R_12IPV_NeckA2": [
+      1.834,
+      -0.275,
+      -2.835
+    ],
+    "FACIAL_R_12IPV_NeckA1": [
+      2.607,
+      4.287,
+      -4.405
+    ],
+    "FACIAL_R_12IPV_Jawline4": [
+      -7.214,
+      -3.166,
+      5.914
+    ],
+    "FACIAL_R_12IPV_CheekL4": [
+      1.571,
+      -4.204,
+      -6.348
+    ],
+    "FACIAL_R_12IPV_Jawline5": [
+      -0.211,
+      -0.186,
+      -3.042
+    ],
+    "FACIAL_R_12IPV_Jawline3": [
+      -2.619,
+      2.626,
+      -0.379
+    ],
+    "FACIAL_R_12IPV_CheekL2": [
+      -5.58,
+      2.988,
+      2.719
+    ],
+    "FACIAL_R_12IPV_UnderChin1": [
+      -2.509,
+      -3.699,
+      0.205
+    ],
+    "FACIAL_R_12IPV_Jawline2": [
+      -0.89,
+      -3.997,
+      -0.892
+    ],
+    "FACIAL_R_12IPV_UnderChin2": [
+      -1.54,
+      -2.108,
+      2.267
+    ],
+    "FACIAL_C_12IPV_NeckB1": [
+      0.048,
+      -1.875,
+      -6.786
+    ],
+    "FACIAL_R_12IPV_UnderChin3": [
+      -4.201,
+      6.372,
+      0.031
+    ],
+    "FACIAL_R_12IPV_ChinS4": [
+      -2.705,
+      -1.303,
+      -0.072
+    ],
+    "FACIAL_C_12IPV_AdamsA1": [
+      -0.003,
+      3.832,
+      -3.219
+    ],
+    "FACIAL_C_12IPV_AdamsA2": [
+      0.005,
+      -2.799,
+      4.498
+    ],
+    "FACIAL_L_12IPV_UnderChin2": [
+      1.646,
+      -2.209,
+      2.112
+    ],
+    "FACIAL_L_12IPV_UnderChin4": [
+      3.776,
+      1.341,
+      2.98
+    ],
+    "FACIAL_R_12IPV_Jawline1": [
+      0.565,
+      -3.795,
+      -1.816
+    ],
+    "FACIAL_R_12IPV_Chin14": [
+      -0.331,
+      -3.169,
+      -0.188
+    ],
+    "FACIAL_R_12IPV_NasolabialB10": [
+      -1.682,
+      -3.101,
+      4.962
+    ],
+    "FACIAL_R_12IPV_ChinS2": [
+      -3.303,
+      1.453,
+      1.644
+    ],
+    "FACIAL_C_12IPV_Chin4": [
+      0.066,
+      -6.698,
+      1.395
+    ],
+    "FACIAL_C_12IPV_Chin3": [
+      0.022,
+      -1.405,
+      -0.293
+    ],
+    "FACIAL_L_12IPV_UnderChin3": [
+      4.077,
+      6.342,
+      -0.076
+    ],
+    "FACIAL_R_12IPV_Chin2": [
+      -3.177,
+      -0.559,
+      0.132
+    ],
+    "FACIAL_R_12IPV_Chin8": [
+      2.314,
+      -1.539,
+      -0.922
+    ],
+    "FACIAL_R_12IPV_Chin13": [
+      1.461,
+      -0.81,
+      -2.819
+    ],
+    "FACIAL_L_12IPV_Chin2": [
+      3.145,
+      -0.723,
+      -0.05
+    ],
+    "FACIAL_R_12IPV_ChinS3": [
+      -0.139,
+      -0.141,
+      -0.213
+    ],
+    "FACIAL_R_12IPV_Chin1": [
+      -1.928,
+      -0.071,
+      1.082
+    ],
+    "FACIAL_R_12IPV_Chin6": [
+      1.036,
+      -1.112,
+      1.323
+    ],
+    "FACIAL_R_12IPV_Chin12": [
+      -2.045,
+      1.008,
+      0.137
+    ],
+    "FACIAL_R_12IPV_ChinS1": [
+      -1.29,
+      0.791,
+      -0.141
+    ],
+    "FACIAL_R_12IPV_NasolabialB11": [
+      -2.436,
+      0.897,
+      2.736
+    ],
+    "FACIAL_R_12IPV_Chin10": [
+      0.01,
+      -0.311,
+      1.174
+    ],
+    "FACIAL_L_12IPV_Chin1": [
+      1.972,
+      -0.208,
+      0.928
+    ],
+    "FACIAL_R_12IPV_Chin7": [
+      -0.328,
+      -0.081,
+      -2.689
+    ],
+    "FACIAL_L_12IPV_Chin8": [
+      -2.267,
+      -1.455,
+      -0.851
+    ],
+    "FACIAL_L_12IPV_Chin13": [
+      -1.49,
+      -0.755,
+      -2.767
+    ],
+    "FACIAL_L_12IPV_Chin14": [
+      0.353,
+      -3.205,
+      -0.205
+    ],
+    "FACIAL_L_12IPV_Chin6": [
+      -0.919,
+      -1.113,
+      1.318
+    ],
+    "FACIAL_L_12IPV_Chin7": [
+      0.218,
+      -0.067,
+      -2.678
+    ],
+    "FACIAL_C_12IPV_LipLowerSkin2": [
+      0.061,
+      -0.15,
+      0.878
+    ],
+    "FACIAL_R_12IPV_LipLowerSkin": [
+      -1.744,
+      0.978,
+      0.624
+    ],
+    "FACIAL_R_12IPV_Chin11": [
+      -5.912,
+      3.176,
+      0.348
+    ],
+    "FACIAL_R_12IPV_LipLowerOuterSkin2": [
+      1.201,
+      -1.325,
+      2.547
+    ],
+    "FACIAL_R_12IPV_Chin5": [
+      1.596,
+      -0.512,
+      -1.611
+    ],
+    "FACIAL_R_12IPV_Chin9": [
+      0.181,
+      0.226,
+      -1.826
+    ],
+    "FACIAL_R_12IPV_LipLower1": [
+      0.798,
+      0.661,
+      -0.36
+    ],
+    "FACIAL_L_12IPV_LipLower1": [
+      -0.609,
+      0.685,
+      -0.362
+    ],
+    "FACIAL_R_12IPV_LipLower6": [
+      0.881,
+      0.17,
+      -0.54
+    ],
+    "FACIAL_R_12IPV_LipLower8": [
+      1.554,
+      -0.316,
+      -2.665
+    ],
+    "FACIAL_R_12IPV_LipLower16": [
+      1.232,
+      -1.021,
+      0.16
+    ],
+    "FACIAL_C_12IPV_LipLowerSkin1": [
+      0.079,
+      0.612,
+      -0.353
+    ],
+    "FACIAL_R_12IPV_LipLowerOuterSkin1": [
+      1.711,
+      -1.081,
+      -1.189
+    ],
+    "FACIAL_L_12IPV_LipLower2": [
+      -1.014,
+      -1.43,
+      0.12
+    ],
+    "FACIAL_R_12IPV_LipLower2": [
+      1.033,
+      -1.535,
+      0.075
+    ],
+    "FACIAL_R_12IPV_LipLower7": [
+      0.508,
+      -1.248,
+      0.407
+    ],
+    "FACIAL_L_12IPV_LipLowerSkin": [
+      1.755,
+      0.802,
+      0.457
+    ],
+    "FACIAL_L_12IPV_LipLower6": [
+      -0.729,
+      0.148,
+      -0.567
+    ],
+    "FACIAL_L_12IPV_Chin5": [
+      -1.548,
+      -0.39,
+      -1.521
+    ],
+    "FACIAL_L_12IPV_Chin11": [
+      5.629,
+      3.013,
+      0.186
+    ],
+    "FACIAL_L_12IPV_Chin10": [
+      0.045,
+      -0.376,
+      1.122
+    ],
+    "FACIAL_L_12IPV_LipLower7": [
+      -0.469,
+      -1.278,
+      0.404
+    ],
+    "FACIAL_R_12IPV_LipLower17": [
+      -0.208,
+      0.131,
+      1.759
+    ],
+    "FACIAL_R_12IPV_NasolabialB12": [
+      -2.603,
+      1.507,
+      0.43
+    ],
+    "FACIAL_R_12IPV_LipLower18": [
+      1.033,
+      -0.597,
+      0.503
+    ],
+    "FACIAL_R_12IPV_LipLowerOuterSkin3": [
+      3.082,
+      -1.337,
+      -0.971
+    ],
+    "FACIAL_R_12IPV_LipCorner3": [
+      -1.239,
+      0.546,
+      -1.105
+    ],
+    "FACIAL_R_12IPV_NasolabialB9": [
+      -1.782,
+      0.579,
+      0.223
+    ],
+    "FACIAL_R_LipCorner1": [
+      -2.522,
+      0.161,
+      0.856
+    ],
+    "FACIAL_R_12IPV_LipLower9": [
+      2.414,
+      -2.615,
+      -0.162
+    ],
+    "FACIAL_R_12IPV_LipCorner1": [
+      -2.049,
+      -0.566,
+      -0.198
+    ],
+    "FACIAL_R_12IPV_NasolabialB6": [
+      -1.832,
+      0.441,
+      -0.045
+    ],
+    "FACIAL_R_12IPV_NasolabialB8": [
+      -0.349,
+      -0.377,
+      0.9
+    ],
+    "FACIAL_R_12IPV_LipCorner2": [
+      -1.925,
+      -0.239,
+      0.732
+    ],
+    "FACIAL_R_12IPV_NasolabialB7": [
+      0.569,
+      -2.8,
+      2.365
+    ],
+    "FACIAL_R_12IPV_LipUpper18": [
+      1.453,
+      -0.173,
+      -0.62
+    ],
+    "FACIAL_R_12IPV_NasolabialF9": [
+      -0.348,
+      0.089,
+      2.998
+    ],
+    "FACIAL_R_12IPV_LipUpperOuterSkin2": [
+      0.257,
+      -0.656,
+      1.631
+    ],
+    "FACIAL_R_12IPV_LipUpper8": [
+      0.157,
+      -0.611,
+      0.939
+    ],
+    "FACIAL_R_12IPV_LipUpper9": [
+      1.678,
+      -1.289,
+      -0.536
+    ],
+    "FACIAL_L_12IPV_Chin9": [
+      -0.183,
+      0.264,
+      -1.804
+    ],
+    "FACIAL_L_12IPV_LipLowerOuterSkin2": [
+      -1.045,
+      -1.479,
+      2.466
+    ],
+    "FACIAL_L_12IPV_Chin12": [
+      1.972,
+      0.964,
+      0.104
+    ],
+    "FACIAL_L_12IPV_NeckA2": [
+      -2.067,
+      -0.381,
+      -2.951
+    ],
+    "FACIAL_L_12IPV_NeckA4": [
+      6.452,
+      2.129,
+      3.559
+    ],
+    "FACIAL_R_12IPV_LipUpper17": [
+      0.433,
+      0.473,
+      -1.768
+    ],
+    "FACIAL_R_12IPV_LipUpper7": [
+      1.489,
+      -0.824,
+      -0.849
+    ],
+    "FACIAL_R_12IPV_LipUpper6": [
+      1.561,
+      -0.875,
+      0.081
+    ],
+    "FACIAL_R_12IPV_LipUpper1": [
+      1.564,
+      -0.484,
+      -0.135
+    ],
+    "FACIAL_L_12IPV_ForeheadIn1": [
+      -0.653,
+      -1.738,
+      -4.479
+    ],
+    "FACIAL_L_12IPV_Forehead2": [
+      0.824,
+      -1.187,
+      -3.868
+    ],
+    "FACIAL_C_12IPV_Forehead3": [
+      -0.002,
+      0.191,
+      1.943
+    ],
+    "FACIAL_L_12IPV_Forehead1": [
+      1.001,
+      -1.669,
+      -4.646
+    ],
+    "FACIAL_R_12IPV_Forehead4": [
+      -0.918,
+      -0.016,
+      -1.682
+    ],
+    "FACIAL_R_12IPV_Forehead5": [
+      -1.075,
+      -0.199,
+      1.262
+    ],
+    "FACIAL_R_12IPV_Forehead3": [
+      -1.142,
+      0.432,
+      3.607
+    ],
+    "FACIAL_R_12IPV_ForeheadSkin2": [
+      -1.385,
+      0.16,
+      1.234
+    ],
+    "FACIAL_C_12IPV_Forehead2": [
+      0.009,
+      -0.57,
+      -1.713
+    ],
+    "FACIAL_C_12IPV_Forehead1": [
+      0.009,
+      -0.747,
+      -1.655
+    ],
+    "FACIAL_R_12IPV_ForeheadSkin1": [
+      -1.501,
+      0.905,
+      3.211
+    ],
+    "FACIAL_R_12IPV_Forehead1": [
+      -0.978,
+      -1.593,
+      -4.378
+    ],
+    "FACIAL_R_12IPV_ForeheadIn1": [
+      0.702,
+      -1.676,
+      -4.321
+    ],
+    "FACIAL_R_12IPV_Forehead2": [
+      -0.787,
+      -1.092,
+      -3.59
+    ],
+    "FACIAL_R_12IPV_ForeheadIn2": [
+      0.332,
+      -0.363,
+      1.198
+    ],
+    "FACIAL_R_12IPV_ForeheadIn3": [
+      0.155,
+      -0.368,
+      0.318
+    ],
+    "FACIAL_C_TeethUpper": [
+      0.143,
+      3.446,
+      6.183
+    ],
+    "FACIAL_C_TeethLower": [
+      -0.253,
+      4.878,
+      -5.185
+    ],
+    "FACIAL_C_Tongue1": [
+      0.775,
+      -3.438,
+      9.0
+    ],
+    "FACIAL_C_Tongue2": [
+      0.473,
+      -6.359,
+      17.357
+    ],
+    "FACIAL_L_TongueSide1": [
+      5.131,
+      -0.21,
+      -3.739
+    ],
+    "FACIAL_L_TongueSide3": [
+      3.043,
+      -3.291,
+      1.746
+    ],
+    "FACIAL_C_TongueLower3": [
+      -0.155,
+      0.626,
+      0.369
+    ],
+    "FACIAL_R_TongueSide3": [
+      -2.946,
+      -3.198,
+      1.605
+    ],
+    "FACIAL_R_TongueSide1": [
+      -4.98,
+      0.25,
+      -3.582
+    ],
+    "FACIAL_L_TongueSide2": [
+      2.773,
+      -2.774,
+      2.136
+    ],
+    "FACIAL_C_TongueUpper2": [
+      0.169,
+      1.649,
+      3.237
+    ],
+    "FACIAL_C_TongueUpper1": [
+      0.324,
+      1.163,
+      1.158
+    ],
+    "FACIAL_R_TongueSide2": [
+      -2.72,
+      -2.289,
+      2.006
+    ],
+    "FACIAL_C_TongueUpper3": [
+      0.062,
+      -0.418,
+      2.349
+    ],
+    "FACIAL_L_TongueSide4": [
+      2.703,
+      -1.313,
+      -0.978
+    ],
+    "FACIAL_C_Tongue4": [
+      -0.351,
+      -1.37,
+      0.391
+    ],
+    "FACIAL_R_TongueSide4": [
+      -2.598,
+      -1.189,
+      -0.983
+    ],
+    "FACIAL_L_EyeParallel": [
+      -0.026,
+      1.726,
+      -0.018
+    ],
+    "FACIAL_L_Pupil": [
+      -0.069,
+      1.966,
+      -0.108
+    ],
+    "FACIAL_R_EyeParallel": [
+      0.008,
+      1.777,
+      -0.059
+    ],
+    "FACIAL_R_Pupil": [
+      0.05,
+      1.602,
+      -0.095
+    ],
+    "FACIAL_R_EyelashesUpperA1": [
+      -0.346,
+      2.453,
+      0.995
+    ],
+    "FACIAL_R_EyelashesUpperA2": [
+      1.209,
+      2.532,
+      0.699
+    ],
+    "FACIAL_R_EyelashesUpperA3": [
+      2.819,
+      1.305,
+      1.715
+    ],
+    "FACIAL_R_EyelashesCornerOuter1": [
+      1.605,
+      2.529,
+      0.649
+    ],
+    "FACIAL_L_EyelashesUpperA1": [
+      -0.003,
+      2.548,
+      1.137
+    ],
+    "FACIAL_L_EyelashesUpperA2": [
+      -1.38,
+      2.827,
+      0.87
+    ],
+    "FACIAL_L_EyelashesUpperA3": [
+      -3.334,
+      1.711,
+      1.433
+    ],
+    "FACIAL_L_EyelashesCornerOuter1": [
+      -1.756,
+      2.941,
+      0.326
+    ]
+  }
+}

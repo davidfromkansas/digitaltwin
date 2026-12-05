@@ -1,0 +1,63 @@
+{
+  "milestone": "M2_Shape",
+  "layer": "L1",
+  "pass": false,
+  "checks": {
+    "eye_mirror_within_2mm": {
+      "pass": true,
+      "dx_sym_mm": 0.0,
+      "dy_mm": 0.0,
+      "dz_mm": 0.0
+    },
+    "ipd_sanity_55_78mm": {
+      "pass": false,
+      "ipd_mm": 0.0
+    },
+    "face_width_and_jaw": {
+      "pass": false,
+      "face_w_err_pct": null,
+      "jaw_nme_pct": null
+    },
+    "nose_proportions": {
+      "pass": false,
+      "nose_len_err_pct": null,
+      "nose_nme_pct": null
+    },
+    "mouth_proportions": {
+      "pass": false,
+      "mouth_w_err_pct": null,
+      "mouth_nme_pct": null
+    },
+    "eye_contour_match": {
+      "pass": false,
+      "eyes_nme_pct": null,
+      "eye_ear_err_pct": null
+    },
+    "three_angle_overlay_generated": {
+      "pass": true,
+      "image": "C:\\Users\\Administrator\\repos\\metahuman-twin\\gates\\out_take6\\tmpl_FrontOnly\\m2_overlay_3angles.jpg"
+    }
+  },
+  "metrics": {
+    "eye_neg_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "eye_pos_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dx_sym_mm": 0.0,
+    "dy_mm": 0.0,
+    "dz_mm": 0.0,
+    "ipd_mm": 0.0,
+    "verts": 24049
+  },
+  "landmarks": {
+    "detected": false,
+    "ref_ok": true,
+    "rend_ok": false
+  }
+}

@@ -1,0 +1,277 @@
+{
+"MI_Eye_Left_MHC": {
+"parent": "/MetaHumanCharacter/Lookdev_UHM/Eye/Materials/MI_eye_eyeball_unified_MH_preset_left.MI_eye_eyeball_unified_MH_preset_left",
+"scalar": {
+"IoR": 1.41,
+"Corneal Limbus Softness": 0.04,
+"Refraction Depth Scale": 1.0,
+"Iris Concavity Power": 0.35,
+"Iris Concavity Scale": 0.15,
+"Cornea Size": 0.165,
+"Sclera Transmission Spread": 0.12,
+"Corneal Limbus Size": 0.055,
+"Limbal Ring Softness": 0.1,
+"Limbal Ring Size": 0.78,
+"Corneal Limbus Density": 0.5,
+"Pupil Feather Softness": 0.2,
+"Iris Mask Softness": 0.0628,
+"Iris Mask Offset": -0.01,
+"Pupil Feather Strength": 0.45,
+"Pupil Dilation": 0.95,
+"Pupil Shift X": 0.0,
+"Pupil Shift Y": 0.0,
+"Iris Scale": 1.0,
+"Sclera Normal Strength": 1.0,
+"Corneal Limbus Softness Variation Strength": 0.01,
+"Corneal Limbus Softness Variation Scale": 0.6,
+"Iris Normal Strength": 1.0,
+"Sclera Transmission Variation Scale": 0.35,
+"Sclera Transmission Variation Strength": 0.02,
+"Corneal Limbus Softness Variation Rotation": 0.0384,
+"Sclera Transmission Variation Rotation": 0.0,
+"Iris Rotation": 0.0,
+"Sclera Rotation": 0.25,
+"Sclera Corner Softness": 0.15,
+"Sclera Corner Variation Scale": 1.12,
+"Sclera Corner Variation Strength": 0.07,
+"Sclera Corner Variation Rotation": 0.0,
+"Sclera Corner Size": 0.2,
+"Sclera Irritation Area Softness": 0.15,
+"Sclera Irritation Variation Scale": 1.0,
+"Sclera Irritation Variation Strength": 0.005,
+"Sclera Irritation Variation Rotation": 0.0,
+"Sclera Irritation Area Size": 0.17,
+"Sclera Irritation Veins Opacity": 0.0,
+"Sclera Gradient Mask Softness": 0.2,
+"Sclera Gradient Mask Position": 0.0,
+"Iris Color Hue Variation": 0.1,
+"Iris Color Value Variation": 0.1,
+"Iris Primary Color Hue": 0.9,
+"Iris Primary Color Value": 0.56,
+"Iris Global Saturation": 1.7,
+"Iris Secondary Color Hue": 0.98,
+"Iris Secondary Color Value": 0.4,
+"Iris Shadow Details Amount": 0.75,
+"Iris Color Blend Coverage": 0.6,
+"Iris Color Blend Coverage Softness": 0.3,
+"Iris Saturation Variation": 0.0,
+"Iris Color Blend Switch": 1.0,
+"Cloudy Eye Intensity": 2.0,
+"Cloudy Eye Variation": 0.6464,
+"Cloudy Eye Size": 0.4088,
+"Cloudy Eye Softness": 0.3272,
+"Cornea Roughness": 0.075,
+"Cloudy Eye Cornea Normal Variation Strength": 0.0,
+"Pupil Funnel Normal Strength": 0.5,
+"Melanosis Ring Softness Variation Scale": 1.0,
+"Melanosis Ring Softness Variation Rotation": 0.0,
+"Melanosis Ring Softness": 0.023,
+"Melanosis Ring Softness Variation Strength": 0.02,
+"Melanosis Ring Opacity Variation Scale": 0.2,
+"Melanosis Ring Opacity Variation Rotation": 0.1088,
+"Melanosis Ring Opacity Variation Strength": 0.8,
+"Melanosis Ring Distance": 0.158,
+"Melanosis Ring Thickness": 0.0015,
+"Caustics Compensation Fresnel Exponent": 2.25,
+"Caustics Compensation Basecolor Multiply": 2.5,
+"Caustics Compensation Depth": 0.75,
+"Fake Reflection Intensity": 0.15,
+"Fake Reflection Masking Strength": 1.0,
+"Bake Basecolor Iris": 0.0,
+"Bake Normal Sclera": 0.0,
+"Bake Normal Iris": 0.0,
+"Fake AO Saturation": 0.3,
+"Fake AO Strength": 1.2
+},
+"vector": {
+"Corneal Limbus Color (Mult)": [
+0.85,
+0.892,
+1.0,
+1.0
+],
+"Sclera Transmission Color (Mult)": [
+0.541,
+0.488,
+0.483,
+1.0
+],
+"Iris Color Multiply": [
+1.0,
+1.0,
+1.0,
+1.0
+],
+"Sclera Color Multiply": [
+1.1,
+1.078,
+1.078,
+1.0
+],
+"Limbal Ring Color (Mult)": [
+0.581,
+0.581,
+0.581,
+1.0
+],
+"Sclera Corner Color (Mult)": [
+0.65,
+0.553,
+0.553,
+1.0
+],
+"Scela Irriration Bloodshot Color (Mult)": [
+1.0,
+0.7,
+0.7,
+1.0
+],
+"Sclera Gradient Mask Color Multiply": [
+1.12,
+1.12,
+1.12,
+1.0
+],
+"Iris Shadow Details Color": [
+0.231,
+0.134,
+0.007,
+1.0
+],
+"Cloudy Eye Color": [
+0.167,
+0.167,
+0.19,
+1.0
+],
+"Melanosis Ring Color": [
+0.593,
+0.246,
+0.0,
+1.0
+]
+},
+"tex": {
+"Sclera Basecolor": "/MetaHumanCharacter/Lookdev_UHM/Eye/Textures/T_EyeSclera_D.T_EyeSclera_D",
+"Iris": "/MetaHumanCharacter/Lookdev_UHM/Eye/Textures/T_Iris001_01_D.T_Iris001_01_D",
+"Sclera Normal": "/MetaHumanCharacter/Lookdev_UHM/Eye/Textures/T_EyeSclera_N.T_EyeSclera_N",
+"Iris Normal": "/MetaHumanCharacter/Lookdev_UHM/Eye/Textures/Iris/T_iris_I_N.T_iris_I_N",
+"Iris Pattern Masks": "/MetaHumanCharacter/Lookdev_UHM/Eye/Textures/Iris/T_Iris_I_M.T_Iris_I_M",
+"Fake Reflection Cube Map": "/MetaHumanCharacter/Lookdev_UHM/Eye/Textures/T_alice_sun_painted.T_alice_sun_painted",
+"Sclera Basecolor Baked": "/MetaHumanCharacter/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Grey_C.T_Flat_Grey_C",
+"Iris Basecolor Baked": "/MetaHumanCharacter/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_Grey_C.T_Flat_Grey_C",
+"Sclera Normal Baked": "/MetaHumanCharacter/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_N.T_Flat_N",
+"Iris Normal Baked": "/MetaHumanCharacter/Lookdev_UHM/Common/Textures/Placeholders/T_Flat_N.T_Flat_N"
+},
+"switch": {
+"Use Sclera Irritation": true,
+"Sclera Gradient Mask Inverted": true,
+"Use Sclera Gradient Mask": true,
+"Use Custom Iris": true,
+"Use Cloudy Eye": false,
+"Use Cataract (Lens)": false,
+"Use Limbal Melanosis Ring": false,
+"Is Right Eye": false,
+"Use Caustics Compensation": true,
+"Use Fake Cube Reflection": false,
+"Use Baked Material": false,
+"Bake Sclera ON": false,
+"Bake Iris ON": false,
+"UseSimpleShading": false
+}
+},
+"MI_eye_occlusion_unified": {
+"parent": "/MetaHumanCharacter/Lookdev_UHM/Eye/Materials/M_eye_occlusion_unified.M_eye_occlusion_unified",
+"scalar": {
+"Blur Size": 0.13,
+"OuterBlur_Radius": 0.319,
+"OuterBlur_Hardness": 0.667,
+"InnerBlur_Hardness": 0.8038,
+"InnerBlur_Radius": 0.2988,
+"TopBlur_Hardness": 0.78,
+"TopBlur_Radius": 0.33,
+"BottomBlur_Hardness": 0.734,
+"BottomBlur_Radius": 0.2624,
+"OuterBlurBorder_Radius": 0.088,
+"OuterBlurBorder_Hardness": 0.114,
+"InnerBlurBorder_Hardness": 0.5333,
+"InnerBlurBorder_Radius": 0.173,
+"TopBlurBorder_Hardness": 0.523,
+"TopBlurBorder_Radius": 0.11,
+"BottomBlurBorder_Hardness": 0.3264,
+"BottomBlurBorder_Radius": 0.1408,
+"OuterShadow_Radius": 0.0,
+"OuterShadow_Hardness": 0.0,
+"InnerShadow_Hardness": 0.708,
+"InnerShadow_Radius": 0.2744,
+"TopShadow_Hardness": 0.4864,
+"TopShadow_Radius": 0.7504,
+"BottomShadow_Hardness": 0.0,
+"BottomShadow_Radius": 0.0,
+"OuterShadowBorder_Radius": 0.102,
+"OuterShadowBorder_Hardness": 0.0,
+"InnerShadowBorder_Hardness": 0.3824,
+"InnerShadowBorder_Radius": 0.2044,
+"TopShadowBorder_Hardness": 0.0,
+"TopShadowBorder_Radius": 0.1844,
+"BottomShadowBorder_Hardness": 0.0,
+"BottomShadowBorder_Radius": 0.05,
+"ShadowMultiply": 0.25
+},
+"vector": {
+"Blur color": [
+1.0,
+0.905,
+0.896,
+1.0
+],
+"ShadowTint": [
+0.901,
+0.901,
+0.901,
+1.0
+]
+},
+"tex": {},
+"switch": {}
+},
+"MI_eye_lacrimal_fluid_unified": {
+"parent": "/MetaHumanCharacter/Lookdev_UHM/Eye/Materials/M_eye_lacrimal_fluid_unified.M_eye_lacrimal_fluid_unified",
+"scalar": {
+"Metallic": 1.0,
+"FadeStart": 0.2,
+"FadeEnd": 0.5,
+"Opacity": 0.015,
+"DepthOffset": 0.1
+},
+"vector": {},
+"tex": {},
+"switch": {}
+},
+"MI_Eyelashes_HigherLODs": {
+"parent": "/MetaHumanCharacter/Materials/M_Eyelashes_Cards.M_Eyelashes_Cards",
+"scalar": {
+"Metallic": 0.0,
+"Specular": 0.0,
+"Roughness": 1.0,
+"HairRedness": 0.25,
+"HairMelanin": 0.8,
+"Exp": 1.0,
+"Opacity": 1.0,
+"OpacityRT": 1.0,
+"ExpRT": 1.6
+},
+"vector": {
+"DyeColor": [
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+"tex": {
+"Texture": "/MetaHumanCharacter/Textures/Eyelashes/T_Eyelashes_S_Sparse_Coverage.T_Eyelashes_S_Sparse_Coverage"
+},
+"switch": {}
+}
+}

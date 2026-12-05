@@ -1,0 +1,29 @@
+{
+ "lods_before": 8,
+ "apis": [
+  "get_lod_build_settings",
+  "get_lod_count",
+  "get_lod_material_slot",
+  "import_lod",
+  "regenerate_lod",
+  "reimport_all_custom_lods",
+  "remove_lods",
+  "set_lod_build_settings",
+  "strip_lod_geometry",
+  "get_lod_build_settings",
+  "get_lod_count",
+  "import_lod",
+  "regenerate_lod",
+  "reimport_all_custom_lods",
+  "remove_lods",
+  "set_lod_build_settings",
+  "strip_lod_geometry"
+ ],
+ "removed": true,
+ "lods_after": 1,
+ "userdata": [
+  "AssetUserData",
+  "DNAAssetUserData"
+ ],
+ "ppanim": "None"
+}

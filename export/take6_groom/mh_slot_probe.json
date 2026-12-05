@@ -1,0 +1,19 @@
+{
+ "slots": {
+  "head_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_MI_DavidSkinMH_1",
+  "teeth_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_M_DavidTeeth_11",
+  "saliva_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_M_Hide_0",
+  "eyeLeft_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_MI_David_eyeL_36",
+  "eyeRight_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_MI_David_eyeR_36",
+  "eyeshell_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_MI_David_shadow_32",
+  "eyelashes_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_M_Hide_77",
+  "eyeEdge_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_MI_David_tear_32",
+  "cartilage_shader_shader": "/MetaHumanCharacter/Materials/M_Hide.M_Hide",
+  "head_LOD1_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_M_DavidSkin_68",
+  "head_LOD2_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_M_DavidSkin_69",
+  "eyelashes_HiLOD_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_M_Hide_78",
+  "head_LOD3_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_M_DavidSkin_70",
+  "head_LOD4_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_M_DavidSkin_71",
+  "head_LOD57_shader_shader": "/Temp/Untitled_1.Untitled_1:PersistentLevel.SkeletalMeshActor_UAID_00155DE977553B1B03_2111265776.SkeletalMeshComponent0.MID_M_DavidSkin_72"
+ }
+}

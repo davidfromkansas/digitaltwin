@@ -1,0 +1,34 @@
+{
+  "milestone": "M1_Capture",
+  "layer": "L0",
+  "pass": false,
+  "checks": {
+    "archive_complete": {
+      "pass": true,
+      "missing": []
+    },
+    "video_codec_mjpg": {
+      "pass": true,
+      "codec": "mjpeg",
+      "frames": 841
+    },
+    "depth_stream_present": {
+      "pass": true,
+      "video_frames": 841,
+      "depth_frames": 421,
+      "ratio": 0.501,
+      "compression": "Oodle"
+    },
+    "three_angles_extracted": {
+      "pass": true,
+      "front": 36,
+      "left30": 150,
+      "right30": 300
+    },
+    "neutral_front_frame": {
+      "pass": false,
+      "note": "known slight smile on 20261202_MySlate_1; pass --neutral-verified pass once verified on new take"
+    }
+  },
+  "ref_kit": "C:\\Users\\Administrator\\repos\\metahuman-twin\\gates\\ref_kit"
+}

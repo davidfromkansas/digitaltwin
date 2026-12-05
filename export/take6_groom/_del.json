@@ -1,0 +1,35 @@
+{
+"bind": [
+"/Game/TwinPreset/Bind/David_Brows_Built.David_Brows_Built",
+"/Game/TwinPreset/Bind/David_Brows_BuiltLid.David_Brows_BuiltLid",
+"/Game/TwinPreset/Bind/David_Brows_BuiltLidW.David_Brows_BuiltLidW",
+"/Game/TwinPreset/Bind/David_Brows_BuiltLidZ.David_Brows_BuiltLidZ",
+"/Game/TwinPreset/Bind/David_Brows_BuiltLidZa.David_Brows_BuiltLidZa",
+"/Game/TwinPreset/Bind/David_Brows_BuiltLidZb.David_Brows_BuiltLidZb",
+"/Game/TwinPreset/Bind/David_Hair_Built.David_Hair_Built",
+"/Game/TwinPreset/Bind/David_Hair_BuiltLid.David_Hair_BuiltLid",
+"/Game/TwinPreset/Bind/David_Hair_BuiltLidW.David_Hair_BuiltLidW",
+"/Game/TwinPreset/Bind/David_Hair_BuiltLidZ.David_Hair_BuiltLidZ",
+"/Game/TwinPreset/Bind/David_Hair_BuiltLidZa.David_Hair_BuiltLidZa",
+"/Game/TwinPreset/Bind/David_Hair_BuiltLidZb.David_Hair_BuiltLidZb",
+"/Game/TwinPreset/Bind/David_LashesMH_Built.David_LashesMH_Built"
+],
+"built": [
+"/Game/TwinPreset/Built/KelvinDavid/",
+"/Game/TwinPreset/Built/KelvinLid/",
+"/Game/TwinPreset/Built/KelvinLidW/",
+"/Game/TwinPreset/Built/KelvinLidZ/",
+"/Game/TwinPreset/Built/KelvinLidZa/",
+"/Game/TwinPreset/Built/KelvinLidZb/"
+],
+"external_refs": [],
+"world": [],
+"/Game/TwinPreset/Built/KelvinLid": false,
+"/Game/TwinPreset/Built/KelvinLidW": true,
+"/Game/TwinPreset/Kelvin_Lid": true,
+"/Game/TwinPreset/Kelvin_LidW": true,
+"/Game/TwinPreset/Bind/David_Brows_BuiltLid": true,
+"/Game/TwinPreset/Bind/David_Brows_BuiltLidW": true,
+"/Game/TwinPreset/Bind/David_Hair_BuiltLid": true,
+"/Game/TwinPreset/Bind/David_Hair_BuiltLidW": true
+}

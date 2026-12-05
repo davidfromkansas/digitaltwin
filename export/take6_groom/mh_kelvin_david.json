@@ -1,0 +1,7 @@
+{
+ "editing": true,
+ "params": "<Struct 'ImportFromDNAParams' (0x000002245D7E7440) {isolate_head_from_body: False, import_whole_rig: False, alignment_options: ScalingRotationTranslation}>",
+ "import": "<ImportErrorCode.SUCCESS: 13>",
+ "actor": "MetaHumanDefaultEditorPipelineActor_7",
+ "saved": true
+}

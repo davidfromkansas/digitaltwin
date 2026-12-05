@@ -1,0 +1,37 @@
+{
+ "mesh": "/Game/Twin6L2/Export_fit54t/David6_fit54t_Head.David6_fit54t_Head",
+ "asset": {
+  "head_shader_shader": "/MetaHumanCharacter/Materials/M_GrayTexture_Head.M_GrayTexture_Head",
+  "teeth_shader_shader": "/MetaHumanCharacter/Materials/M_GrayTexture_Teeth.M_GrayTexture_Teeth",
+  "saliva_shader_shader": "/MetaHumanCharacter/Materials/M_Hide.M_Hide",
+  "eyeLeft_shader_shader": "/MetaHumanCharacter/Materials/M_GrayTexture_Eyes.M_GrayTexture_Eyes",
+  "eyeRight_shader_shader": "/MetaHumanCharacter/Materials/M_GrayTexture_Eyes.M_GrayTexture_Eyes",
+  "eyeshell_shader_shader": "/MetaHumanCharacter/Materials/M_Hide.M_Hide",
+  "eyelashes_shader_shader": "/MetaHumanCharacter/Materials/M_Hide.M_Hide",
+  "eyeEdge_shader_shader": "/MetaHumanCharacter/Materials/M_Hide.M_Hide",
+  "cartilage_shader_shader": "/MetaHumanCharacter/Materials/M_Hide.M_Hide",
+  "head_LOD1_shader_shader": "/MetaHumanCharacter/Materials/M_GrayTexture_Head.M_GrayTexture_Head",
+  "head_LOD2_shader_shader": "/MetaHumanCharacter/Materials/M_GrayTexture_Head.M_GrayTexture_Head",
+  "eyelashes_HiLOD_shader_shader": "/MetaHumanCharacter/Materials/M_Hide.M_Hide",
+  "head_LOD3_shader_shader": "/MetaHumanCharacter/Materials/M_GrayTexture_Head.M_GrayTexture_Head",
+  "head_LOD4_shader_shader": "/MetaHumanCharacter/Materials/M_GrayTexture_Head.M_GrayTexture_Head",
+  "head_LOD57_shader_shader": "/MetaHumanCharacter/Materials/M_GrayTexture_Head.M_GrayTexture_Head"
+ },
+ "override": [
+  "/Game/Twin6Groom/M_DavidSkin.M_DavidSkin",
+  "/Game/Twin6Groom/M_DavidTeeth.M_DavidTeeth",
+  null,
+  "/Game/Twin6Groom/M_DavidEye.M_DavidEye",
+  "/Game/Twin6Groom/M_DavidEye.M_DavidEye",
+  null,
+  "/Game/Twin6Groom/M_DavidLash.M_DavidLash",
+  "/Game/Twin6Groom/M_DavidTear.M_DavidTear",
+  null,
+  "/Game/Twin6Groom/M_DavidSkin.M_DavidSkin",
+  "/Game/Twin6Groom/M_DavidSkin.M_DavidSkin",
+  "/Game/Twin6Groom/M_DavidLash.M_DavidLash",
+  "/Game/Twin6Groom/M_DavidSkin.M_DavidSkin",
+  "/Game/Twin6Groom/M_DavidSkin.M_DavidSkin",
+  "/Game/Twin6Groom/M_DavidSkin.M_DavidSkin"
+ ]
+}

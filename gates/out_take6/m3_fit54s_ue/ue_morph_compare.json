@@ -1,0 +1,74 @@
+{
+ "neutral": {
+  "mine": 0,
+  "unreal_head": 0,
+  "unreal_all_meshes": 0,
+  "max_weight_diff": 0,
+  "only_mine": [],
+  "only_unreal": []
+ },
+ "blink": {
+  "mine": 2,
+  "unreal_head": 2,
+  "unreal_all_meshes": 4,
+  "max_weight_diff": 0.0,
+  "only_mine": [],
+  "only_unreal": []
+ },
+ "jaw_open": {
+  "mine": 1,
+  "unreal_head": 1,
+  "unreal_all_meshes": 1,
+  "max_weight_diff": 0.0,
+  "only_mine": [],
+  "only_unreal": []
+ },
+ "smile": {
+  "mine": 7,
+  "unreal_head": 7,
+  "unreal_all_meshes": 9,
+  "max_weight_diff": 0.0,
+  "only_mine": [],
+  "only_unreal": []
+ },
+ "brows_up": {
+  "mine": 6,
+  "unreal_head": 6,
+  "unreal_all_meshes": 6,
+  "max_weight_diff": 0.0,
+  "only_mine": [],
+  "only_unreal": []
+ },
+ "look_left": {
+  "mine": 2,
+  "unreal_head": 2,
+  "unreal_all_meshes": 4,
+  "max_weight_diff": 0.0,
+  "only_mine": [],
+  "only_unreal": []
+ },
+ "pucker": {
+  "mine": 12,
+  "unreal_head": 12,
+  "unreal_all_meshes": 12,
+  "max_weight_diff": 0.0,
+  "only_mine": [],
+  "only_unreal": []
+ },
+ "smile_left": {
+  "mine": 3,
+  "unreal_head": 3,
+  "unreal_all_meshes": 4,
+  "max_weight_diff": 0.0,
+  "only_mine": [],
+  "only_unreal": []
+ },
+ "smile_jaw": {
+  "mine": 10,
+  "unreal_head": 10,
+  "unreal_all_meshes": 12,
+  "max_weight_diff": 0.0,
+  "only_mine": [],
+  "only_unreal": []
+ }
+}

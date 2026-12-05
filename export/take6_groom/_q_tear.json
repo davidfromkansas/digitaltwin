@@ -1,0 +1,64 @@
+{
+ "tear": {
+  "parent": "/MetaHumanCharacter/Lookdev_UHM/Eye/Materials/M_eye_lacrimal_fluid_unified.M_eye_lacrimal_fluid_unified",
+  "blend": "<BlendMode.BLEND_TRANSLUCENT: 2>",
+  "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+  "scalar": {
+   "Metallic": 1.0,
+   "FadeStart": 0.20000000298023224,
+   "FadeEnd": 0.5,
+   "Opacity": 0.014999999664723873,
+   "DepthOffset": 0.10000000149011612
+  },
+  "vector": {},
+  "tex": {},
+  "switch": []
+ },
+ "shadow": {
+  "parent": "/MetaHumanCharacter/Lookdev_UHM/Eye/Materials/M_eye_occlusion_unified.M_eye_occlusion_unified",
+  "blend": "<BlendMode.BLEND_TRANSLUCENT: 2>",
+  "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+  "scalar": {
+   "Blur Size": 0.12999999523162842,
+   "OuterBlur_Radius": 0.3190000057220459,
+   "OuterBlur_Hardness": 0.6669999957084656,
+   "InnerBlur_Hardness": 0.8037999868392944,
+   "InnerBlur_Radius": 0.298799991607666,
+   "TopBlur_Hardness": 0.7799999713897705,
+   "TopBlur_Radius": 0.33000001311302185,
+   "BottomBlur_Hardness": 0.73403000831604,
+   "BottomBlur_Radius": 0.2624010145664215,
+   "OuterBlurBorder_Radius": 0.08799999952316284,
+   "OuterBlurBorder_Hardness": 0.11400000005960464,
+   "InnerBlurBorder_Hardness": 0.53329998254776,
+   "InnerBlurBorder_Radius": 0.17299999296665192,
+   "TopBlurBorder_Hardness": 0.5230000019073486,
+   "TopBlurBorder_Radius": 0.10999999940395355,
+   "BottomBlurBorder_Hardness": 0.3264000117778778,
+   "BottomBlurBorder_Radius": 0.14079999923706055,
+   "OuterShadow_Radius": 0.0,
+   "OuterShadow_Hardness": 0.0,
+   "InnerShadow_Hardness": 0.7080000042915344,
+   "InnerShadow_Radius": 0.2743990123271942,
+   "TopShadow_Hardness": 0.4864000082015991,
+   "TopShadow_Radius": 0.7504000067710876,
+   "BottomShadow_Hardness": 0.0,
+   "BottomShadow_Radius": 0.0,
+   "OuterShadowBorder_Radius": 0.10199999809265137,
+   "OuterShadowBorder_Hardness": 0.0,
+   "InnerShadowBorder_Hardness": 0.38240599632263184,
+   "InnerShadowBorder_Radius": 0.20440000295639038,
+   "TopShadowBorder_Hardness": 0.0,
+   "TopShadowBorder_Radius": 0.18440000712871552,
+   "BottomShadowBorder_Hardness": 0.0,
+   "BottomShadowBorder_Radius": 0.05000000074505806,
+   "ShadowMultiply": 0.11999999731779099
+  },
+  "vector": {
+   "Blur color": "<Struct 'LinearColor' (0x00000270EA56E0A0) {r: 1.000000, g: 0.904661, b: 0.896269, a: 1.000000}>",
+   "ShadowTint": "<Struct 'LinearColor' (0x00000270EA56CF20) {r: 0.901042, g: 0.901042, b: 0.901042, a: 1.000000}>"
+  },
+  "tex": {},
+  "switch": []
+ }
+}

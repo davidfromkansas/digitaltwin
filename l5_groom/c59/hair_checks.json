@@ -1,0 +1,23 @@
+{
+ "288": {
+  "iou": 0.53,
+  "area_ratio": 1.25,
+  "hairline_y_cap": 455,
+  "hairline_y_rend": 438,
+  "hairline_diff_mm": -7.1
+ },
+ "408": {
+  "iou": 0.62,
+  "area_ratio": 1.23,
+  "hairline_y_cap": 380,
+  "hairline_y_rend": 385,
+  "hairline_diff_mm": 1.6
+ },
+ "440": {
+  "iou": 0.66,
+  "area_ratio": 1.19,
+  "hairline_y_cap": 436,
+  "hairline_y_rend": 435,
+  "hairline_diff_mm": -0.4
+ }
+}

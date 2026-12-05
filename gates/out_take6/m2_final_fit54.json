@@ -1,0 +1,123 @@
+{
+ "milestone": "M2_Shape",
+ "layer": "L1",
+ "tag": "fit54",
+ "numeric_pass": true,
+ "visual_review": "pending (grey-model review by a person is required before M2 is frozen)",
+ "checks": {
+  "eye_symmetry_within_2mm": {
+   "dx_mm": 0.91,
+   "dy_mm": 1.71,
+   "dz_mm": 1.83,
+   "midline_x_mm": -0.49,
+   "pass": true
+  },
+  "ipd_55_78mm": {
+   "ipd_mm": 60.92,
+   "pass": true
+  },
+  "face_width_and_jaw": {
+   "face_w_err_pct": 2.92,
+   "jaw_nme_pct": 5.19,
+   "pass": true
+  },
+  "nose_proportions": {
+   "nose_len_err_pct": 3.23,
+   "nose_nme_pct": 2.85,
+   "pass": true
+  },
+  "mouth_proportions": {
+   "mouth_w_err_pct": 0.61,
+   "mouth_nme_pct": 1.6,
+   "pass": true
+  },
+  "eye_contour": {
+   "eyes_nme_pct": 2.85,
+   "clay_eyes_nme_pct": 2.12,
+   "pass": true
+  },
+  "heldout_depth": {
+   "verts": 10394,
+   "frames": 56,
+   "median_abs_mm": 0.42,
+   "p90_abs_mm": 1.48,
+   "p98_abs_mm": 3.53,
+   "bias_mm": -0.0,
+   "pass": true
+  },
+  "cross_view_3_frames": {
+   "pass": true
+  },
+  "eye_aperture": {
+   "fit54_L": {
+    "h": 31.0,
+    "w": 83.0,
+    "ratio": 0.373,
+    "h_err_pct": 0.0,
+    "w_err_pct": 0.0,
+    "iou": 0.77
+   },
+   "fit54_R": {
+    "h": 34.0,
+    "w": 98.0,
+    "ratio": 0.347,
+    "h_err_pct": 6.2,
+    "w_err_pct": -3.9,
+    "iou": 0.717
+   },
+   "pass": true
+  },
+  "far_side_silhouette": {
+   "438": {
+    "rows": 202,
+    "mean_abs_pct": 3.0,
+    "p90_abs_pct": 4.01,
+    "bias_pct": -3.01
+   },
+   "254": {
+    "rows": 183,
+    "mean_abs_pct": 1.8,
+    "p90_abs_pct": 2.51,
+    "bias_pct": 1.51
+   },
+   "pass": true
+  },
+  "mesh_integrity": {
+   "folds_base": 66,
+   "folds_fit": 77,
+   "new_folds": 20,
+   "stretch_p1": 0.64,
+   "stretch_p99": 1.3,
+   "seam_pairs": 367,
+   "seam_split_max_mm": 0.0,
+   "seam_split_gt_0p05mm": 0,
+   "pass": true
+  },
+  "lower_nose_smoothness": {
+   "verts": 1423,
+   "rough_med_mm": 0.03,
+   "rough_p95_mm": 0.109,
+   "dihedral_change_p95_deg": 7.5,
+   "dihedral_change_gt30": 3,
+   "pass": true
+  },
+  "lip_profile_vs_scan": {
+   "x-10mm": {
+    "med_abs": 0.24,
+    "p90_abs": 0.71,
+    "max_abs": 3.42
+   },
+   "x+0mm": {
+    "med_abs": 0.42,
+    "p90_abs": 0.97,
+    "max_abs": 3.82
+   },
+   "x+10mm": {
+    "med_abs": 0.25,
+    "p90_abs": 0.92,
+    "max_abs": 4.01
+   },
+   "pass": true
+  }
+ }
+}

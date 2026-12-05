@@ -1,0 +1,40 @@
+{
+ "skm_Body": "/Game/TwinPreset/Built/KelvinLidZb/Body/SKM_Kelvin_LidZb_BodyMesh.SKM_Kelvin_LidZb_BodyMesh",
+ "skm_Face": "/Game/TwinPreset/Built/KelvinLidZb/Face/SKM_Kelvin_LidZb_FaceMesh.SKM_Kelvin_LidZb_FaceMesh",
+ "eyes": [
+  [
+   153.04416977495592,
+   10.466172911029542,
+   167.26695974194593
+  ],
+  [
+   146.99967658112666,
+   10.427929537910009,
+   167.38399486391884
+  ]
+ ],
+ "mats": [
+  "head_shader_shader=MID_MI_Face_Skin_Baked_LOD0_0",
+  "teeth_shader_shader=MI_Teeth_Baked",
+  "saliva_shader_shader=M_Hide",
+  "eyeLeft_shader_shader=MI_EyeL_Baked",
+  "eyeRight_shader_shader=MI_EyeR_Baked",
+  "eyeshell_shader_shader=MI_Face_EyeShell",
+  "eyelashes_shader_shader=MI_Face_Eyelashes",
+  "eyeEdge_shader_shader=MI_Face_LacrimalFluid",
+  "cartilage_shader_shader=M_Hide",
+  "head_LOD1_shader_shader=MID_MI_Face_Skin_Baked_LOD1_0",
+  "head_LOD2_shader_shader=MID_MI_Face_Skin_Baked_LOD2_0",
+  "eyelashes_HiLOD_shader_shader=MI_Face_EyelashesHiLODs",
+  "head_LOD3_shader_shader=MID_MI_Face_Skin_Baked_LOD3_0",
+  "head_LOD4_shader_shader=MID_MI_Face_Skin_Baked_LOD4_0",
+  "head_LOD57_shader_shader=MID_MI_Face_Skin_Baked_LOD5to7_0"
+ ],
+ "skm_SkeletalMesh": "/Game/TwinPreset/Built/KelvinLidZb/Clothing/Kelvin_LidZb_Outfits.Kelvin_LidZb_Outfits",
+ "groom_Hair": "Hair_S_CurlyFade",
+ "groom_Eyebrows": "Eyebrows_M_Wide",
+ "groom_Fuzz": "Peachfuzz_M_Thin",
+ "groom_Eyelashes": "Eyelashes_S_Sparse",
+ "groom_Mustache": "Mustache_S_Curly",
+ "groom_Beard": "Goatee_S_ChinStrap"
+}

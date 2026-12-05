@@ -1,0 +1,100 @@
+{
+ "imported": [
+  "/Game/Twin6Groom/David_Lashes.David_Lashes"
+ ],
+ "class": "GroomAsset",
+ "groups_err": "'HairGroupInfoWithVisibility' object has no attribute 'num_curves'",
+ "skm": [
+  {
+   "path": "/Game/Twin6L2/Export_fit48/David6_fit48_Head.David6_fit48_Head",
+   "origin": [
+    1.1,
+    1.5,
+    154.5
+   ],
+   "ext": [
+    17.3,
+    12.8,
+    19.1
+   ]
+  },
+  {
+   "path": "/Game/Twin6L2/Export_fit53/David6_fit53_Head.David6_fit53_Head",
+   "origin": [
+    0.0,
+    2.1,
+    154.2
+   ],
+   "ext": [
+    17.5,
+    12.2,
+    19.5
+   ]
+  },
+  {
+   "path": "/Game/Twin6L2/Export_fit54s/David6_fit54s_Head.David6_fit54s_Head",
+   "origin": [
+    0.0,
+    2.1,
+    154.2
+   ],
+   "ext": [
+    17.5,
+    12.2,
+    19.5
+   ]
+  },
+  {
+   "path": "/Game/Twin6L2/Export_fit54t/David6_fit54t_Head.David6_fit54t_Head",
+   "origin": [
+    0.0,
+    2.1,
+    154.2
+   ],
+   "ext": [
+    17.5,
+    12.2,
+    19.5
+   ]
+  },
+  {
+   "path": "/Game/Twin6L2/Export_fit54u/David6_fit54u_Head.David6_fit54u_Head",
+   "origin": [
+    0.0,
+    2.1,
+    154.2
+   ],
+   "ext": [
+    17.5,
+    12.2,
+    19.5
+   ]
+  },
+  {
+   "path": "/Game/Twin6L2/Export_fit54u/David6_fit54u_Head_L0.David6_fit54u_Head_L0",
+   "origin": [
+    0.0,
+    2.1,
+    154.2
+   ],
+   "ext": [
+    17.5,
+    12.2,
+    19.5
+   ]
+  },
+  {
+   "path": "/Game/Twin6L2/L1_fit43/L1_fit43.L1_fit43",
+   "origin": [
+    1.2,
+    1.5,
+    154.5
+   ],
+   "ext": [
+    17.3,
+    12.8,
+    19.1
+   ]
+  }
+ ]
+}

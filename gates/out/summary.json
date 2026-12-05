@@ -1,0 +1,14 @@
+{
+  "M2": {
+    "pass": false,
+    "report": "C:\\Users\\Administrator\\repos\\metahuman-twin\\gates\\out\\m2_report.json"
+  },
+  "M4": {
+    "pass": false,
+    "report": "C:\\Users\\Administrator\\repos\\metahuman-twin\\gates\\out\\m4_report.json"
+  },
+  "M5": {
+    "pass": false,
+    "report": "C:\\Users\\Administrator\\repos\\metahuman-twin\\gates\\out\\m5_report.json"
+  }
+}

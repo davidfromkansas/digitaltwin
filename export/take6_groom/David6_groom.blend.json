@@ -1,0 +1,26 @@
+{
+ "armature": "root",
+ "bone": "head",
+ "grooms": {
+  "brows_groom": 3400,
+  "hair_groom": 117911,
+  "lash_band": 3120
+ },
+ "world_shift_m": 1.8189894035458565e-12,
+ "meshes": {
+  "David6_fit54t_Head.001": [
+   34659,
+   859
+  ],
+  "lash_band": [
+   3120,
+   0
+  ]
+ },
+ "bones": 874,
+ "packed": [
+  "David_Eyes_Ideal.png",
+  "David_Eyes_Ideal.png.001",
+  "skin_groom.png"
+ ]
+}

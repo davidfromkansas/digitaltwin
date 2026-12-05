@@ -1,0 +1,120 @@
+{
+ "milestone": "M2_Shape",
+ "layer": "L1",
+ "tag": "fit47",
+ "numeric_pass": false,
+ "visual_review": "pending (grey-model review by a person is required before M2 is frozen)",
+ "checks": {
+  "eye_symmetry_within_2mm": {
+   "dx_mm": 0.93,
+   "dy_mm": 1.71,
+   "dz_mm": 1.83,
+   "midline_x_mm": -0.49,
+   "pass": true
+  },
+  "ipd_55_78mm": {
+   "ipd_mm": 60.92,
+   "pass": true
+  },
+  "face_width_and_jaw": {
+   "face_w_err_pct": 4.43,
+   "jaw_nme_pct": 5.29,
+   "pass": true
+  },
+  "nose_proportions": {
+   "nose_len_err_pct": 3.28,
+   "nose_nme_pct": 2.98,
+   "pass": true
+  },
+  "mouth_proportions": {
+   "mouth_w_err_pct": 1.24,
+   "mouth_nme_pct": 1.81,
+   "pass": true
+  },
+  "eye_contour": {
+   "eyes_nme_pct": 2.82,
+   "clay_eyes_nme_pct": 2.06,
+   "pass": true
+  },
+  "heldout_depth": {
+   "verts": 10418,
+   "frames": 56,
+   "median_abs_mm": 0.42,
+   "p90_abs_mm": 1.47,
+   "p98_abs_mm": 3.29,
+   "bias_mm": -0.0,
+   "pass": true
+  },
+  "cross_view_3_frames": {
+   "pass": true
+  },
+  "eye_aperture": {
+   "fit47_L": {
+    "h": 31.0,
+    "w": 82.0,
+    "ratio": 0.378,
+    "h_err_pct": 0.0,
+    "w_err_pct": -1.2,
+    "iou": 0.776
+   },
+   "fit47_R": {
+    "h": 34.0,
+    "w": 99.0,
+    "ratio": 0.343,
+    "h_err_pct": 6.2,
+    "w_err_pct": -2.9,
+    "iou": 0.717
+   },
+   "pass": true
+  },
+  "far_side_silhouette": {
+   "438": {
+    "rows": 202,
+    "mean_abs_pct": 3.02,
+    "p90_abs_pct": 4.01,
+    "bias_pct": -3.01
+   },
+   "254": {
+    "rows": 183,
+    "mean_abs_pct": 1.85,
+    "p90_abs_pct": 3.01,
+    "bias_pct": 1.51
+   },
+   "pass": false
+  },
+  "mesh_integrity": {
+   "folds_base": 66,
+   "folds_fit": 75,
+   "new_folds": 18,
+   "stretch_p1": 0.64,
+   "stretch_p99": 1.29,
+   "pass": true
+  },
+  "lower_nose_smoothness": {
+   "verts": 1423,
+   "rough_med_mm": 0.03,
+   "rough_p95_mm": 0.109,
+   "dihedral_change_p95_deg": 7.5,
+   "dihedral_change_gt30": 3,
+   "pass": true
+  },
+  "lip_profile_vs_scan": {
+   "x-10mm": {
+    "med_abs": 0.2,
+    "p90_abs": 0.67,
+    "max_abs": 2.43
+   },
+   "x+0mm": {
+    "med_abs": 0.42,
+    "p90_abs": 0.97,
+    "max_abs": 2.35
+   },
+   "x+10mm": {
+    "med_abs": 0.29,
+    "p90_abs": 0.93,
+    "max_abs": 4.02
+   },
+   "pass": true
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "views": {
+  "288": {
+   "R": {
+    "capture": {
+     "iris": [
+      -43.4,
+      -12.9,
+      -12.6
+     ],
+     "sclera": [
+      -13.9,
+      -9.1,
+      -8.6
+     ]
+    },
+    "render": {
+     "iris": [
+      -42.8,
+      -15.2,
+      -10.7
+     ],
+     "sclera": [
+      -7.9,
+      -12.4,
+      -6.6
+     ]
+    },
+    "iris_dE": 3.0,
+    "sclera_dE": 7.1,
+    "box_dE": 12.2,
+    "centre_err": 0.138,
+    "diam_err_pct": 9.1
+   },
+   "L": {
+    "capture": {
+     "iris": [
+      -38.3,
+      -13.0,
+      -12.8
+     ],
+     "sclera": [
+      -25.3,
+      -9.2,
+      -8.5
+     ]
+    },
+    "render": {
+     "iris": [
+      -46.8,
+      -14.7,
+      -10.5
+     ],
+     "sclera": [
+      -30.0,
+      -16.4,
+      -12.0
+     ]
+    },
+    "iris_dE": 9.0,
+    "sclera_dE": 9.3,
+    "box_dE": 16.7,
+    "centre_err": 0.083,
+    "diam_err_pct": 22.4
+   }
+  },
+  "408": {
+   "R": {
+    "capture": {
+     "iris": [
+      -41.2,
+      -14.7,
+      -10.7
+     ],
+     "sclera": [
+      -11.7,
+      -14.3,
+      -9.4
+     ]
+    },
+    "render": {
+     "iris": [
+      -52.0,
+      -20.5,
+      -13.3
+     ],
+     "sclera": [
+      -12.6,
+      -24.5,
+      -13.5
+     ]
+    },
+    "iris_dE": 12.5,
+    "sclera_dE": 11.0,
+    "box_dE": 13.3,
+    "centre_err": 0.03,
+    "diam_err_pct": 1.0
+   },
+   "L": {
+    "capture": {
+     "iris": [
+      -43.8,
+      -15.0,
+      -14.6
+     ],
+     "sclera": [
+      -25.4,
+      -12.3,
+      -10.0
+     ]
+    },
+    "render": {
+     "iris": [
+      -50.3,
+      -20.4,
+      -13.0
+     ],
+     "sclera": [
+      -15.4,
+      -22.7,
+      -12.1
+     ]
+    },
+    "iris_dE": 8.6,
+    "sclera_dE": 14.6,
+    "box_dE": 15.1,
+    "centre_err": 0.055,
+    "diam_err_pct": 1.2
+   }
+  }
+ },
+ "iris_dE_worst": 12.5,
+ "iris_dE_mean": 8.28,
+ "sclera_dE_worst": 14.6,
+ "sclera_dE_mean": 10.5,
+ "box_dE_worst": 16.7,
+ "box_dE_mean": 14.33,
+ "centre_err_worst": 0.138,
+ "centre_err_mean": 0.08,
+ "diam_err_pct_worst": 22.4,
+ "diam_err_pct_mean": 8.43,
+ "checks": {
+  "iris_dE<=8": false,
+  "sclera_dE<=12": false,
+  "box_dE mean<=8": false,
+  "iris centre within 0.06 eye widths": false,
+  "iris diameter within 8%": false
+ },
+ "pass": false
+}

@@ -1,0 +1,177 @@
+{
+  "milestone": "M3_Rig",
+  "layer": "L2",
+  "pass": false,
+  "checks": {
+    "no_drift_from_l1": {
+      "pass": true,
+      "skin_p50_p95_p99_mm": [
+        0.0,
+        0.0,
+        0.38
+      ],
+      "max_drift_mm": 12.201
+    },
+    "eyeballs_stay_put_1p5mm": {
+      "pass": true,
+      "shift_mm": [
+        0.0,
+        0.0
+      ]
+    },
+    "bone_count_874": {
+      "pass": true,
+      "actual": 874
+    },
+    "blendshape_count_858": {
+      "pass": true,
+      "actual": 858
+    },
+    "blink_deforms": {
+      "pass": true,
+      "max_disp_mm": 14.59
+    },
+    "smile_deforms": {
+      "pass": true,
+      "max_disp_mm": 10.46
+    },
+    "jaw_open_deforms": {
+      "pass": true,
+      "max_disp_mm": 36.27
+    },
+    "surface_joints_under_their_skin": {
+      "pass": true,
+      "joints": 565,
+      "median_mm": 0.53,
+      "p95_mm": 1.89,
+      "max_mm": 3.75,
+      "worst": [
+        [
+          "FACIAL_L_12IPV_ForeheadIn12",
+          3.75
+        ],
+        [
+          "FACIAL_R_LipCorner3",
+          3.56
+        ],
+        [
+          "FACIAL_L_LipCorner3",
+          3.44
+        ],
+        [
+          "FACIAL_C_Nose",
+          3.35
+        ],
+        [
+          "FACIAL_R_12IPV_LipLower4",
+          3.31
+        ]
+      ]
+    },
+    "eye_pivots_centred_1mm": {
+      "pass": true,
+      "dev_from_template_offset_mm": [
+        0.41,
+        0.43
+      ],
+      "offset_mm": [
+        [
+          0.43,
+          2.76,
+          -0.18
+        ],
+        [
+          -0.38,
+          3.0,
+          -0.05
+        ]
+      ]
+    },
+    "expressions_rig_driven": {
+      "pass": false,
+      "note": "not measured: the face rig is driven by RigLogic (DNA), which this Blender check does not evaluate; the single-bone poses rendered here are not real expressions"
+    }
+  },
+  "metrics": {
+    "bone_count": 874,
+    "blendshape_count": 858,
+    "mean_drift_mm": 0.034,
+    "max_drift_mm": 12.201,
+    "skin_drift_p50_p95_p99_mm": [
+      0.0,
+      0.0,
+      0.38
+    ],
+    "eye_centre_shift_mm": [
+      0.0,
+      0.0
+    ],
+    "eye_pivot_offset_mm": [
+      [
+        0.43,
+        2.76,
+        -0.18
+      ],
+      [
+        -0.38,
+        3.0,
+        -0.05
+      ]
+    ],
+    "expressions": {
+      "neutral": {
+        "controls_applied": [],
+        "max_disp_mm": 0.0,
+        "gaps_mm": {
+          "lip": 4.12,
+          "lid_L": 4.75,
+          "lid_R": 4.78
+        }
+      },
+      "blink": {
+        "controls_applied": [
+          "head_lod0_mesh__eye_blink_L",
+          "head_lod0_mesh__eye_blink_R",
+          "FACIAL_L_EyelidUpperA",
+          "FACIAL_L_EyelidUpperB",
+          "FACIAL_R_EyelidUpperA",
+          "FACIAL_R_EyelidUpperB"
+        ],
+        "max_disp_mm": 14.59,
+        "gaps_mm": {
+          "lip": 4.12,
+          "lid_L": 1.34,
+          "lid_R": 1.55
+        }
+      },
+      "smile": {
+        "controls_applied": [
+          "head_lod0_mesh__mouth_cornerPull_left",
+          "head_lod0_mesh__mouth_cornerPull_right",
+          "head_lod0_mesh__eye_cheekRaise_L",
+          "head_lod0_mesh__eye_cheekRaise_R",
+          "FACIAL_L_LipCorner",
+          "FACIAL_R_LipCorner"
+        ],
+        "max_disp_mm": 10.46,
+        "gaps_mm": {
+          "lip": 4.01,
+          "lid_L": 4.75,
+          "lid_R": 4.78
+        }
+      },
+      "jaw_open": {
+        "controls_applied": [
+          "head_lod0_mesh__jaw_open",
+          "FACIAL_C_Jaw"
+        ],
+        "max_disp_mm": 36.27,
+        "gaps_mm": {
+          "lip": 4.02,
+          "lid_L": 4.75,
+          "lid_R": 4.78
+        }
+      }
+    }
+  }
+}

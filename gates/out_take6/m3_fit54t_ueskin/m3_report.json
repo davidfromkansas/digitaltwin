@@ -1,0 +1,412 @@
+{
+  "milestone": "M3_Rig",
+  "layer": "L2",
+  "pass": true,
+  "checks": {
+    "no_drift_from_l1": {
+      "pass": true,
+      "skin_p50_p95_p99_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_drift_mm": 0.001
+    },
+    "eyeballs_stay_put_1p5mm": {
+      "pass": true,
+      "shift_mm": [
+        0.0,
+        0.0
+      ]
+    },
+    "bone_count_874": {
+      "pass": true,
+      "actual": 874
+    },
+    "blendshape_count_858": {
+      "pass": true,
+      "actual": 858
+    },
+    "blink_deforms": {
+      "pass": true,
+      "max_disp_mm": 14.59
+    },
+    "smile_deforms": {
+      "pass": true,
+      "max_disp_mm": 10.45
+    },
+    "jaw_open_deforms": {
+      "pass": true,
+      "max_disp_mm": 36.22
+    },
+    "surface_joints_under_their_skin": {
+      "pass": true,
+      "joints": 565,
+      "median_mm": 0.51,
+      "p95_mm": 1.64,
+      "max_mm": 3.75,
+      "worst": [
+        [
+          "FACIAL_L_12IPV_ForeheadIn12",
+          3.75
+        ],
+        [
+          "FACIAL_C_Nose",
+          3.25
+        ],
+        [
+          "FACIAL_L_CheekOuter3",
+          3.1
+        ],
+        [
+          "FACIAL_L_CheekInner2",
+          3.09
+        ],
+        [
+          "FACIAL_L_12IPV_ForeheadMid22",
+          2.74
+        ]
+      ]
+    },
+    "eye_pivots_centred_1mm": {
+      "pass": true,
+      "dev_from_template_offset_mm": [
+        0.41,
+        0.43
+      ],
+      "offset_mm": [
+        [
+          0.43,
+          2.76,
+          -0.18
+        ],
+        [
+          -0.38,
+          3.0,
+          -0.05
+        ]
+      ]
+    },
+    "expressions_rig_driven": {
+      "pass": true,
+      "controls": {
+        "neutral": {
+          "missing_controls": [],
+          "joints_moved": 0,
+          "blendshapes_active": 0,
+          "blendshape_weights": {}
+        },
+        "blink": {
+          "missing_controls": [],
+          "joints_moved": 250,
+          "blendshapes_active": 2,
+          "blendshape_weights": {
+            "eye_blink_L": 1.0,
+            "eye_blink_R": 1.0
+          }
+        },
+        "jaw_open": {
+          "missing_controls": [],
+          "joints_moved": 667,
+          "blendshapes_active": 1,
+          "blendshape_weights": {
+            "jaw_open": 1.0
+          }
+        },
+        "smile": {
+          "missing_controls": [],
+          "joints_moved": 678,
+          "blendshapes_active": 7,
+          "blendshape_weights": {
+            "eye_cheekRaise_L": 0.5,
+            "eye_cheekRaise_R": 0.5,
+            "mouth_cornerPull_left": 1.0,
+            "mouth_cornerPull_right": 1.0,
+            "mouth_cornerPull_cor": 1.0,
+            "McornerPull_EcheekRaise_L": 0.5,
+            "McornerPull_EcheekRaise_R": 0.5
+          }
+        },
+        "brows_up": {
+          "missing_controls": [],
+          "joints_moved": 372,
+          "blendshapes_active": 6,
+          "blendshape_weights": {
+            "brow_raiseIn_L": 1.0,
+            "brow_raiseIn_R": 1.0,
+            "brow_raiseOuter_left": 1.0,
+            "brow_raiseOuter_right": 1.0,
+            "brow_raise_L": 1.0,
+            "brow_raise_R": 1.0
+          }
+        },
+        "look_left": {
+          "missing_controls": [],
+          "joints_moved": 242,
+          "blendshapes_active": 2,
+          "blendshape_weights": {
+            "eye_lookLeft_L": 1.0,
+            "eye_lookLeft_R": 1.0
+          }
+        },
+        "pucker": {
+          "missing_controls": [],
+          "joints_moved": 482,
+          "blendshapes_active": 12,
+          "blendshape_weights": {
+            "mouth_lipsPurse_UL": 1.0,
+            "mouth_lipsPurse_UR": 1.0,
+            "mouth_lipsPurse_DL": 1.0,
+            "mouth_lipsPurse_DR": 1.0,
+            "mouth_funnel_UL": 1.0,
+            "mouth_funnel_UR": 1.0,
+            "mouth_funnel_DL": 1.0,
+            "mouth_funnel_DR": 1.0,
+            "Mpurse_Mfunnel_UL": 1.0,
+            "Mpurse_Mfunnel_UR": 1.0,
+            "Mpurse_Mfunnel_DL": 1.0,
+            "Mpurse_Mfunnel_DR": 1.0
+          }
+        },
+        "smile_left": {
+          "missing_controls": [],
+          "joints_moved": 550,
+          "blendshapes_active": 3,
+          "blendshape_weights": {
+            "eye_cheekRaise_L": 0.5,
+            "mouth_cornerPull_left": 1.0,
+            "McornerPull_EcheekRaise_L": 0.5
+          }
+        },
+        "smile_jaw": {
+          "missing_controls": [],
+          "joints_moved": 728,
+          "blendshapes_active": 10,
+          "blendshape_weights": {
+            "eye_cheekRaise_L": 0.5,
+            "eye_cheekRaise_R": 0.5,
+            "mouth_cornerPull_left": 1.0,
+            "mouth_cornerPull_right": 1.0,
+            "mouth_cornerPull_cor": 1.0,
+            "McornerPull_Jopen_L": 1.0,
+            "McornerPull_Jopen_R": 1.0,
+            "McornerPull_EcheekRaise_L": 0.5,
+            "McornerPull_EcheekRaise_R": 0.5,
+            "jaw_open": 1.0
+          }
+        }
+      },
+      "note": "RigLogic on the exported DNA; skin deformation computed locally, not in Unreal"
+    },
+    "expr_blink_closes_lids": {
+      "pass": true,
+      "lid_gap_mm": [
+        -1.08,
+        -1.31
+      ],
+      "autofit_ref": [
+        -0.71,
+        -0.77
+      ],
+      "limit": "closed, overlap <= 2 mm"
+    },
+    "expr_rest_lips_touch": {
+      "pass": true,
+      "lip_gap_mm": -0.66,
+      "autofit_ref": -0.43,
+      "limit": "-1.0 .. 0.3 mm"
+    },
+    "expr_jaw_open_range": {
+      "pass": true,
+      "lip_gap_mm": 27.26,
+      "autofit_ref": 28.89,
+      "limit": "within 25% of the auto-fit reference"
+    },
+    "expr_smile_range": {
+      "pass": true,
+      "corner_rise_mm": [
+        10.12,
+        10.73
+      ],
+      "width_change_mm": 14.02,
+      "autofit_ref": [
+        [
+          11.65,
+          11.38
+        ],
+        14.68
+      ],
+      "limit": "within 25% of the auto-fit reference"
+    },
+    "expr_brows_range": {
+      "pass": true,
+      "brow_rise_mm": 8.62,
+      "autofit_ref": 10.33,
+      "limit": "within 25% of the auto-fit reference"
+    },
+    "expr_look_range": {
+      "pass": true,
+      "yaw_deg": [
+        42.7,
+        37.5
+      ],
+      "autofit_ref": [
+        42.4,
+        37.6
+      ],
+      "limit": "within 5 deg of the auto-fit reference"
+    },
+    "expr_pucker_range": {
+      "pass": true,
+      "width_change_mm": -10.98,
+      "autofit_ref": -11.48,
+      "limit": "within 25% of the auto-fit reference"
+    },
+    "expr_smile_left_upper_lip_no_roll": {
+      "pass": true,
+      "rig": {
+        "ridge_p95_mm": 0.084,
+        "groove_p5_mm": -0.031,
+        "rms_mm": 0.04,
+        "strong_gt_0p15mm": 2
+      },
+      "autofit_ref": {
+        "ridge_p95_mm": 0.093,
+        "groove_p5_mm": -0.008,
+        "rms_mm": 0.052,
+        "strong_gt_0p15mm": 0
+      },
+      "limit": "groove_p5 >= -0.05 mm and <= 5 strongly bent vertices (auto-fit reference: -0.008 mm, 0)"
+    },
+    "expr_smile_jaw_upper_lip_no_roll": {
+      "pass": true,
+      "rig": {
+        "ridge_p95_mm": 0.048,
+        "groove_p5_mm": -0.021,
+        "rms_mm": 0.025,
+        "strong_gt_0p15mm": 0
+      },
+      "autofit_ref": {
+        "ridge_p95_mm": 0.1,
+        "groove_p5_mm": -0.032,
+        "rms_mm": 0.055,
+        "strong_gt_0p15mm": 0
+      },
+      "limit": "groove_p5 >= -0.05 mm and <= 5 strongly bent vertices (auto-fit reference: -0.032 mm, 0)"
+    },
+    "expr_jaw_open_upper_lip_no_roll": {
+      "pass": true,
+      "rig": {
+        "ridge_p95_mm": 0.055,
+        "groove_p5_mm": -0.006,
+        "rms_mm": 0.029,
+        "strong_gt_0p15mm": 0
+      },
+      "autofit_ref": {
+        "ridge_p95_mm": 0.104,
+        "groove_p5_mm": -0.008,
+        "rms_mm": 0.057,
+        "strong_gt_0p15mm": 0
+      },
+      "limit": "groove_p5 >= -0.05 mm and <= 5 strongly bent vertices (auto-fit reference: -0.008 mm, 0)"
+    },
+    "expr_smile_upper_lip_no_roll": {
+      "pass": true,
+      "rig": {
+        "ridge_p95_mm": 0.049,
+        "groove_p5_mm": -0.029,
+        "rms_mm": 0.027,
+        "strong_gt_0p15mm": 0
+      },
+      "autofit_ref": {
+        "ridge_p95_mm": 0.09,
+        "groove_p5_mm": -0.02,
+        "rms_mm": 0.051,
+        "strong_gt_0p15mm": 0
+      },
+      "limit": "groove_p5 >= -0.05 mm and <= 5 strongly bent vertices (auto-fit reference: -0.02 mm, 0)"
+    }
+  },
+  "metrics": {
+    "bone_count": 874,
+    "blendshape_count": 858,
+    "mean_drift_mm": 0.0,
+    "max_drift_mm": 0.001,
+    "skin_drift_p50_p95_p99_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "eye_centre_shift_mm": [
+      0.0,
+      0.0
+    ],
+    "eye_pivot_offset_mm": [
+      [
+        0.43,
+        2.76,
+        -0.18
+      ],
+      [
+        -0.38,
+        3.0,
+        -0.05
+      ]
+    ],
+    "expressions": {
+      "neutral": {
+        "controls_applied": [],
+        "max_disp_mm": 0.0,
+        "gaps_mm": {
+          "lip": 4.25,
+          "lid_L": 4.71,
+          "lid_R": 4.81
+        }
+      },
+      "blink": {
+        "controls_applied": [
+          "head_lod0_mesh__eye_blink_L",
+          "head_lod0_mesh__eye_blink_R",
+          "FACIAL_L_EyelidUpperA",
+          "FACIAL_L_EyelidUpperB",
+          "FACIAL_R_EyelidUpperA",
+          "FACIAL_R_EyelidUpperB"
+        ],
+        "max_disp_mm": 14.59,
+        "gaps_mm": {
+          "lip": 4.25,
+          "lid_L": 1.37,
+          "lid_R": 1.55
+        }
+      },
+      "smile": {
+        "controls_applied": [
+          "head_lod0_mesh__mouth_cornerPull_left",
+          "head_lod0_mesh__mouth_cornerPull_right",
+          "head_lod0_mesh__eye_cheekRaise_L",
+          "head_lod0_mesh__eye_cheekRaise_R",
+          "FACIAL_L_LipCorner",
+          "FACIAL_R_LipCorner"
+        ],
+        "max_disp_mm": 10.45,
+        "gaps_mm": {
+          "lip": 4.33,
+          "lid_L": 4.69,
+          "lid_R": 4.83
+        }
+      },
+      "jaw_open": {
+        "controls_applied": [
+          "head_lod0_mesh__jaw_open",
+          "FACIAL_C_Jaw"
+        ],
+        "max_disp_mm": 36.22,
+        "gaps_mm": {
+          "lip": 4.44,
+          "lid_L": 4.71,
+          "lid_R": 4.81
+        }
+      }
+    }
+  }
+}

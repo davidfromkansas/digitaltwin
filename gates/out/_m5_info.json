@@ -1,0 +1,13 @@
+{
+  "blend": "C:\\Users\\Administrator\\repos\\metahuman-twin\\export\\David_MetaHuman.blend",
+  "armature_bone_counts": [
+    874,
+    341
+  ],
+  "blendshape_count": 858,
+  "images_total": 12,
+  "images_packed": 12,
+  "missing_images": [],
+  "expression_drives_mesh": true,
+  "transparent_max_bounces": 128
+}

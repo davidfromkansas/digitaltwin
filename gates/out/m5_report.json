@@ -1,0 +1,97 @@
+{
+  "milestone": "M5_Assembly",
+  "pass": false,
+  "checks": {
+    "head_rig_874_bones": {
+      "pass": true,
+      "counts": [
+        874,
+        341
+      ]
+    },
+    "blendshapes_858": {
+      "pass": true,
+      "actual": 858
+    },
+    "all_textures_linked": {
+      "pass": true,
+      "total": 12,
+      "packed": 12,
+      "missing": []
+    },
+    "expression_controls_drive_face": {
+      "pass": true
+    },
+    "groom_transparency_bounces": {
+      "pass": true,
+      "bounces": 128
+    },
+    "likeness_precheck": {
+      "pass": false,
+      "overall_nme_pct": 6.14,
+      "nose_nme_pct": 10.89,
+      "jaw_nme_pct": 7.55,
+      "face_w_err_pct": 5.0,
+      "eye_ear_err_pct": 9.24,
+      "hair_iou": 0.433
+    }
+  },
+  "info": {
+    "blend": "C:\\Users\\Administrator\\repos\\metahuman-twin\\export\\David_MetaHuman.blend",
+    "armature_bone_counts": [
+      874,
+      341
+    ],
+    "blendshape_count": 858,
+    "images_total": 12,
+    "images_packed": 12,
+    "missing_images": [],
+    "expression_drives_mesh": true,
+    "transparent_max_bounces": 128
+  },
+  "landmarks": {
+    "detected": true,
+    "nme_pct": {
+      "overall": 6.14,
+      "eyes": 2.11,
+      "brows": 3.3,
+      "nose": 10.89,
+      "mouth": 5.76,
+      "jaw_contour": 7.55
+    },
+    "ratio_err_pct": {
+      "face_w": 5.0,
+      "jaw_w": 2.87,
+      "chin_y": 2.77,
+      "nose_len": 12.25,
+      "nose_w": 6.49,
+      "mouth_w": 5.16,
+      "mouth_y": 6.14,
+      "eye_ear": 9.24,
+      "brow_h": 1.76
+    },
+    "ref_ratios": {
+      "face_w": 2.254,
+      "jaw_w": 1.744,
+      "chin_y": 1.8688,
+      "nose_len": 1.0002,
+      "nose_w": 0.6691,
+      "mouth_w": 0.8544,
+      "mouth_y": 1.2732,
+      "eye_ear": 0.3571,
+      "brow_h": 0.3972
+    },
+    "rend_ratios": {
+      "face_w": 2.1412,
+      "jaw_w": 1.6939,
+      "chin_y": 1.8171,
+      "nose_len": 0.8777,
+      "nose_w": 0.6257,
+      "mouth_w": 0.8103,
+      "mouth_y": 1.195,
+      "eye_ear": 0.3241,
+      "brow_h": 0.4042
+    }
+  },
+  "review_pack": "C:\\Users\\Administrator\\repos\\metahuman-twin\\gates\\out\\m6_review_pack.jpg"
+}

@@ -1,0 +1,47 @@
+{
+ "neutral": {
+  "mine": 0,
+  "unreal_head": 0,
+  "max_weight_diff": 0
+ },
+ "blink": {
+  "mine": 2,
+  "unreal_head": 2,
+  "max_weight_diff": 0.0
+ },
+ "jaw_open": {
+  "mine": 1,
+  "unreal_head": 1,
+  "max_weight_diff": 0.0
+ },
+ "smile": {
+  "mine": 7,
+  "unreal_head": 7,
+  "max_weight_diff": 0.0
+ },
+ "brows_up": {
+  "mine": 6,
+  "unreal_head": 6,
+  "max_weight_diff": 0.0
+ },
+ "look_left": {
+  "mine": 2,
+  "unreal_head": 2,
+  "max_weight_diff": 0.0
+ },
+ "pucker": {
+  "mine": 12,
+  "unreal_head": 12,
+  "max_weight_diff": 0.0
+ },
+ "smile_left": {
+  "mine": 3,
+  "unreal_head": 3,
+  "max_weight_diff": 0.0
+ },
+ "smile_jaw": {
+  "mine": 10,
+  "unreal_head": 10,
+  "max_weight_diff": 0.0
+ }
+}

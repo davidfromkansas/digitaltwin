@@ -1,0 +1,63 @@
+{
+"eyeLeft": {
+"inner": [
+1.197,
+160.336,
+11.591
+],
+"outer": [
+4.758,
+160.749,
+10.63
+],
+"globe_edge": 1.478
+},
+"eyeRight": {
+"inner": [
+-1.515,
+160.486,
+11.532
+],
+"outer": [
+-4.826,
+160.967,
+10.334
+],
+"globe_edge": 1.665
+},
+"head_lod0_mesh": {
+"moved": 2701,
+"mm_p95_max": [
+3.14,
+3.68
+]
+},
+"eyeshell_lod0_mesh": {
+"moved": 451,
+"mm_p95_max": [
+3.17,
+3.65
+]
+},
+"eyelashes_lod0_mesh": {
+"moved": 1144,
+"mm_p95_max": [
+1.82,
+3.31
+]
+},
+"eyeEdge_lod0_mesh": {
+"moved": 230,
+"mm_p95_max": [
+5.22,
+5.58
+]
+},
+"cartilage_lod0_mesh": {
+"moved": 309,
+"mm_p95_max": [
+3.26,
+3.64
+]
+}
+}
