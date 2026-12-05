@@ -327,3 +327,10 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured (eyegate72, one eye):** cornea, iris, lid shadow pass. Eye white: L 39.3, 7.8 below skin, pinkness 9.6 pass; unevenness 9.2 fails (limit 9; was 11.1). Tear line continuity 0.48 fails (min 0.6). Lashes: coverage 51% fails (min 70%).
 **Visual verdict:** not passed. _corner72.jpg: the pale streak under the iris is gone on his right eye and fainter on his left; whites read as an even light grey, still darker toward the nose. _blink72.jpg, _expr72.jpg: lids and lashes hold together in open, half, full blink and six expressions.
 **Open:** nose-side eye white still darker (L about 25-34 against 55 at the temple side, with the lid shadow off too); tear line now thin and faint; closed-eye lashes broken below the lid line; brow hair blurs with brows down; pale skin patches above the eyes in the expression shots; soft fold above the inner corner.
+
+## Eye pass 75: tear line strengthened on its new seat (2026-12-04)
+**Changed (fit54u only):** tear line Opacity 0.022 (was 0.01; 0.03 read as a wide pale band and was not kept). skin_rough.png regenerated from the re-seated tear line.
+**Tried, not kept:** l3_eyes/lashline_shade.py, a thin dark band in the skin colour map along the upper lash roots (0.7 mm, 45%). No visible change from the front: that margin faces down under the brow fold. Skin map restored.
+**Measured (eyegate75, one eye; the render includes the not-kept band, which did not show):** cornea, iris, lid shadow, tear line (continuity 0.75, min 0.6) pass. Eye white unevenness 9.3 fails (limit 9). Lashes coverage 51% fails (min 70%).
+**Visual verdict:** not passed. _corner75.jpg: a thin moist line along the lower lid rim, no band on the eye white. Lashes over the eye white still read as separate ticks.
+**Open:** as pass 72, minus the tear line.
