@@ -2136,6 +2136,18 @@
   "rendered_utc": "2026-12-04T23:51Z"
  },
  {
+  "piece": "eyes_gate_sheet",
+  "pass": 71,
+  "file": "status/img/eyes_gate_sheet_71.jpg",
+  "rendered_utc": "2026-12-05T00:07Z"
+ },
+ {
+  "piece": "eyes_gate_sheet",
+  "pass": 72,
+  "file": "status/img/eyes_gate_sheet_72.jpg",
+  "rendered_utc": "2026-12-05T00:09Z"
+ },
+ {
   "piece": "eyes_vs_reference",
   "pass": 12,
   "file": "status/img/eyes_vs_reference_12.jpg",
@@ -2514,6 +2526,12 @@
   "rendered_utc": "2026-12-04T23:52Z"
  },
  {
+  "piece": "eye_corners",
+  "pass": 72,
+  "file": "status/img/eye_corners_72.jpg",
+  "rendered_utc": "2026-12-05T00:10Z"
+ },
+ {
   "piece": "eye_blink",
   "pass": 19,
   "file": "status/img/eye_blink_19.jpg",
@@ -2628,6 +2646,12 @@
   "rendered_utc": "2026-12-04T23:55Z"
  },
  {
+  "piece": "eye_blink",
+  "pass": 72,
+  "file": "status/img/eye_blink_72.jpg",
+  "rendered_utc": "2026-12-05T00:13Z"
+ },
+ {
   "piece": "eye_expressions",
   "pass": 36,
   "file": "status/img/eye_expressions_36.jpg",
@@ -2638,6 +2662,12 @@
   "pass": 50,
   "file": "status/img/eye_expressions_50.jpg",
   "rendered_utc": "2026-12-04T22:37Z"
+ },
+ {
+  "piece": "eye_expressions",
+  "pass": 72,
+  "file": "status/img/eye_expressions_72.jpg",
+  "rendered_utc": "2026-12-05T00:15Z"
  },
  {
   "piece": "eyes_features",
