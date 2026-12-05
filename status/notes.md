@@ -368,3 +368,6 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured (eyegate97, one eye):** cornea, iris (L 8.7, pupil darker by 8.7), lid shadow, tear line (continuity 0.75) pass. Eye white fails on unevenness only (9.34, limit 9; L 39.7, 7.4 below skin). Lashes fail on coverage only (50%, min 70%).
 **Visual verdict:** not passed. _blink97.jpg: lids close fully, lashes follow the lid; at full blink the lashes show as broken dashes 1-2 mm below the lid line (close-up only). _expr97.jpg: all six expressions hold together; brows follow the skin; no pale patches.
 **Open:** closed-eye lashes in close-up (three fixes tried, cause not found); eye-white unevenness; lash coverage vs the "subtle lashes" brief (a denser set passed at 72% and looked worse); soft fold above the inner corner; eyes round at full widen.
+
+## Gate limits stay as set (2026-12-04)
+3D Modeling, relaying David's position: numbers are evidence only, and limits we set ourselves are not moved to turn a fail into a pass. Lash coverage minimum stays 70% and eye-white unevenness limit stays 9; both keep being reported as failing, with the reason (short subtle lashes; shading from the upper lid and nose). Lashes stay short and subtle, not denser. David's own look at the renders decides the eyes.
