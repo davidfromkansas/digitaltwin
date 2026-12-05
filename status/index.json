@@ -2340,6 +2340,12 @@
   "rendered_utc": "2026-12-05T04:04Z"
  },
  {
+  "piece": "eyes_vs_reference",
+  "pass": 139,
+  "file": "status/img/eyes_vs_reference_139.jpg",
+  "rendered_utc": "2026-12-05T04:28Z"
+ },
+ {
   "piece": "eye_corners",
   "pass": 2,
   "file": "status/img/eye_corners_2.jpg",
@@ -2914,6 +2920,12 @@
   "pass": 129,
   "file": "status/img/eye_blink_129.jpg",
   "rendered_utc": "2026-12-05T02:25Z"
+ },
+ {
+  "piece": "eye_blink",
+  "pass": 138,
+  "file": "status/img/eye_blink_138.jpg",
+  "rendered_utc": "2026-12-05T04:28Z"
  },
  {
   "piece": "eye_expressions",
