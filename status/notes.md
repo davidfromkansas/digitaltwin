@@ -334,3 +334,9 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured (eyegate75, one eye; the render includes the not-kept band, which did not show):** cornea, iris, lid shadow, tear line (continuity 0.75, min 0.6) pass. Eye white unevenness 9.3 fails (limit 9). Lashes coverage 51% fails (min 70%).
 **Visual verdict:** not passed. _corner75.jpg: a thin moist line along the lower lid rim, no band on the eye white. Lashes over the eye white still read as separate ticks.
 **Open:** as pass 72, minus the tear line.
+
+## Hair pass 91: less lean, softer tuft ends, hairline band less red (2026-12-04)
+**Changed:** groom.py gained FRONT_LF / TOP_LF (sideways sweep, now 0.6, was 1.0) and TIP_OPEN (0.6: locks spread again toward the tip). OUT_W 0 (was 4 mm). Run: FRONT_UP=0.75 FRONT_BACK=0.4 FRONT_HF=0.7 TOP_H=1.3 OUT_W=0 CLUMP=0.62 FRONT_LF=0.6 TOP_LF=0.6 TIP_OPEN=0.6 groom.py 100000 600 3 9 (saved hair_groom_91.npz; pass 88 is hair_groom_88.npz). New l5_groom/scalp_neutral.py: scalp shading in the skin colour map pulled from dark red-brown to a neutral dark (original kept as skin_groom_prehue.png).
+**Measured:** none; no scripted hair check rerun.
+**Visual verdict:** not passed. _ue_sheet91.jpg, _hair91_cmp.jpg: the top leans less to his left and the tuft ends are softer from the front; the front hairline band is less red, a faint one remains. From the sides the top and back still end in separate spikes; the hair over the temples hangs wider than in the photo; fade still starts slightly higher on his left.
+**Next:** side-view spikes, temple width, fade height on his left.
