@@ -494,3 +494,9 @@ Notes for these passes were written to the wrong copy of this file and lost; rew
 
 - 2026-12-05 David on the side fade in Unreal: "Fade reads natural". Approval of the side fade only (not top front, hairline or the rest of the hair).
 - 2026-12-05 David sent three photos of his real eyes: "they feel closer to kelvins tbh"; "both my eyes are diff sizes -- so use my right (your left) one"; "dont aim for complete exactness. just they style of my eye is fine. you can infer where is needed". Kelvin lid shape taken forward, opening narrowed toward his photos (fit54w, experiment copy).
+
+### Pass 141 (2026-12-05) Kelvin lids, opening narrowed toward David's right eye (fit54w, /Game/TwinPreset/Kelvin_LidW, built KelvinLidW)
+**Changed:** kelvin_lids.py gained a vertical scale of the Kelvin lids about the eye centre (upper 0.78, lower 0.9), same 15-30 mm blend; DNA fit54w from fit54u; imported, rigged, textured and built as a separate copy. Dressed as David (hair, brows, colour map, shine settings), Kelvin eye materials, stock Sparse lashes at 0.6 length.
+**Visual verdict:** not passed. _kw141.jpg (David's direct-gaze photo; face open/closed; eyes open, half, full blink). Opening narrower than pass 140, lid edge visible, lashes whole on the lid edge through the blink, lids close cleanly. Faults: no visible upper-lid crease (photo has a low one); pale skin patches above and around the lids (David's colour map on moved lid skin); David's left eye smaller and lower than his right (right eye not mirrored yet); iris lighter brown than the photo.
+**Not run:** eye gates, six expressions, post-build shape measurement.
+**Next:** David's read of the lid style; then crease, pale patches, mirror the right eye, gates and expressions. fit54t and the current twin untouched.
