@@ -397,3 +397,9 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured:** none; eye gates not run on the cards.
 **Visual verdict:** not decided, David's call. _blink113.jpg (= _lashcmp113.jpg): left our strands, right stock mesh; rows close-up open, close-up closed, face distance open, face distance closed. Stock: closed eye shows whole lashes with no broken dashes and reads as lashes at face distance, but in clumps with gaps, longer and thicker than his; open eye has heavier strokes over the eye white at the nose end of his left eye. Strands: finer and subtler open, broken dashes closed in close-up, nearly invisible closed at face distance.
 **Open:** stock cards cannot be thinned or evened further in the texture alone (the card layout sets the clumps); next step if chosen is editing the card mesh on the copy.
+
+## Eye pass 114: David's reference eye photo beside ours (2026-12-04)
+**Changed:** nothing; comparison only. _eyecmp114.jpg: David's reference photo (top) and our left eye at the same framing (Unreal, fit54u copy, strands).
+**Measured:** none.
+**Visual verdict:** far from the reference. Gaps: skin has no pores, creases or colour variation (our own flat skin material, not MetaHuman's detailed skin shader); lower lid rim has no thickness or wet pink margin; lashes are short black flecks vs long fine tapered lashes; cornea shows one dot highlight vs room reflections, iris fibres too bright and orange, hard iris edge; eye white grey with hard glossy patches; inner corner flat; upper-lid fold edge hard; render grainy.
+**Open:** the reference differs from current targets (brighter whites, longer lashes, taller opening); asked David whether it is a quality bar only or also the look.
