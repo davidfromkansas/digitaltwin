@@ -384,3 +384,16 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Mistake caught:** after the brow re-import the binding step ran before the editor was ready and the brows fell back to the head bone (hidden under the skin with brows down, _expr102). Re-created and re-assigned; _expr103 shows them following. brow_pass.sh waits longer now.
 **Visual verdict:** not passed. _ue_sheet103.jpg, _expr103.jpg. Brow weight and length close to the front photo; hairline band less red but still a darker band than his photo; faint grey cast on the bare fade skin from the side.
 **Open:** closed-eye lashes in close-up; eye-white unevenness; lash coverage; inner-corner fold and round wide eyes (wait on David); tuft ends sharper than photos.
+
+## Eye passes 105-108: closed-eye lashes via simulated blink line, not kept (2026-12-04)
+**Changed (experimental, reverted):** l5_groom/lash_even.py (even root spacing) and l5_groom/lash_blinkline.py (shift neutral roots so the roots carried to full blink by their lid triangle sit on one smooth line; options: share of shift W, BL_ZONLY height-only).
+**Measured (simulation only):** closed root height error 0.49 mm -> 0.006 mm mean per eye; roots moved p50 0.67 mm, max 2.5 mm at full shift. Eye gates not rerun.
+**Visual verdict:** not kept. _blink105 (full shift), _blink106 (half), _blink107 (height only), _blink108 (0.7): full blink close-up still shows clumps and broken pieces below the lid seam in all four; 107 also left strands on the brow fold above the left eye, and the larger shifts thinned the open-eye fringe. So the triangle-carry simulation does not predict what Unreal's binding does in the blink. Pass 53 lashes restored and re-attached (_blink109 to confirm).
+**Open:** closed-eye lashes in close-up (cause not found; five routes tried); eye-white unevenness 9.34 (limit 9) and lash coverage 50% (min 70%) still fail, limits unchanged.
+**Also:** sent David (via 3D Modeling) the list of 16 eye/eyelid sources, all marked as search-excerpt only.
+
+## Eye pass 113: stock MetaHuman lash mesh vs our strands, test only (2026-12-04)
+**Changed (test, fit54u review scene only; scene left on our strands):** stock lash cards re-trimmed in their texture (l3_eyes/lash_tex_ue.py keep 0.3, was 0.6; previous texture kept as David_Eyelashes_UE_p110.png). eye_params "lash": null shows the cards, {"groom": true} the strands (scripts/_ep_cards.json / _ep_strands.json). New l3_eyes/face_shot.sh for face-distance open/closed.
+**Measured:** none; eye gates not run on the cards.
+**Visual verdict:** not decided, David's call. _blink113.jpg (= _lashcmp113.jpg): left our strands, right stock mesh; rows close-up open, close-up closed, face distance open, face distance closed. Stock: closed eye shows whole lashes with no broken dashes and reads as lashes at face distance, but in clumps with gaps, longer and thicker than his; open eye has heavier strokes over the eye white at the nose end of his left eye. Strands: finer and subtler open, broken dashes closed in close-up, nearly invisible closed at face distance.
+**Open:** stock cards cannot be thinned or evened further in the texture alone (the card layout sets the clumps); next step if chosen is editing the card mesh on the copy.
