@@ -421,3 +421,10 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured:** none (eye gates not rerun; skin changed around the eye so earlier numbers are stale).
 **Visual verdict:** not passed. _eyecmp117.jpg: David's own tone and painted brows/hairline are back, with pores and fine creases over them; reads as skin at face distance and in close-up. Wrong: normal/cavity are Kelvin's (his forehead lines and nasolabial creases, 1024 px so soft in close-up); skin is shinier than before on forehead and nose; a glossy pink patch under the lower lid toward the nose (not traced); groom_ue_skin.py will reset the slot to M_DavidSkin if rerun.
 **Next:** trace the pink patch; tame shine; then stock short lash groom + peach fuzz; rerun eye gates.
+
+## Skin pass 118: pink patch traced, shine tamed (2026-12-04)
+**Changed (review scene, component overrides):** tear-duct blend piece (cartilage slot) hidden (M_Hide) via scripts/mh_slot_probe.py; MI_DavidSkinMH Roughness Global Multiply 1.18, Specular Global Multiply 0.75.
+**Cause of the pink patch:** the cartilage piece. On the fit54u copy it lies as a sheet over the lower lid toward the nose, not only in the inner corner; with the old flat skin it blended in, against the detailed skin it shows (flat pink with old material, wet sheet with the new one). Hidden for now; proper fix is reseating that mesh into the inner corner (same method as the tear line, l3_eyes/edge_follow.py).
+**Measured:** none; eye gates stale.
+**Visual verdict:** not passed. _eyecmp118.jpg: patch gone, lower lid reads with a thin moist rim; forehead/nose shine reduced to about the earlier level. Still: Kelvin's crease pattern, soft 1024 px detail in close-up, eye-white patches, lashes.
+**Next:** stock short lash groom (Eyelashes_S_Fine / S_Sparse / S_Thin) on the copy, peach fuzz, reseat cartilage, rerun eye gates.
