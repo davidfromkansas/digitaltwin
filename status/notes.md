@@ -371,3 +371,8 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 
 ## Gate limits stay as set (2026-12-04)
 3D Modeling, relaying David's position: numbers are evidence only, and limits we set ourselves are not moved to turn a fail into a pass. Lash coverage minimum stays 70% and eye-white unevenness limit stays 9; both keep being reported as failing, with the reason (short subtle lashes; shading from the upper lid and nose). Lashes stay short and subtle, not denser. David's own look at the renders decides the eyes.
+
+## Brow pass 99: darker brow hairs (2026-12-04)
+**Changed:** brow hair colour (M_DavidBrow base colour 0.13,0.10,0.085 -> 0.045,0.035,0.03) after putting the Unreal front view beside his front photo at face distance (_cmp98, _cmp99): ours read thin and pale, his are clearly dark. Strands unchanged (2410, 22 um); binding to the brow skin re-applied.
+**Visual verdict:** not passed. Brow weight now close to the photo. His brows run longer toward the temple in a thin arched tail; ours stop about above the outer edge of the iris.
+**Open:** brow tail length; reddish stubble band along the front hairline; eyes narrower than the photo with less iris showing (waits on David's eye-shape answer).
