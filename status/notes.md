@@ -340,3 +340,10 @@ Shallower lash angle (12 deg, was 25): closed-eye lashes still broken below the 
 **Measured:** none; no scripted hair check rerun.
 **Visual verdict:** not passed. _ue_sheet91.jpg, _hair91_cmp.jpg: the top leans less to his left and the tuft ends are softer from the front; the front hairline band is less red, a faint one remains. From the sides the top and back still end in separate spikes; the hair over the temples hangs wider than in the photo; fade still starts slightly higher on his left.
 **Next:** side-view spikes, temple width, fade height on his left.
+
+## Hair pass 93: shorter crown, more tufts; compared with the profile and back photos (2026-12-04)
+**Correction to pass 91:** "from the sides the top still ends in separate spikes" was judged against the front photo only. refs/photos/profile_right.jpg and back.jpg show his top does end in many short spiky tufts from the side. What differed was long locks sticking out behind the crown and too few, too large tufts.
+**Changed:** groom.py CROWN_SHORT=0.45 (top hair up to 45% shorter toward the crown); 900 locks (was 600). Other settings as pass 91. Saved hair_groom_93.npz. A TIP 4 / TIP_OPEN 0.85 variant (pass 92) made no visible difference and was not kept.
+**Measured:** none; no scripted hair check rerun.
+**Visual verdict:** not passed. _hair93_cmp.jpg (Unreal four sides over profile_left, profile_right, back photos): the top no longer sticks out behind the head; tuft count and size from the side are close to profile_right. Tufts are still thinner and sharper than the photo's; a faint reddish hairline band remains; the fade sits lower than in the photos by David's request and still starts slightly higher on his left.
+**Next:** fade height on his left; brow blur under brows-down.
