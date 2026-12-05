@@ -597,3 +597,11 @@ Notes for these passes were written to the wrong copy of this file and lost; rew
 - Same run: sclera unevenness 9.16 (max 9) FAIL, lid shadow 0.76 (min 1) FAIL; camera 0.4 cm higher than earlier runs, so not comparable with 152's 7.0.
 - Level put back to stock lashes at 60% (pass 152 state).
 - Next: regenerate our own set denser and a little longer (groom re-import and re-bind, no MetaHuman build).
+
+## Pass 155 (own lashes regenerated on Kelvin_LidZb, no build) - not passed, David's look decides
+- Repo visibility: davidfromkansas/digitaltwin is PUBLIC (anonymous fetch of repo page, notes and a status image all 200). No rebuild set pushed. `modeling-code` branch rewritten to code and settings only (lid shape archives removed).
+- Lashes: `scripts/kw_lash.sh 16 0.55 37 26 zt` (defaults LASH_DROOP=60 LASH_CLEAR=0.1 LASH_EVEN=0.6 LASH_LEN=0.85 LASH_END=1.1 LASH_TAPER=3): 1252 upper strands on the fit54zt lid, carried through the groom source head (lash_to_groomhead.py now takes LASH_HEAD), re-imported as /Game/Twin6Groom/David_LashesMH, bound as /Game/TwinPreset/Bind/David_LashesMH_BuiltLidZb, Kelvin's lash material. Kelvin's stock Eyelashes hidden (scripts/_bml.json stock false).
+- Why earlier tries failed: without the 60 deg downward turn the strands run under the lid fold and come out through the crease as flecks.
+- Measured (eyegatekw155, David's right eye, limits unchanged): cornea PASS (58 px); iris PASS (L 6.5); sclera PASS (unevenness 8.7 vs 9); tear line PASS (0.75); lid shadow FAIL 0.63 (min 1); lashes: coverage 74% PASS (min 70), broken pieces 0.02 PASS, effect 0.0064 PASS, stroke width p90 0.21 mm FAIL by 0.01 (strands overlapping at the outer corner; thinner strands did not change it).
+- Visual: even fringe on the lid edge, pointing forward and down, no dashes above the lid, stays on the lid in blink and all six expressions. On the closed lid the fringe reads as a comb and a little long. Lower lashes: none.
+- Images: img/_kw155.jpg (bottom row pass 152), img/_bexpr155.jpg, img/_eyegate155.jpg, img/_lash155_close.jpg.
