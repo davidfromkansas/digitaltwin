@@ -1,0 +1,18 @@
+groove row 23 points s -0.13..1.15; fold row 21 points s -0.13..1.13; carried from zb: ['P_eyeLeft_lod0_mesh', 'P_eyeLeft_lod1_mesh', 'P_eyeLeft_lod2_mesh', 'P_eyeLeft_lod3_mesh', 'P_eyeLeft_lod4_mesh', 'P_eyeLeft_lod5_mesh', 'P_eyeLeft_lod6_mesh', 'P_eyeLeft_lod7_mesh']
+row spacing along lid mm (groove row) p50/max [1.82 1.98]  groove-to-fold row distance mm p10/p50/p90 [1.91 2.11 2.44]
+along lid | groove depth mm | fold forward mm | fold down mm | groove row: distance along the skin from the lid edge mm | groove-to-fold row distance mm | points
+0.00-0.07 | 0.06 | 0.05 | 0.03 | 9.66 | 2.08 | 2+1
+0.07-0.14 | 0.35 | 0.30 | 0.18 | 10.05 | 1.97 | 1+1
+0.14-0.21 | 0.61 | 0.62 | 0.37 | 10.31 | 1.91 | 1+1
+0.21-0.29 | 0.82 | 0.90 | 0.54 | 10.70 | 1.92 | 1+1
+0.29-0.36 | 0.90 | 1.00 | 0.60 | 10.00 | 2.01 | 1+1
+0.36-0.43 | 0.90 | 1.00 | 0.60 | 10.29 | 2.12 | 1+1
+0.43-0.50 | 0.90 | 1.00 | 0.60 | 10.45 | 2.35 | 2+1
+0.50-0.57 | 0.90 | 1.00 | 0.60 | 11.91 | 2.45 | 1+2
+0.57-0.64 | 0.90 | 1.00 | 0.60 | 11.05 | 2.44 | 1+1
+0.64-0.71 | 0.90 | 1.00 | 0.60 | 11.20 | 2.35 | 1+1
+0.71-0.79 | 0.77 | 0.82 | 0.49 | 12.09 | 2.26 | 1+1
+0.79-0.86 | 0.51 | 0.50 | 0.30 | 11.14 | 2.18 | 1+1
+0.86-0.93 | 0.24 | 0.20 | 0.12 | 11.13 | 2.15 | 1+1
+0.93-1.00 | 0.05 | 0.02 | 0.01 | 10.03 | 2.07 | 1+1
+head points moved 60 max mm 1.17 ; right/left 30 30
